@@ -21126,9 +21126,4281 @@
       "urls": [
         "dweb:/ipfs/QmQ8AX8yUSpk56yMiMKrsXS1UuXEXWxucwPCoE3yNtmcCj"
       ]
+    },
+    {
+      "path": "soljson-v0.8.28-nightly.2024.9.9+commit.62909dec.js",
+      "version": "0.8.28",
+      "prerelease": "nightly.2024.9.9",
+      "build": "commit.62909dec",
+      "longVersion": "0.8.28-nightly.2024.9.9+commit.62909dec",
+      "keccak256": "0xd44bfef4f46e4d47b5b4027ab0f62135a39e78b1e8b4ea8237e95327e0bd354e",
+      "sha256": "0x1e13315bb917f13137bd388895b7b081ea302a77593d4a761d55bb138e47c753",
+      "urls": [
+        "dweb:/ipfs/QmT79CKNRD2LeF2diPVjvWcv1UPVzhFwSckAE6YZj196VX"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.28-nightly.2024.9.10+commit.6ef580cd.js",
+      "version": "0.8.28",
+      "prerelease": "nightly.2024.9.10",
+      "build": "commit.6ef580cd",
+      "longVersion": "0.8.28-nightly.2024.9.10+commit.6ef580cd",
+      "keccak256": "0xa5635ab3a49754effe9e38da764cdef62dee58b1cb2b7d669e32bd5d2db5ec27",
+      "sha256": "0x673babb000a231f314bdd9624b2f506f1c34d795922ccf176775d6be93597e02",
+      "urls": [
+        "dweb:/ipfs/QmNuuenWmkzt15u1jquXWCoZtiLmWx5Wkk2sQw8vidRDSJ"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.28-nightly.2024.9.11+commit.4049f51e.js",
+      "version": "0.8.28",
+      "prerelease": "nightly.2024.9.11",
+      "build": "commit.4049f51e",
+      "longVersion": "0.8.28-nightly.2024.9.11+commit.4049f51e",
+      "keccak256": "0xb51d5aeb25fdfd39b8c4e2a362ca4f94bc3b006ad680f8b52856c08b07f2c6a5",
+      "sha256": "0x61665e8ed2f2132364628584aab3fe85b465202e3b19ef3231177cd34c01e774",
+      "urls": [
+        "dweb:/ipfs/QmQ5Pyv7wRhvCTuKWeCGv6Aphvih25sC5ubSRtDUiesqsm"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.28-nightly.2024.9.16+commit.322d6561.js",
+      "version": "0.8.28",
+      "prerelease": "nightly.2024.9.16",
+      "build": "commit.322d6561",
+      "longVersion": "0.8.28-nightly.2024.9.16+commit.322d6561",
+      "keccak256": "0x8d5b9a43a69516f3b9f143604eb9fecab542f041eae3d83d3fea345edbbb841e",
+      "sha256": "0xd65715f060776f5176c85381fe700c28a211f8795ed7e878c2bb4308ba73a12b",
+      "urls": [
+        "dweb:/ipfs/Qma4SRQJsXMXSAj7abjwuQrb5SsNttmPC7Hj5Ljj5jkxTA"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.28-nightly.2024.9.17+commit.154fc1df.js",
+      "version": "0.8.28",
+      "prerelease": "nightly.2024.9.17",
+      "build": "commit.154fc1df",
+      "longVersion": "0.8.28-nightly.2024.9.17+commit.154fc1df",
+      "keccak256": "0x1247c757a6a4c60d539242ef16d92889b1a17830a42721955dc24ad4bd92c30e",
+      "sha256": "0x0d87a7ccdcac28b420836a6c4746d34519c393d46b69d9dde80ea70a3fd43e63",
+      "urls": [
+        "dweb:/ipfs/QmP6DAvZdDupNDXQ6SCs3uhC1fsPTn5dngT3nFzgQkBASD"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.28-nightly.2024.9.18+commit.ba4d7684.js",
+      "version": "0.8.28",
+      "prerelease": "nightly.2024.9.18",
+      "build": "commit.ba4d7684",
+      "longVersion": "0.8.28-nightly.2024.9.18+commit.ba4d7684",
+      "keccak256": "0x6ae9a20ffab27d5a62662327c2a534f18caf0b3bbf52debd5846bcd90e478303",
+      "sha256": "0x9a49a203310b1d7fc7cc5b69997081ad21a1e64e4f8614be708f38de77bc8263",
+      "urls": [
+        "dweb:/ipfs/QmZwCHjBC4dDD13UyrXs1JUGizNJG8p24hkoCGZqdbZGJj"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.28-nightly.2024.9.19+commit.7d331510.js",
+      "version": "0.8.28",
+      "prerelease": "nightly.2024.9.19",
+      "build": "commit.7d331510",
+      "longVersion": "0.8.28-nightly.2024.9.19+commit.7d331510",
+      "keccak256": "0xfda1b86307b63770b999a6e5a517cfac7413dd20521e4dcc1a63b6d1fadcfcb7",
+      "sha256": "0x1158f51df33844f80bf96875412689240afd51686c8c220832866269dcda53e3",
+      "urls": [
+        "dweb:/ipfs/Qmb9Pd8Hj939WZM3QeXwj71MiKSiNGyEh1xmedu31xisyK"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.28-nightly.2024.9.20+commit.33b67f0a.js",
+      "version": "0.8.28",
+      "prerelease": "nightly.2024.9.20",
+      "build": "commit.33b67f0a",
+      "longVersion": "0.8.28-nightly.2024.9.20+commit.33b67f0a",
+      "keccak256": "0xeed3bda5d29f31846dda410e9fc07841ff291efd4e1aa6d36af6149a8ffa3cde",
+      "sha256": "0xeeddcdce51a65be8ea111251be12e36102be818528108ea92441a31a7809223d",
+      "urls": [
+        "dweb:/ipfs/QmcjxECEfveaFs5SXgj9yugyQpqEt7bbJdxgiwtgjin6xj"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.28-nightly.2024.9.23+commit.60cea4d7.js",
+      "version": "0.8.28",
+      "prerelease": "nightly.2024.9.23",
+      "build": "commit.60cea4d7",
+      "longVersion": "0.8.28-nightly.2024.9.23+commit.60cea4d7",
+      "keccak256": "0xe888b4360a3a1ce1067dbed303d13a6e6dbbc74f42e8daaba5ff43930d9dab06",
+      "sha256": "0x160e1dbda51646d988c1aae9e6a32ff2a17c580ca40e3c1a7b4dcd612165dc0b",
+      "urls": [
+        "dweb:/ipfs/Qmcmxd8o1fEvJdo6BnGNTTzaXVWuvaXrw345BqigxscyYi"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.28-nightly.2024.9.24+commit.bd733546.js",
+      "version": "0.8.28",
+      "prerelease": "nightly.2024.9.24",
+      "build": "commit.bd733546",
+      "longVersion": "0.8.28-nightly.2024.9.24+commit.bd733546",
+      "keccak256": "0x61c71839b77a34b1af00e8de2f566efaf3504ce1f2732cd077f43204d666c5dc",
+      "sha256": "0x2889fe8c000d6d5a72f5298a28094a1b5d4f97dfed61cf24611a65eef54886b9",
+      "urls": [
+        "dweb:/ipfs/QmfNzxDKNEDxbZs7K42e9akobAfBDLd5SFcd3j4UXPrvmv"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.28-nightly.2024.9.25+commit.3ee5f2df.js",
+      "version": "0.8.28",
+      "prerelease": "nightly.2024.9.25",
+      "build": "commit.3ee5f2df",
+      "longVersion": "0.8.28-nightly.2024.9.25+commit.3ee5f2df",
+      "keccak256": "0x4a91be3e745629af5c86662a7d4ff21b0132e6500f4aa6321e5ac1d34c191540",
+      "sha256": "0x1364a176a72ff6e4d2a673bc5d947daa6aaabe40ef87abe2b427d9cbda9e7a26",
+      "urls": [
+        "dweb:/ipfs/QmX7QcU84geyHDLqGgUCP4pWqMa6vnfzShV1Po87GKYy2a"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.28-nightly.2024.9.26+commit.f369cdd0.js",
+      "version": "0.8.28",
+      "prerelease": "nightly.2024.9.26",
+      "build": "commit.f369cdd0",
+      "longVersion": "0.8.28-nightly.2024.9.26+commit.f369cdd0",
+      "keccak256": "0xbdee022e26424d849aac3f2251687fcd43ac64b3305b9a8f95057a52d64da918",
+      "sha256": "0x7f84fe2275c3d7db107451730e79f9337bebaddce4cfdf0b27be3e237d1319bb",
+      "urls": [
+        "dweb:/ipfs/QmQ7B97XquVq2M1kHZ9RMKTgQm2dCMmcDo6zTWNmkdWziK"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.28-nightly.2024.9.27+commit.4ba39cbe.js",
+      "version": "0.8.28",
+      "prerelease": "nightly.2024.9.27",
+      "build": "commit.4ba39cbe",
+      "longVersion": "0.8.28-nightly.2024.9.27+commit.4ba39cbe",
+      "keccak256": "0xbf1fe2d5d0e55af3178ef08882473030fb4d72dfa95a0e60192879ff8244f3d7",
+      "sha256": "0x310297a8430450514db9dc4cae147e2e98c3000e91a9f035923fc3a9e3fbf45b",
+      "urls": [
+        "dweb:/ipfs/QmZ16Q5Q9wAWmHWGMsrioNcvLf878waw5Nmc9nA3k6bVdD"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.28-nightly.2024.9.30+commit.a8a679d1.js",
+      "version": "0.8.28",
+      "prerelease": "nightly.2024.9.30",
+      "build": "commit.a8a679d1",
+      "longVersion": "0.8.28-nightly.2024.9.30+commit.a8a679d1",
+      "keccak256": "0x30f384bd3f319f5b19fc0fc8fb94d7c8f14c9fb171a8f1a5eeee5b855a67ae29",
+      "sha256": "0x4a13ccc483420eb65fc0b51ead0d9028139c87e0e599e46b5868cc8c055d54d6",
+      "urls": [
+        "dweb:/ipfs/QmXf7hU5Q7Sx1WyknPYT7GXwNzELv1aT1pcJMLX22mjTwJ"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.28-nightly.2024.10.1+commit.4ab3e361.js",
+      "version": "0.8.28",
+      "prerelease": "nightly.2024.10.1",
+      "build": "commit.4ab3e361",
+      "longVersion": "0.8.28-nightly.2024.10.1+commit.4ab3e361",
+      "keccak256": "0xdaf2b91d42b15fdf5358319074550b7f6540a2597f2ad21af2ab327b7f185c68",
+      "sha256": "0xfd73ca77a59d9213216212af076d4e8ea8efea780050094d98eee5d9dc296aa0",
+      "urls": [
+        "dweb:/ipfs/QmdXZe7yNF1h9yQmSN6NvN3R3enA8trRSk22vTKTFSR1z9"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.28-nightly.2024.10.2+commit.256e9528.js",
+      "version": "0.8.28",
+      "prerelease": "nightly.2024.10.2",
+      "build": "commit.256e9528",
+      "longVersion": "0.8.28-nightly.2024.10.2+commit.256e9528",
+      "keccak256": "0xb6c9245605028350aa236806315c249fd72cc9800a0024d0c7d391cf2c1c3cd2",
+      "sha256": "0xb8dcff82658085de1f1acf230112c0e81cf4e451b19f422886f15a2352b2670d",
+      "urls": [
+        "dweb:/ipfs/QmXnu3psnSXbe1ANUyopcmFzReMA2oUh14daejns9pndLV"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.28-nightly.2024.10.7+commit.0e02c469.js",
+      "version": "0.8.28",
+      "prerelease": "nightly.2024.10.7",
+      "build": "commit.0e02c469",
+      "longVersion": "0.8.28-nightly.2024.10.7+commit.0e02c469",
+      "keccak256": "0x00bc4539554fe42bef6bca419f8fafbd02d8f37639a22488852893a9ffb8dc7b",
+      "sha256": "0x070fe7aad4371a6743f84e2485ae89838739cad41b4b5e78178e52de7d457757",
+      "urls": [
+        "dweb:/ipfs/QmfFpGkBjRNxRGTKUCatYE7R6kbuEijNNrWQfMhT2Z9Cf2"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.28-nightly.2024.10.8+commit.fde19a5b.js",
+      "version": "0.8.28",
+      "prerelease": "nightly.2024.10.8",
+      "build": "commit.fde19a5b",
+      "longVersion": "0.8.28-nightly.2024.10.8+commit.fde19a5b",
+      "keccak256": "0x6531f17386d4cdc929117868ef2b88baa3ee15d2fb3c066e1e54a5fb7a4f55af",
+      "sha256": "0x990759827d0b80c7b32e5177318d46a9bfe082fe934630f82f05522812721aa0",
+      "urls": [
+        "dweb:/ipfs/QmYyaEXukqAnm8eHAKxaZEnzFNQoZYmgJYNZDMQpjqYsL2"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.28+commit.7893614a.js",
+      "version": "0.8.28",
+      "build": "commit.7893614a",
+      "longVersion": "0.8.28+commit.7893614a",
+      "keccak256": "0x8e01bd0cafb8a8bab060453637101a88e4ab6d41c32645a26eaca541fb169c8e",
+      "sha256": "0x72ef580a6ec5943130028e5294313f24e9435520acc89f8c9dbfd0139d9ae146",
+      "urls": [
+        "dweb:/ipfs/QmVtdNYdUC4aX6Uk5LrxDT55B7NgGLnLcA2wTecF5xUbSS"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2024.1.21+commit.3edd2e17.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2024.1.21",
+      "build": "commit.3edd2e17",
+      "longVersion": "0.8.29-nightly.2024.1.21+commit.3edd2e17",
+      "keccak256": "0xb6a123751691489e439ab73355d99a866ebc9eebf1071e3f387c1934cc7aff27",
+      "sha256": "0x20760afee55922bccaaa54223897f0a347bf332c6fe33a95065b4da56bc5b7be",
+      "urls": [
+        "dweb:/ipfs/QmaPNURFwb73f8zd2SQYRLuZeWNQxiTuaHC8iaySQB9rCv"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2024.10.9+commit.d6fa8491.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2024.10.9",
+      "build": "commit.d6fa8491",
+      "longVersion": "0.8.29-nightly.2024.10.9+commit.d6fa8491",
+      "keccak256": "0xdf063cdbf24ffb0e8bd5c14041d04322c6f9d7bc539793790539eec427f9fe38",
+      "sha256": "0x6c070fb670ac12e2a66f9b12a2dd524bc501df80db64e5cfa18b864cc8967d4b",
+      "urls": [
+        "dweb:/ipfs/QmTqNC384mCqoHTo8xFyzhv6cRQu6zbUqGsadY1GfU7iBg"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2024.10.11+commit.73b7dcd6.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2024.10.11",
+      "build": "commit.73b7dcd6",
+      "longVersion": "0.8.29-nightly.2024.10.11+commit.73b7dcd6",
+      "keccak256": "0x5bd8a7aaa2ef6e8bb711b546f8cad6ec842ef639d2412cce7d2fa5db8d9cdaf2",
+      "sha256": "0xff26e785cba80984d650b40ff959381903448485619c742ba0ccd2d342f36a4f",
+      "urls": [
+        "dweb:/ipfs/QmWGmXcmuu9TRiUnzUsa1bcYwLr6MXakkQbscYqKaorLmc"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2024.10.12+commit.589f8b1e.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2024.10.12",
+      "build": "commit.589f8b1e",
+      "longVersion": "0.8.29-nightly.2024.10.12+commit.589f8b1e",
+      "keccak256": "0x024442a2f4f5ebcadc1f951610b8b2973b41e20ca78b9f013df86d03c06eda8f",
+      "sha256": "0x612e7e81707050e4a5ec2a5f9b90588e6cc5d0cba9fafca553a8e81426db47de",
+      "urls": [
+        "dweb:/ipfs/QmZ7reBoHUuW8ioRtcVQ239jbyfjZtNHoH7ptMT8t4YiZf"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2024.10.13+commit.56902580.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2024.10.13",
+      "build": "commit.56902580",
+      "longVersion": "0.8.29-nightly.2024.10.13+commit.56902580",
+      "keccak256": "0xde1a36db6b5b2077c4d90adfcbeebe2b12a3aec47f35e74f4b8b98f3a2bd83d9",
+      "sha256": "0x126323c8d38014671516bfcd584d4703999b05f339c65fd1b54d50798283ee34",
+      "urls": [
+        "dweb:/ipfs/QmfGv2nF9pgVAz6pboH4vCFrT2bfd7xFkHuf8tZLparGi6"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2024.10.14+commit.1c0695f6.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2024.10.14",
+      "build": "commit.1c0695f6",
+      "longVersion": "0.8.29-nightly.2024.10.14+commit.1c0695f6",
+      "keccak256": "0x13cff725b389d20f6c0f30cb212d266198971fae8e8e229d6bcabd98a9f2de4c",
+      "sha256": "0x29e9fbd8cecb08038b5f17fb9192fe00fb04eb5f177c37eb8c2cb65fc7e9cf98",
+      "urls": [
+        "dweb:/ipfs/QmQ7pTvFbWjrWN7T1AvYVoShdTcXaicue5MTckF47wQWEV"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2024.10.15+commit.7264b475.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2024.10.15",
+      "build": "commit.7264b475",
+      "longVersion": "0.8.29-nightly.2024.10.15+commit.7264b475",
+      "keccak256": "0xb585f5a71e0f1487985e5329c796f96118aac29197a47b06a2fcf247a7b57256",
+      "sha256": "0xc1b4311265caced8ee12d000c5c8873b04d9ddd7535de1e36c841b703b82c7e7",
+      "urls": [
+        "dweb:/ipfs/QmQcKCisPj7ApobqAARAxJfvZ4BCoupa5RZEisqyP23MxV"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2024.10.16+commit.39943862.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2024.10.16",
+      "build": "commit.39943862",
+      "longVersion": "0.8.29-nightly.2024.10.16+commit.39943862",
+      "keccak256": "0x70cce23ffc67808842af426fdbe0a793b4969586cf0a1558807cf4e6fbc53dfd",
+      "sha256": "0x39bed9a5d45b187877c1f5e1aaa54e6a98938369ca328abce61cd548d5f2d33f",
+      "urls": [
+        "dweb:/ipfs/QmVoGz7P6gJJ86KcAbNaDob8vYnJvQ8nffmspL1tYExfeu"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2024.10.17+commit.cb576b1a.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2024.10.17",
+      "build": "commit.cb576b1a",
+      "longVersion": "0.8.29-nightly.2024.10.17+commit.cb576b1a",
+      "keccak256": "0xc93c9744625a418a66783db06d7eb88e15c4e50831d1ac0964db11426a3f7180",
+      "sha256": "0x877cfd9da265a6342d58e45008d2d0c76a3e903d0a6b54df3d23d3397ae9074f",
+      "urls": [
+        "dweb:/ipfs/QmW77SyQUTAmkRHuwuaEwUdNPxXwc7gQopR4y3tQo9gd5A"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2024.10.21+commit.abc46f30.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2024.10.21",
+      "build": "commit.abc46f30",
+      "longVersion": "0.8.29-nightly.2024.10.21+commit.abc46f30",
+      "keccak256": "0xb49578426f4ee906231c7a13dc7d737a875fe4327188efff91e2e13414bcf382",
+      "sha256": "0xfaa37b8cfb33c3841ebfabf60ee6aead201a4d16005f07e19fae290a64335cb6",
+      "urls": [
+        "dweb:/ipfs/QmTw3at12nYWtp8TqVLmtiWUb48kXfcXNQA4FbDbKF8YTS"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2024.10.22+commit.b16d8119.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2024.10.22",
+      "build": "commit.b16d8119",
+      "longVersion": "0.8.29-nightly.2024.10.22+commit.b16d8119",
+      "keccak256": "0xe9372e732e681344729cf0398daebf3def46ff90b4be94542c2eac534052acee",
+      "sha256": "0xd11d8d8ac7e1462b965d17e0eb89022b54f1a278b97d64c40b7bb1a508a63f64",
+      "urls": [
+        "dweb:/ipfs/QmYeshLcNEGkpVMRamS7NDQQJS1kwHFwJL2S2gkn3LA9LC"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2024.10.23+commit.66a1edb0.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2024.10.23",
+      "build": "commit.66a1edb0",
+      "longVersion": "0.8.29-nightly.2024.10.23+commit.66a1edb0",
+      "keccak256": "0x79500469bc6b895a412f56630b11b030af0220d60c23860a0ff2d8b955f6db16",
+      "sha256": "0x6f716f564ff3c3284ce250f75afc9a4f632b4286807c0982b7fce47c44698c18",
+      "urls": [
+        "dweb:/ipfs/Qmb4qmVjjJ7LGtk4pLF6QpBaFArxJFBW6VMW8MzP9MALer"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2024.10.24+commit.a83ea408.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2024.10.24",
+      "build": "commit.a83ea408",
+      "longVersion": "0.8.29-nightly.2024.10.24+commit.a83ea408",
+      "keccak256": "0xdce2fd58c4c56ae51067bc91851787f300373608828efecfefcc39901b56e229",
+      "sha256": "0x1709cb951fb247617e15e766f76e66deda64e2bf66914f40c4a0269e40aa1634",
+      "urls": [
+        "dweb:/ipfs/QmVa2UTYcC9VNm5UnkZ9k5bWdyjGF6GHNGHZ3qs9cb7WEE"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2024.10.25+commit.879d8e69.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2024.10.25",
+      "build": "commit.879d8e69",
+      "longVersion": "0.8.29-nightly.2024.10.25+commit.879d8e69",
+      "keccak256": "0xe65c1f9fddf8e3e736c2d6392676e7c6dddd051ede23fd79d88a323e3060710d",
+      "sha256": "0x23e6e7a057ba5b5721864c71949b0cda4331191bce2dc8a6f88dae232bc0b7a5",
+      "urls": [
+        "dweb:/ipfs/QmeEwo7R9VP5MVJpSWC964y43zc66yMV1iTqk5jPDJ34hg"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2024.10.29+commit.2486a8c4.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2024.10.29",
+      "build": "commit.2486a8c4",
+      "longVersion": "0.8.29-nightly.2024.10.29+commit.2486a8c4",
+      "keccak256": "0x660e6ac4a6266b10ac07d050ee71da62ca88f0bae5aca85890ef44ae8532a61d",
+      "sha256": "0xf9976c21600a2c6c2953fc91a0a074e12bcacb2e93b814c49c4444c5a5f366fa",
+      "urls": [
+        "dweb:/ipfs/QmfRZBTZ1WN5pR4ge2iScTUBTa55X7Z5W5chmsJqeGqoSt"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2024.10.30+commit.654ce6b3.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2024.10.30",
+      "build": "commit.654ce6b3",
+      "longVersion": "0.8.29-nightly.2024.10.30+commit.654ce6b3",
+      "keccak256": "0x3cd39c400f373c93812cc918f8b122429dfd1cfe9d47cdba65196d36094f4091",
+      "sha256": "0xc863bfbaffd89e8122a121c8bc65339e5781b16d7efc475a6035407a1232366b",
+      "urls": [
+        "dweb:/ipfs/QmSguQEjU82AAYRi2vLs7ZN7GiJ8KFaK1qDqfrfkPcwim7"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2024.10.31+commit.fca0bd31.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2024.10.31",
+      "build": "commit.fca0bd31",
+      "longVersion": "0.8.29-nightly.2024.10.31+commit.fca0bd31",
+      "keccak256": "0x80fa4787e42c052fdd858ad795b69f7c4d7e82a8d7fbfa07ec668d26e42eb5d0",
+      "sha256": "0xdd403c0cf2ef2c8d0c198ec171c0523e223fc6fa90eafc7d2d9c899f2d8b0f2c",
+      "urls": [
+        "dweb:/ipfs/QmcDCFFL9tnv2BKDeuoeYECd2AMry1Knhw6rxUnwsqfLzp"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2024.11.8+commit.323ad934.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2024.11.8",
+      "build": "commit.323ad934",
+      "longVersion": "0.8.29-nightly.2024.11.8+commit.323ad934",
+      "keccak256": "0x2e2fba66b9d7647b8a6a50742e1fa885eda23a5dacf0d9beb63c2c91720fe3d0",
+      "sha256": "0xfce24a1fa46aaff0081389a2c05c24d38e36cfb718975582e65a097427e841ce",
+      "urls": [
+        "dweb:/ipfs/QmNWy8QUArk5Nym4kSuofQFVrtQrXxRcBhcumVKui4wgyN"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2024.11.11+commit.b0d991bd.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2024.11.11",
+      "build": "commit.b0d991bd",
+      "longVersion": "0.8.29-nightly.2024.11.11+commit.b0d991bd",
+      "keccak256": "0x339811906deb07585ded8e4a4b9651857329b95f7bab7b22334303ab9b35c25a",
+      "sha256": "0x370fc6b5a5b5612ca94fe83c28705b5216af6dafc16fc96c38d39cf5a9ca2f3d",
+      "urls": [
+        "dweb:/ipfs/QmWWXrRTvHHNt6LL1em5etZLjyQyQW52APJgAZ2EX9dhts"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2024.11.20+commit.4e954a31.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2024.11.20",
+      "build": "commit.4e954a31",
+      "longVersion": "0.8.29-nightly.2024.11.20+commit.4e954a31",
+      "keccak256": "0x9b32f8134967dc056b436572f0c7b117a49064b7424aec16215fff0ca3d610a7",
+      "sha256": "0x5b9d29fe9b701fb80b7ebaae5c151cd99c1216fe97bbcfa05d50ac43ac5ed05b",
+      "urls": [
+        "dweb:/ipfs/QmZeJ3guxUj2UqDjYCuLQrW9cDCnR24FjYawbrFhkp86Ad"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2024.11.21+commit.72795fbf.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2024.11.21",
+      "build": "commit.72795fbf",
+      "longVersion": "0.8.29-nightly.2024.11.21+commit.72795fbf",
+      "keccak256": "0xefbd80e81d712d299f2c2b4efdbd41e2cdf573d9875b4c9a043937ba8626ff98",
+      "sha256": "0xb0e89b7601ee5bd75e9de32473cb01cd4c06862c7ef6296de8825b7f61695a11",
+      "urls": [
+        "dweb:/ipfs/QmXqW6JeXDFx3cdK3PSJZ8TdVjgSSp8ifP57LqPbFE8wVH"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2024.11.22+commit.46e1f81b.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2024.11.22",
+      "build": "commit.46e1f81b",
+      "longVersion": "0.8.29-nightly.2024.11.22+commit.46e1f81b",
+      "keccak256": "0x8e5d2c7471ebf70cd8e22f3883cb1eda178166b6ffd59adfe59368e423b54f46",
+      "sha256": "0x94bc8070fbd0c8895bc232b701fc5f416f3dfef5147ee72847fde5835256ff4c",
+      "urls": [
+        "dweb:/ipfs/QmUfKgfWvs4cJNr5qQCfKzd5eGaJBbEDxmCnarqLUP5uf7"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2024.11.25+commit.6fc4c033.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2024.11.25",
+      "build": "commit.6fc4c033",
+      "longVersion": "0.8.29-nightly.2024.11.25+commit.6fc4c033",
+      "keccak256": "0x80b922f80c6f94e19823410db36277d984c2186ca603fafc44b4489cbc16dd72",
+      "sha256": "0xcccf59500fe20827e37828f3ad7b78e94172e42cf10b8d3dd2959b7f71f56285",
+      "urls": [
+        "dweb:/ipfs/QmNTQeC2aPV9Aw3Fd9hGdbSV9fTZqNGGQ6anGeE8M939Z3"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2024.11.27+commit.8ea8efd9.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2024.11.27",
+      "build": "commit.8ea8efd9",
+      "longVersion": "0.8.29-nightly.2024.11.27+commit.8ea8efd9",
+      "keccak256": "0x27801fd756bfa19fc475758e28ec8f6abadabd858475e9798719cecab52cecef",
+      "sha256": "0x7682a7947351535d20388258d2679938176fb0da96577c79e04b230c8eb04d48",
+      "urls": [
+        "dweb:/ipfs/QmSPhznCHwfyzL1FUNS3K4si9hEmLBxxCsrHsS5fL8Y14N"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2024.11.28+commit.1cce9744.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2024.11.28",
+      "build": "commit.1cce9744",
+      "longVersion": "0.8.29-nightly.2024.11.28+commit.1cce9744",
+      "keccak256": "0xaf06b6cdb6b88adce5a12884e3f6abbdd14d71b6f814f6b091515e20f4a1df25",
+      "sha256": "0xac7bb0d3dfc5693dc494b219558fb2370434b5b00997ea5596cc7555f9d97e8b",
+      "urls": [
+        "dweb:/ipfs/Qmb2QFVxVcnBtQtgpMVeP9Dd2diD29zfXfbqNHTEE2cpJu"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2024.11.29+commit.b4ecc58b.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2024.11.29",
+      "build": "commit.b4ecc58b",
+      "longVersion": "0.8.29-nightly.2024.11.29+commit.b4ecc58b",
+      "keccak256": "0xc343b07b29afa9a95a64c579f0c57583efb5270478c7f991fa561f35b96d13a1",
+      "sha256": "0xa1e8303db0706073a77c7f273d25fc2a950996728fb265e218563acfab7c9f1f",
+      "urls": [
+        "dweb:/ipfs/QmdvDqyWtaZ48hQkBhxJkEgM4VJfHk9LnYy8JHzxRtvVpx"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2024.12.2+commit.6b000bde.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2024.12.2",
+      "build": "commit.6b000bde",
+      "longVersion": "0.8.29-nightly.2024.12.2+commit.6b000bde",
+      "keccak256": "0xdf9c6c3d69b6458d84743a2bd7f1cd85159f491c845f184ae8ab62d8e409554d",
+      "sha256": "0x2b97b7967368b696900f8f1babe8d7dd3b34dd46edd88e0d638d9a8abd44264c",
+      "urls": [
+        "dweb:/ipfs/QmfMXdrVSLAicEkZsSVTxSx1wmrT3vBsMgNrzLaHW7hgHY"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2024.12.3+commit.df91531c.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2024.12.3",
+      "build": "commit.df91531c",
+      "longVersion": "0.8.29-nightly.2024.12.3+commit.df91531c",
+      "keccak256": "0xb956f5f3392e88afde2e32e3bdc298addf9b19685437cb306c2e352f6217087b",
+      "sha256": "0x5261fe746c19cb6249c38e4b6572df989a82a4360688649d92b3d6c32823af30",
+      "urls": [
+        "dweb:/ipfs/QmYqMv2VzdcmdKHmLeDM8WYtR41CVK6fsTjo13jrMCfc6y"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2024.12.4+commit.8da621c4.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2024.12.4",
+      "build": "commit.8da621c4",
+      "longVersion": "0.8.29-nightly.2024.12.4+commit.8da621c4",
+      "keccak256": "0x5548ad0778ebfbd46685ae5e9a2d3dc118ea32984b2c1613596c0c2bfae24525",
+      "sha256": "0x8038c2de4dbb5b9d0941d2db5520967d12f3ffdcbeb70dda8c58a947794dbb89",
+      "urls": [
+        "dweb:/ipfs/QmSfsQRVkKugbELo7Zm81LQrvUjCGD4rJRq46sNrzX2FQV"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2024.12.5+commit.32ae8216.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2024.12.5",
+      "build": "commit.32ae8216",
+      "longVersion": "0.8.29-nightly.2024.12.5+commit.32ae8216",
+      "keccak256": "0xcd925cdba33130e70a66a7605543358334f646a1474c618445eaad1cea604914",
+      "sha256": "0x04f58d583a8853bf8fb41662f279c1a5914bcfb7d391727c5b5b3a5522232919",
+      "urls": [
+        "dweb:/ipfs/QmR43cszjcZfzN1dA2To89TBW8yNUbJjzBc2pa8dz8Awv2"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2024.12.6+commit.953a4ca3.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2024.12.6",
+      "build": "commit.953a4ca3",
+      "longVersion": "0.8.29-nightly.2024.12.6+commit.953a4ca3",
+      "keccak256": "0x5df433e66a233a89cba3a059117cb0fb1408d75f747ffa1bec910d1d48fd49af",
+      "sha256": "0x22681482ff4334623e09b54dfbc8542e07761430fe8e14d9ad8ced3e5cf2abc9",
+      "urls": [
+        "dweb:/ipfs/QmXwkhoXdyYKdaP2QGgghpKYfjKRiBxha9yn68RGF1iHCH"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2024.12.9+commit.a62a4550.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2024.12.9",
+      "build": "commit.a62a4550",
+      "longVersion": "0.8.29-nightly.2024.12.9+commit.a62a4550",
+      "keccak256": "0x831046fedcbe91e922c19796b75b49e7534b2a7a1aaeef357ed4303c89c561bd",
+      "sha256": "0xa5fc869a6ca8c875e05d7359e5cd10a94856b451d53146e224635d5c91d04a0d",
+      "urls": [
+        "dweb:/ipfs/QmSSzD2wnN4LkF2gZNtuwwRa58QUYVpkom6Q1vmvUfsvYG"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2024.12.10+commit.ea52aca0.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2024.12.10",
+      "build": "commit.ea52aca0",
+      "longVersion": "0.8.29-nightly.2024.12.10+commit.ea52aca0",
+      "keccak256": "0xffa80cabbe5c93dea63dfdd66f53dc05ef55b692d3d6b2bb7fd3ad892a5b43ce",
+      "sha256": "0xd996e401a9419b082b3ce3fb384c63eb3a0c26ff6b8d8343f2f9bd6af8f9669c",
+      "urls": [
+        "dweb:/ipfs/QmU5ADvaHYUhakRZU8617gkLfKnh3hxk6JjahZjYGfgQEk"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2024.12.12+commit.9ad66603.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2024.12.12",
+      "build": "commit.9ad66603",
+      "longVersion": "0.8.29-nightly.2024.12.12+commit.9ad66603",
+      "keccak256": "0xbbb943bbd54b7ad153841d8506a7e3ee2190715a3c373363fc867d6d08974440",
+      "sha256": "0x163bd1fd6926b6e2d3de7fb048c341ed3334d519228d7b66387fdb6e084f0d77",
+      "urls": [
+        "dweb:/ipfs/QmZV8Lyxq1gQnfHFCqtgQdweX2PKv5oQ83weiiyDuDuYsD"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2024.12.13+commit.03e27398.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2024.12.13",
+      "build": "commit.03e27398",
+      "longVersion": "0.8.29-nightly.2024.12.13+commit.03e27398",
+      "keccak256": "0x8b0a793293712e314768ddf329a679b96845176488661a1c27d3c0ef5d7b64d2",
+      "sha256": "0x1d5ff1bb212f2522df45f7205d00ff0e410e49cbc47927a88fbb9fbc9605c832",
+      "urls": [
+        "dweb:/ipfs/QmT1QtVh3uQTsjdWACWKfsQic3Bo5mZot6Jaq97YFxTPXs"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2024.12.16+commit.10fbfca1.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2024.12.16",
+      "build": "commit.10fbfca1",
+      "longVersion": "0.8.29-nightly.2024.12.16+commit.10fbfca1",
+      "keccak256": "0x219c3505996fa6cf2a7a6ee40896494f29fd313cbd9dc9782e980afff792fd11",
+      "sha256": "0x9a59d98c753999ac9514663429fa17784851ae6d022d7aa416565d9941071654",
+      "urls": [
+        "dweb:/ipfs/Qmcff7Nr5173jJSX9TA7fJoCqYYY4nMV6QJRTtosS5HyK5"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2024.12.17+commit.6c28421e.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2024.12.17",
+      "build": "commit.6c28421e",
+      "longVersion": "0.8.29-nightly.2024.12.17+commit.6c28421e",
+      "keccak256": "0xd5be4a253000294be953e87d58cdec8d19f4e2fd0724800ebcf4f8336fb76276",
+      "sha256": "0x96c65bf57699f9420cdc69a6b7c9c460b136948d36398ef1d992720f6d242ba2",
+      "urls": [
+        "dweb:/ipfs/QmfL7uS3C8E9W2tNKS2kQqaqXupCWxBJLuhsWqA3Pn76K3"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2024.12.18+commit.2fe4769f.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2024.12.18",
+      "build": "commit.2fe4769f",
+      "longVersion": "0.8.29-nightly.2024.12.18+commit.2fe4769f",
+      "keccak256": "0x87b06acc6a2f49711124fe11b2cccf9baa62b5a5d30b54f9eb428230d6759f6c",
+      "sha256": "0x369f1863d859221dfcdb1ffd3071b15c06a3cff5c5a4f0fb4f68bb30359e280a",
+      "urls": [
+        "dweb:/ipfs/QmfTu1AbEaHVWU1KWdzfn8p7MccVsMFEQNHNaiLH5GMUqd"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2024.12.19+commit.55c65789.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2024.12.19",
+      "build": "commit.55c65789",
+      "longVersion": "0.8.29-nightly.2024.12.19+commit.55c65789",
+      "keccak256": "0x8a600de47ce4d0e0bacd8641f9ee74b44ec6c2557e3ca5c7aeab9a2799fbb50c",
+      "sha256": "0x4c6b9440b8cf85a7a64195acf0160a50e2ddf703d0c9afb8c148a7452766ae8e",
+      "urls": [
+        "dweb:/ipfs/QmaDwNZeWwdf6FWqBqkhVvNAXUgvCZF7pzpq1urXACAzao"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2024.12.20+commit.13943d9c.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2024.12.20",
+      "build": "commit.13943d9c",
+      "longVersion": "0.8.29-nightly.2024.12.20+commit.13943d9c",
+      "keccak256": "0x5338c4a481a7a793648ca5831012d19aa7f93971f1d52dd70b2266c4122d9582",
+      "sha256": "0xcd2664492c5f3ff42c5b24bbdc75d321c592ab3e9c13e08568000b31edcdfbb6",
+      "urls": [
+        "dweb:/ipfs/Qmbwtav9veao6hHETWAtSsYSXKhpzZYiWzbsGwYg7BKMdH"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2025.1.6+commit.3c94682f.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2025.1.6",
+      "build": "commit.3c94682f",
+      "longVersion": "0.8.29-nightly.2025.1.6+commit.3c94682f",
+      "keccak256": "0x9be21b76bb2d6b5474cf72b9fdf641beb935feb6e10d3cf2735bfea92e90bc91",
+      "sha256": "0x75fa63b4ab718a565836aad3e207a5a0d003520c5e7f341669525d146a50ac43",
+      "urls": [
+        "dweb:/ipfs/QmWKjQVkwjHEXwG9EYThZBocUo39aN4E5PtsrewvNNWWkd"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2025.1.9+commit.6355ff69.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2025.1.9",
+      "build": "commit.6355ff69",
+      "longVersion": "0.8.29-nightly.2025.1.9+commit.6355ff69",
+      "keccak256": "0xe58794c7c8b089f43ee62bc42201754226deb725c1674404dbbdeee6d3761734",
+      "sha256": "0x258db1d08907d5ab3def5213bae9415ff00ae8a65a7a7142fdee0ed47921e396",
+      "urls": [
+        "dweb:/ipfs/QmfGnXgyUCndH61jtfBxMgB7WqawxR7VQ8AeBJKkKbrBX4"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2025.1.14+commit.ed71f949.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2025.1.14",
+      "build": "commit.ed71f949",
+      "longVersion": "0.8.29-nightly.2025.1.14+commit.ed71f949",
+      "keccak256": "0x296051910a544abf0a280271954762fafa38faf7804f7762c0be3fc90fc87243",
+      "sha256": "0xacb09ebc00f06f41b856a5a466948f9bf9af7ad30ea1f0ee78030d04f2e2e6a8",
+      "urls": [
+        "dweb:/ipfs/QmehkCDEGztFoPXtfVeLr8GRb2rbABqeHyts1ojuDVtBs3"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2025.1.15+commit.71988f75.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2025.1.15",
+      "build": "commit.71988f75",
+      "longVersion": "0.8.29-nightly.2025.1.15+commit.71988f75",
+      "keccak256": "0x5e91dce4d84c97813004c3085369f6af8697ac391d92195acef97db4becfc0dc",
+      "sha256": "0xa4079c526741e7d796f318e4321210731dd8724db60821fdef376266b72762ae",
+      "urls": [
+        "dweb:/ipfs/QmbhP9jNkuSAHo2Xqih9qhJaTFuYgsTSnVRmXzLwhgiKby"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2025.1.17+commit.fc45ba09.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2025.1.17",
+      "build": "commit.fc45ba09",
+      "longVersion": "0.8.29-nightly.2025.1.17+commit.fc45ba09",
+      "keccak256": "0x2cf8a211a0327e769dbd6567d237d35ff194e1e3ca3741f83ed624c590459a86",
+      "sha256": "0x06c8cc0591bb2e90213585761ac495b9fa0878c6d462b2e3e95051406df12c67",
+      "urls": [
+        "dweb:/ipfs/QmcthMeDb7vYSCBhgA8tC3PPGqUav4vs3MXcxmioX4j45L"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2025.1.18+commit.94121658.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2025.1.18",
+      "build": "commit.94121658",
+      "longVersion": "0.8.29-nightly.2025.1.18+commit.94121658",
+      "keccak256": "0x847ffe12fc36af62ced15ad72874834bec35f8d0ed214b3a37acffbd6278f10e",
+      "sha256": "0x4f5a801cd0434c280303c09d2b47158475ad1bfe370245848be8c23e7f840506",
+      "urls": [
+        "dweb:/ipfs/QmRFLShVUzQwkUQju7Nn3bzqG7NYo1dTeHH19F5g3zScj2"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2025.1.20+commit.d750b9df.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2025.1.20",
+      "build": "commit.d750b9df",
+      "longVersion": "0.8.29-nightly.2025.1.20+commit.d750b9df",
+      "keccak256": "0x0ee85b26e35a7abae88d4bf437628d3d79415e8ad9691856dfb8ffb4de981f07",
+      "sha256": "0x7212ae5cc6021677bad460db7f57f5004c74269b3b5e868a2ede6c5512a25615",
+      "urls": [
+        "dweb:/ipfs/QmPqRXiLdpHczbhqPpYs4ei3jv2dMftAz44fgTESarBcrT"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2025.1.22+commit.6daaff77.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2025.1.22",
+      "build": "commit.6daaff77",
+      "longVersion": "0.8.29-nightly.2025.1.22+commit.6daaff77",
+      "keccak256": "0xaea6e242aa63ed74c0c0d742b01908e6d63e0191eedfe87e5438f3e065923c8b",
+      "sha256": "0xa231567df12c1e320880f664148a340ad831d655e2bf4d3b1cc1014489c1a95f",
+      "urls": [
+        "dweb:/ipfs/QmS9rXeDp4ZEfsps8F5dd4q3a1VgZDE9TKZise8ho1yhX1"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2025.1.23+commit.0b1b9025.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2025.1.23",
+      "build": "commit.0b1b9025",
+      "longVersion": "0.8.29-nightly.2025.1.23+commit.0b1b9025",
+      "keccak256": "0xb1edccb9893d7b4a89d5402ab692b0673aa2640d24cb77972e9f364e00e66231",
+      "sha256": "0xc6cc2e24732fa3373fc4efa1123d226896c964c3c0fb6a21a484d1fe13e788d5",
+      "urls": [
+        "dweb:/ipfs/QmegZi45uGLBW6L3MrQMCLFByV38o5r6VQUoXtb7FdQVb4"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2025.1.24+commit.ee297e4e.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2025.1.24",
+      "build": "commit.ee297e4e",
+      "longVersion": "0.8.29-nightly.2025.1.24+commit.ee297e4e",
+      "keccak256": "0x04e8628c3a20924108f30378f76304640d690be31dfbd3dd219604c9c908fee8",
+      "sha256": "0x2bed9cc403a69bc667f620f5cececee0cfc2f170eb38bbf70f8077395b1e9556",
+      "urls": [
+        "dweb:/ipfs/Qmd63ms7YYd82WHviTALqa2ZfgPfxd9wNubPHkwgxP65Lz"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2025.1.27+commit.e1e33b2c.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2025.1.27",
+      "build": "commit.e1e33b2c",
+      "longVersion": "0.8.29-nightly.2025.1.27+commit.e1e33b2c",
+      "keccak256": "0xb552bdf8e1239b113805975dd538d9cdbf40d0650139901b6681b6b61a622fe1",
+      "sha256": "0x124469beb10d4044a0fcd2f3877edf60b2a4e913d2477e1ac4e3b0b5cf5b1098",
+      "urls": [
+        "dweb:/ipfs/QmRPfPb4MkqmEm461MzLr5FE4bqN8hsvJcFzjSNg7TmQBh"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2025.1.28+commit.8c54f4db.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2025.1.28",
+      "build": "commit.8c54f4db",
+      "longVersion": "0.8.29-nightly.2025.1.28+commit.8c54f4db",
+      "keccak256": "0x887c4a1e2446924f3653ffed5627c87c294825c27e0c700306fbbbe13bb9970f",
+      "sha256": "0x8b7d6d6032298d359778483dd773551768d3ebeb84ec20d1a91e0331f4ddaca4",
+      "urls": [
+        "dweb:/ipfs/QmZRr1Nxce3xRxr47zSF7RAWg1VmBKPUiAuvap6YKMbgM4"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2025.1.29+commit.f632ec84.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2025.1.29",
+      "build": "commit.f632ec84",
+      "longVersion": "0.8.29-nightly.2025.1.29+commit.f632ec84",
+      "keccak256": "0x8cb2b87e42205243ab985c67e0df7f8cc134b6d6e6bfc4649a2cb3bc8d28c6c3",
+      "sha256": "0x885823eb558bea71b403b51a2f54898a0fb7b5c8e2d42ca9b98e3ac9991137ea",
+      "urls": [
+        "dweb:/ipfs/QmYDmpnyuFWJ8TmydznfC3TJZ8QZzyU2VpWsMCpZAFVJAe"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2025.1.30+commit.21fdda69.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2025.1.30",
+      "build": "commit.21fdda69",
+      "longVersion": "0.8.29-nightly.2025.1.30+commit.21fdda69",
+      "keccak256": "0x525c963f699ade77c0ef5eb41470dd7d9c556662986a740eadd5bffd4b39ea3a",
+      "sha256": "0x92b78dfbe68457f39293e9d2fad9242d3a988728e96c8bca473835888e031d9d",
+      "urls": [
+        "dweb:/ipfs/QmZ2D3wPjdWSGpFfUFPHpXBePBb4YF2CgJta8SwsXR7cf4"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2025.1.31+commit.170b86fa.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2025.1.31",
+      "build": "commit.170b86fa",
+      "longVersion": "0.8.29-nightly.2025.1.31+commit.170b86fa",
+      "keccak256": "0x8505d83968db907fdba4a54ee4cb96837750539831c5f15432df3490990c4328",
+      "sha256": "0x5aea2299ff459a0af0b70d9b09a6458183c241a6851436c34edea0338d0622ec",
+      "urls": [
+        "dweb:/ipfs/QmXt695vV1WGsdUEu2Uts493pzsneqxjFULjsiNFDDDvoh"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2025.2.1+commit.278b9e5d.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2025.2.1",
+      "build": "commit.278b9e5d",
+      "longVersion": "0.8.29-nightly.2025.2.1+commit.278b9e5d",
+      "keccak256": "0xf3f357fe35ab104c4c949957432df3c97524d4fc2667217214d7dc10597e29ea",
+      "sha256": "0x60be34f8dea3bc0abc87250607f4bc7c7032687ee30e2503f50522cadb9cac18",
+      "urls": [
+        "dweb:/ipfs/QmZVd5Gge9fUkqEdDydu6DFa5r7qvhoUzLJgHxqqnKzVrj"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2025.2.3+commit.eb3b7216.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2025.2.3",
+      "build": "commit.eb3b7216",
+      "longVersion": "0.8.29-nightly.2025.2.3+commit.eb3b7216",
+      "keccak256": "0xa002799a6bc536a0c1624ed6463e7c1fc0f51b80c6e6d1e969da97ba53d1b081",
+      "sha256": "0x6457a095c114219ebd1976a154712cfaeff96b34d540643c8fc6aaf8a62e9c2e",
+      "urls": [
+        "dweb:/ipfs/QmRgmECnFf92A9yrdW2revYnpFt4Prr7j34yT4KXL3Ft2E"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2025.2.4+commit.46ab9c50.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2025.2.4",
+      "build": "commit.46ab9c50",
+      "longVersion": "0.8.29-nightly.2025.2.4+commit.46ab9c50",
+      "keccak256": "0x4ab49f17a9b4ff813330275be9dd076e0250065af6ba79a10c77d119b6c43673",
+      "sha256": "0x3dbb58432ed2c709e4d6ef3870ef5d8c21878c28ee981d902edb8d842f08b938",
+      "urls": [
+        "dweb:/ipfs/QmadTjDtYSzsnHEA4gDAEMLBJrfah9Vg5aMeStiurZxaVj"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2025.2.5+commit.a1506a38.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2025.2.5",
+      "build": "commit.a1506a38",
+      "longVersion": "0.8.29-nightly.2025.2.5+commit.a1506a38",
+      "keccak256": "0x4ec10af0c0865616a72f40b6c4db585bb59cf0ab43c5c90a3e1e06478ed96646",
+      "sha256": "0xf39c4ac07b2b9614a15bc527b1e7d64162aebe349b3940f37869a8a3c0a1f097",
+      "urls": [
+        "dweb:/ipfs/Qmf6oKm3ihFgYcfakTkuCpWfkchcqHjvs9jFjHjkeZAMTT"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2025.2.6+commit.03ad799e.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2025.2.6",
+      "build": "commit.03ad799e",
+      "longVersion": "0.8.29-nightly.2025.2.6+commit.03ad799e",
+      "keccak256": "0xd2e84e7d67a4e90dac5484491e7fa5fba1c5554c18ec8d72174e2f708db296bf",
+      "sha256": "0x9237ff65e01d97e34a497126926015d8f48c2602eda216d6b85f9b4a2dfccb12",
+      "urls": [
+        "dweb:/ipfs/QmUpqjFmLizrKLXcfG1jrtcBeLaEgmka2qnyi8S2WEofwT"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2025.2.7+commit.9ff6d268.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2025.2.7",
+      "build": "commit.9ff6d268",
+      "longVersion": "0.8.29-nightly.2025.2.7+commit.9ff6d268",
+      "keccak256": "0x7073b9b76f4d47cbdf8baad7ed6ef44c91d5bc2f6c312679daa3238dd406fe31",
+      "sha256": "0x9f3f5bbae3f603396f2cb714c0cf4b2ba36453838b73da6e3279d4eff9f1aa38",
+      "urls": [
+        "dweb:/ipfs/QmfQkBsM43NXpFAvFpqdVff429TVo8TezmkifRppjZmZhp"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2025.2.10+commit.c3152941.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2025.2.10",
+      "build": "commit.c3152941",
+      "longVersion": "0.8.29-nightly.2025.2.10+commit.c3152941",
+      "keccak256": "0x59a759b89dfb1e71c8be1d7916485bbfeed5b188928e63b2d37e12a8e05aa408",
+      "sha256": "0x087580b430cb731680d7fd45a86b7b1e72d8339e7be4c4bc7d9a1ee5f841ad16",
+      "urls": [
+        "dweb:/ipfs/QmRXZF568iRcQb2cHfezcgUffjHDqhT9bJyD6rkBJaMZh5"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2025.2.11+commit.5be188c8.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2025.2.11",
+      "build": "commit.5be188c8",
+      "longVersion": "0.8.29-nightly.2025.2.11+commit.5be188c8",
+      "keccak256": "0x8875f3b868c2403e039f9ec91dfaf239c7d1af3a320cd98ef0d8b6809793d9c4",
+      "sha256": "0x631fc55e12b5fdd0251990ac2a321fba08804a3907d20ecaf56224e6d3212657",
+      "urls": [
+        "dweb:/ipfs/QmadFcUjvw2vdweJEYaPpHh3ryEk7d4fNr7JQN2osXfsPh"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2025.2.12+commit.cfd32a3f.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2025.2.12",
+      "build": "commit.cfd32a3f",
+      "longVersion": "0.8.29-nightly.2025.2.12+commit.cfd32a3f",
+      "keccak256": "0x43b3e7ed62e207b260cd818d94bc2c1e5963cf697c8316bcdce00e22bf11f223",
+      "sha256": "0x2eb3f7d9940ad3da1a0c6bc1ee631aef181e4e0279bd058ac97cbedd88677f38",
+      "urls": [
+        "dweb:/ipfs/QmRjTV73WvnEdG5c69eSfagGgkuYkrYXwzHeFS9kHUwxe8"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2025.2.13+commit.9005353d.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2025.2.13",
+      "build": "commit.9005353d",
+      "longVersion": "0.8.29-nightly.2025.2.13+commit.9005353d",
+      "keccak256": "0x55ddb22f3238b3cbf4baa58ba8cf463acad91035b0e2fd6581ce476044341937",
+      "sha256": "0xed2ff8ff18d0829d0cd2c65074fdf268f19da6c5b8febaf7b40633840e690386",
+      "urls": [
+        "dweb:/ipfs/QmT2Hr4ow2iXqvtkasHNqq7scgczEkatFe4d3cNhoz9W4t"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2025.2.14+commit.868154c5.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2025.2.14",
+      "build": "commit.868154c5",
+      "longVersion": "0.8.29-nightly.2025.2.14+commit.868154c5",
+      "keccak256": "0x5794981a4e6b809aefe4fdd824b101928e640fd97f35f2c895d6d0610ad3b359",
+      "sha256": "0xd448e0dd2026c9c0997757035947a5dcbb9c577eb163ddbfb8c8afe85c2326dc",
+      "urls": [
+        "dweb:/ipfs/QmZjCS2UonTL27ccDGGR89txb2i4qDSJQgPbhHc37DfC7w"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2025.2.15+commit.80eb5279.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2025.2.15",
+      "build": "commit.80eb5279",
+      "longVersion": "0.8.29-nightly.2025.2.15+commit.80eb5279",
+      "keccak256": "0x1057cb05a8a8526f37428c6d962419b632e4b33e270d5cb1e8236599ab08d464",
+      "sha256": "0x69c6e5a58bea9e483b5f6dc07f6fc66b907bbb12efaa14b982c9beb7dd8de3a7",
+      "urls": [
+        "dweb:/ipfs/QmVbsrHShDEGkLCViRKhH9gXQGXAKi6oNr3rAnWLR4rvqx"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2025.2.16+commit.65e0fd7d.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2025.2.16",
+      "build": "commit.65e0fd7d",
+      "longVersion": "0.8.29-nightly.2025.2.16+commit.65e0fd7d",
+      "keccak256": "0xbc34344a43dee57d91a03615a18c1a910fc7c4e8ac9989c970e5f7cd158747f4",
+      "sha256": "0xbb790182033e3d816302037c0d98163778bc9600c92a63142b70116224c57859",
+      "urls": [
+        "dweb:/ipfs/QmNshsKQs8EvrZnDPBduP9KRLrDdcPfYB5ZANTARQpi2Jq"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2025.2.17+commit.72030706.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2025.2.17",
+      "build": "commit.72030706",
+      "longVersion": "0.8.29-nightly.2025.2.17+commit.72030706",
+      "keccak256": "0xe24d321e86a46be139388167f6a388d3632edd6f5e3fe21eaeba2552f61026c9",
+      "sha256": "0x5da59fd64255a31523f70274dea7fc79b3a9876b4f3f4990b1fd38af31e9667d",
+      "urls": [
+        "dweb:/ipfs/QmVghL16HnffWDQxfq5Siz9Ha2andHVCQYJKH4eJmMTTa9"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2025.2.18+commit.053807e5.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2025.2.18",
+      "build": "commit.053807e5",
+      "longVersion": "0.8.29-nightly.2025.2.18+commit.053807e5",
+      "keccak256": "0x61d0c9e2986775047638a75c7d5f5e64522bb9fded54d8f37b081febd89c442f",
+      "sha256": "0x92af16d8480301de32f9d43872a776e0a1d5b1a755a3d8fa681b637db88bc562",
+      "urls": [
+        "dweb:/ipfs/QmXaeYofJBk64LQDPj9ou3YLa8Wep2syYd15vyBGaF9JV4"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2025.2.21+commit.53ab29fb.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2025.2.21",
+      "build": "commit.53ab29fb",
+      "longVersion": "0.8.29-nightly.2025.2.21+commit.53ab29fb",
+      "keccak256": "0x25eb88157d0eb720dbc06587c920e18f8df53ad2f6c00e1a60a4592c7d677d9d",
+      "sha256": "0x92cd5ae5b2c87a66f76c6f4310cfb26328bd92b4f7152af5d21d568561c2c9ed",
+      "urls": [
+        "dweb:/ipfs/QmU4b6HApvkrXiNh8jv7LqyPcyzKqe1jE5WuRTHCTBmzpi"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2025.2.24+commit.eb216716.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2025.2.24",
+      "build": "commit.eb216716",
+      "longVersion": "0.8.29-nightly.2025.2.24+commit.eb216716",
+      "keccak256": "0x9d467d9a80991d7e13d93f8cab26adda3407fc2da07076071109df2fdd2b1ed3",
+      "sha256": "0x5996c9c78fb17b7a651edc8c0e661c912be814123f666e3105cffa50cc34e15b",
+      "urls": [
+        "dweb:/ipfs/QmZ5pC7cB6V5mRsZmCbNZvxyEb4npKJVjYqkQbysPH4YDi"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2025.2.26+commit.a7e6cb53.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2025.2.26",
+      "build": "commit.a7e6cb53",
+      "longVersion": "0.8.29-nightly.2025.2.26+commit.a7e6cb53",
+      "keccak256": "0xab6d2efdbaef15ea9f938fd2517d38298acdb8ff5e8ef4002c52246b2088309e",
+      "sha256": "0x5fdd27f16e862c5915352525ff95012507ce594cb7f4c1f6117ffe2b2788a031",
+      "urls": [
+        "dweb:/ipfs/QmSSSSetsBBRJKHieWQqinKGv7mztheo6KG8DdsjpXnBRW"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2025.2.27+commit.5879562d.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2025.2.27",
+      "build": "commit.5879562d",
+      "longVersion": "0.8.29-nightly.2025.2.27+commit.5879562d",
+      "keccak256": "0x464da43dda9507ac34737f3947ed7de1a824a513f8f9d9b4f8d90db29b06d7ce",
+      "sha256": "0x42733fbb5cd0d30537ebbf2521212a36e1fa7124c9457d1baf5852d816fe2b54",
+      "urls": [
+        "dweb:/ipfs/Qmcz1wP2E2ACKzVMXxSebQrxrZ2BX5WuamXYTKa7xq7qie"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2025.3.1+commit.cff2a28f.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2025.3.1",
+      "build": "commit.cff2a28f",
+      "longVersion": "0.8.29-nightly.2025.3.1+commit.cff2a28f",
+      "keccak256": "0x27720e40dde6567e64517c1ab647d95f7609b81fc3734f8bdc16155cd208ad55",
+      "sha256": "0xa9e8291378fb9244f79e1f91a05679dfc4956022723e733773e8a3cf180cf62e",
+      "urls": [
+        "dweb:/ipfs/QmZgKaaaBp9GqsFhXTLof2JcYq8dMQkjW3YEhqCN15cWDW"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2025.3.2+commit.a83a8201.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2025.3.2",
+      "build": "commit.a83a8201",
+      "longVersion": "0.8.29-nightly.2025.3.2+commit.a83a8201",
+      "keccak256": "0xb7ad6a4bcd4eb591d05c7be0c740374645052b56acb8cb727310ec118763aa78",
+      "sha256": "0xe1672acce2d3304152c7c80be88d51292d974f3f9a3ba02f73090fabf06f720b",
+      "urls": [
+        "dweb:/ipfs/QmXvwNKQpFs6dLSf1RndxFvx3VBi87y1J739edXRRqXBXe"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2025.3.3+commit.1965d747.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2025.3.3",
+      "build": "commit.1965d747",
+      "longVersion": "0.8.29-nightly.2025.3.3+commit.1965d747",
+      "keccak256": "0x439415df1c4b8dc9f0dafc56eb595cc845b0b098bde85c7c4c927e260e676b2e",
+      "sha256": "0x683f7184b5824b468f54111ae57d15963cd083bb53499765f77db8ce804df2fc",
+      "urls": [
+        "dweb:/ipfs/QmY9epUJqS8VGkQmC53BoY2Zir5ovRZykUMpVwj6R4wABp"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2025.3.5+commit.3dc2cf86.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2025.3.5",
+      "build": "commit.3dc2cf86",
+      "longVersion": "0.8.29-nightly.2025.3.5+commit.3dc2cf86",
+      "keccak256": "0xea59f2ba1c90049e65ca963d8c3827b2ab0046d60ee1fe3c5a281850c67997a5",
+      "sha256": "0x07874d09bfedee222f59f41a7625106f1376fbef4cac0abe0622505b12e2e864",
+      "urls": [
+        "dweb:/ipfs/QmSTvi7JxqMihHSmF6bnZMCvgVwAFPG3s3hE1VxSSdDAeS"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2025.3.6+commit.721bb93f.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2025.3.6",
+      "build": "commit.721bb93f",
+      "longVersion": "0.8.29-nightly.2025.3.6+commit.721bb93f",
+      "keccak256": "0x02c670263cd184c0fdb2d2df747c8bbc14e03889b89d1a5d56f03b65b94b9e9e",
+      "sha256": "0x1c44fe99be788f43f7c0daffb1dd68d5fcf4b8442ede669dabb67640bd9b3f2f",
+      "urls": [
+        "dweb:/ipfs/QmSzg1RTspenJGop1oT68zjdNtYwHJ6kSbdiuZpM4yuSXq"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2025.3.8+commit.d084819c.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2025.3.8",
+      "build": "commit.d084819c",
+      "longVersion": "0.8.29-nightly.2025.3.8+commit.d084819c",
+      "keccak256": "0x60a4f610a699cefbca56788b11963f3c0c1127d3d9a6a93df66a9f11e10e64a4",
+      "sha256": "0xb4445b705df37384a694d88c517f93ba194195cb5a3db9264e529d715e888bea",
+      "urls": [
+        "dweb:/ipfs/QmQC1DTC9exgsSBt91ik5virjyAmeLVxaZidcEmBSQ6KRX"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2025.3.10+commit.fbbe2ddc.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2025.3.10",
+      "build": "commit.fbbe2ddc",
+      "longVersion": "0.8.29-nightly.2025.3.10+commit.fbbe2ddc",
+      "keccak256": "0xf2eb986ad16400b565a5c8dc41fa97fd8aaf6eafef0412241c3c6b448971e14e",
+      "sha256": "0xf8ff2dfb444ef2a257f37520a593fb9de68830dfd3009a676725b56cf2586640",
+      "urls": [
+        "dweb:/ipfs/QmeRr5a7Rqdu5NnmsGtMMXojeUTaDAHZ9tmKT7y9o464Co"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29-nightly.2025.3.11+commit.7c461bff.js",
+      "version": "0.8.29",
+      "prerelease": "nightly.2025.3.11",
+      "build": "commit.7c461bff",
+      "longVersion": "0.8.29-nightly.2025.3.11+commit.7c461bff",
+      "keccak256": "0x94b85a5af14a836d6e36dcf400f6771525d2cb3b23e8dc3a1337b83d3646fca4",
+      "sha256": "0x9727f4688ce88278a8e82f5c7578d671cd53cdd6ecbaca29297dbc40938c9c19",
+      "urls": [
+        "dweb:/ipfs/QmdDyGxzHs8U7LDqckEbBgJQogdn2qdZbKYDUtxCTuzSdM"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.29+commit.ab55807c.js",
+      "version": "0.8.29",
+      "build": "commit.ab55807c",
+      "longVersion": "0.8.29+commit.ab55807c",
+      "keccak256": "0x9545790fce7fb78eba3b4af7f72d179cafd4b05ea9de6a3276e871f040736417",
+      "sha256": "0x87616a5fc7ab3551f4133bbd2c3e1be123eae219facc2a56f8f3a4366520c67b",
+      "urls": [
+        "dweb:/ipfs/QmRoJqB44QhLFfuLEK8axiuLw7V23tSJQkitz6qMPX9wT4"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.30-nightly.2025.3.12+commit.340ae32d.js",
+      "version": "0.8.30",
+      "prerelease": "nightly.2025.3.12",
+      "build": "commit.340ae32d",
+      "longVersion": "0.8.30-nightly.2025.3.12+commit.340ae32d",
+      "keccak256": "0xbe25594977c584172e60153f4c5c4bf45ff3d127b11e1c1137b841678edfa787",
+      "sha256": "0x6d5f7147a3a80355f5009f37ae168675426f643da68333b285d543c1c9ee11c9",
+      "urls": [
+        "dweb:/ipfs/QmaPxUZrMGCiJEba6Q4SoSrDVc2AHJuC2bpBz7K8ZKAeqB"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.30-nightly.2025.3.14+commit.c8893ec9.js",
+      "version": "0.8.30",
+      "prerelease": "nightly.2025.3.14",
+      "build": "commit.c8893ec9",
+      "longVersion": "0.8.30-nightly.2025.3.14+commit.c8893ec9",
+      "keccak256": "0xa701fc4aae650589dab10e09d21bccf274a6d0ce53ba26ea208b64a3977acfcc",
+      "sha256": "0x76177c071484e14ce82017fec04bcb5ad7918d1cb2a9a30c9341d4dd40702acd",
+      "urls": [
+        "dweb:/ipfs/QmTN9qYdPcnMyboR7ks5WBGbU7qLt2VhcLjpFSbP1jRroc"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.30-nightly.2025.3.15+commit.a6522927.js",
+      "version": "0.8.30",
+      "prerelease": "nightly.2025.3.15",
+      "build": "commit.a6522927",
+      "longVersion": "0.8.30-nightly.2025.3.15+commit.a6522927",
+      "keccak256": "0x4806a86883d2ffed360dd43f86887850083a0980dcbe530812af8aa10d2a9dff",
+      "sha256": "0x98e87c2b63a0e76d4898e7f528ddb835a6f00701c9ce616ef642bed2f6c1d526",
+      "urls": [
+        "dweb:/ipfs/QmVS3JLSobnAbAUczWfEJps6gvjxZuvLuQTiQzSXhHRgFz"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.30-nightly.2025.3.18+commit.9620f4fc.js",
+      "version": "0.8.30",
+      "prerelease": "nightly.2025.3.18",
+      "build": "commit.9620f4fc",
+      "longVersion": "0.8.30-nightly.2025.3.18+commit.9620f4fc",
+      "keccak256": "0x568e60118c869a098e9c253958d6fbcc169973d09c6be80a0563f2f30d0a9c23",
+      "sha256": "0x7c400047df4ea9f09fbfdc000553fc0e5b9f417795a8cb6b3340718e7d5d3408",
+      "urls": [
+        "dweb:/ipfs/QmWvTvZFBgQn7p396DTygeSCSUWavHNc3gGKx9ZRiJCdae"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.30-nightly.2025.3.19+commit.b53eba3c.js",
+      "version": "0.8.30",
+      "prerelease": "nightly.2025.3.19",
+      "build": "commit.b53eba3c",
+      "longVersion": "0.8.30-nightly.2025.3.19+commit.b53eba3c",
+      "keccak256": "0xd4a905cc97bc6a4c9f00826e38bb5ac4578d76f74c5fdac9d2392218d5881105",
+      "sha256": "0x0eeb5940f9a53360719735896b1c97fa9839b78e29079c1b0251f19294cb63f1",
+      "urls": [
+        "dweb:/ipfs/QmUg1QthsVF5GrUkQ2SjGUqCn3UA4Dk4SfUmVWAe13Wju3"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.30-nightly.2025.3.20+commit.ad281dd6.js",
+      "version": "0.8.30",
+      "prerelease": "nightly.2025.3.20",
+      "build": "commit.ad281dd6",
+      "longVersion": "0.8.30-nightly.2025.3.20+commit.ad281dd6",
+      "keccak256": "0x51f77380383ac6faa573f67a5f91055cc145d7414707a9b48fa9252a9c67b471",
+      "sha256": "0x54ff43bed927d3deff585aea108d8f91cf46ca28b158cb799dbe235e04f34acb",
+      "urls": [
+        "dweb:/ipfs/QmWLWwy5oejUCGXfUVu95aZpM8n1fotkCNCa2APnBcMmPC"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.30-nightly.2025.3.21+commit.e134620b.js",
+      "version": "0.8.30",
+      "prerelease": "nightly.2025.3.21",
+      "build": "commit.e134620b",
+      "longVersion": "0.8.30-nightly.2025.3.21+commit.e134620b",
+      "keccak256": "0x55ecd878950d2cee2956299bfdb6bd69fda63a64208ad3854ae297ae8264ce0c",
+      "sha256": "0x1bc8359e644b95f95100b64dde24620628c3b203868b4062743626b75c596622",
+      "urls": [
+        "dweb:/ipfs/QmZPjWvankRgDsnHbFzZV6jvj6o2poFhEpoaqwgb5Dwx5h"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.30-nightly.2025.3.22+commit.6326b867.js",
+      "version": "0.8.30",
+      "prerelease": "nightly.2025.3.22",
+      "build": "commit.6326b867",
+      "longVersion": "0.8.30-nightly.2025.3.22+commit.6326b867",
+      "keccak256": "0x581e49aa9e32d55a3309eee99d9894f0551ccaad8bbf61ed2510944c6d51afc4",
+      "sha256": "0x9b51bf5df7c76562ca6e8af0751faf31aacefbe056a81e5b025efa66bde5cfea",
+      "urls": [
+        "dweb:/ipfs/QmT9WRUk6Nqmd9vHpi3z4n6gSdNcmDJXwewce289WHmJwp"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.30-nightly.2025.3.26+commit.14fcd5d9.js",
+      "version": "0.8.30",
+      "prerelease": "nightly.2025.3.26",
+      "build": "commit.14fcd5d9",
+      "longVersion": "0.8.30-nightly.2025.3.26+commit.14fcd5d9",
+      "keccak256": "0x563b41347bdf1db1643f422d3574c726a4ab9a579b47da35533b6ac87a13cf8f",
+      "sha256": "0xc29588d403a0e9675f3b9b5ac0e6f060afd86063feb233c62c46b66122fcabc0",
+      "urls": [
+        "dweb:/ipfs/QmXujTrz8sYkYfkzF6eM9ahq1bYVbYVNwgEaQHQFbmEAM9"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.30-nightly.2025.3.27+commit.a04f9460.js",
+      "version": "0.8.30",
+      "prerelease": "nightly.2025.3.27",
+      "build": "commit.a04f9460",
+      "longVersion": "0.8.30-nightly.2025.3.27+commit.a04f9460",
+      "keccak256": "0x9366daef7b098aee61a67d185801dda5eca3720a2c17f8fcd350d4c02690006e",
+      "sha256": "0x38b92bf20bbc4b2cd78e3c998b08ac8cce9a32f7f5a465da9fcfaa51631fee50",
+      "urls": [
+        "dweb:/ipfs/QmPbk9goQjH2BT4kjMsGFVjvSMDfctiENFLgPoVMuQ57rM"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.30-nightly.2025.4.3+commit.7a4ddb27.js",
+      "version": "0.8.30",
+      "prerelease": "nightly.2025.4.3",
+      "build": "commit.7a4ddb27",
+      "longVersion": "0.8.30-nightly.2025.4.3+commit.7a4ddb27",
+      "keccak256": "0x5320ca6d8fd20388806eeb7d543582da28dee80c8a7f2790b8b0b7586f1cdecc",
+      "sha256": "0x7c8990ab53ebe5076881e1712ec3cb457a2212fef86807507bb44ba77c3fea0d",
+      "urls": [
+        "dweb:/ipfs/QmSNAp7RCcyzzxrHiMgCTHg6kA52CVkyjfLUvMNeMb8A9C"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.30-nightly.2025.4.4+commit.949a52fd.js",
+      "version": "0.8.30",
+      "prerelease": "nightly.2025.4.4",
+      "build": "commit.949a52fd",
+      "longVersion": "0.8.30-nightly.2025.4.4+commit.949a52fd",
+      "keccak256": "0xee8752d3db025b250a2a9acb08c14b2461144765f40f1ee8a07ea0169e08ca68",
+      "sha256": "0x985e3a75679b4cf1abfdfa66decdc97c18f22c7d5086edaeecca3021b43332c8",
+      "urls": [
+        "dweb:/ipfs/QmNeS8ZeMqwkuDpZ3k5bAuVvHmag97TN3ydqJairmapcKP"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.30-nightly.2025.4.8+commit.4f23c18e.js",
+      "version": "0.8.30",
+      "prerelease": "nightly.2025.4.8",
+      "build": "commit.4f23c18e",
+      "longVersion": "0.8.30-nightly.2025.4.8+commit.4f23c18e",
+      "keccak256": "0x5bfcc5503e0157f1ea4ba1a539f2133e26cb56c91d91aad9fde4ab148d186951",
+      "sha256": "0x4d9365b2dcec7204e0d884bf9b8af15ec4fe7b12864aa29c079e672425669096",
+      "urls": [
+        "dweb:/ipfs/QmP9o3VwYX23YGSMqK4DkvSSGPjuPnar13hLge7BZBitQY"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.30-nightly.2025.4.14+commit.cc6a9cf7.js",
+      "version": "0.8.30",
+      "prerelease": "nightly.2025.4.14",
+      "build": "commit.cc6a9cf7",
+      "longVersion": "0.8.30-nightly.2025.4.14+commit.cc6a9cf7",
+      "keccak256": "0x8d499e26b0051f9f319145771b76b3fde76864f12c36b1692ab3560a6bb5392f",
+      "sha256": "0x4981987eb46b2181a5bcb4c4335c2ded4a7bcd614e60b569b55b637a4f8af8ec",
+      "urls": [
+        "dweb:/ipfs/QmQsjwZms6QaxZQixhvF1rjmfsZG6G9eXMHoZLeZAt7Gza"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.30-nightly.2025.4.15+commit.db53ca57.js",
+      "version": "0.8.30",
+      "prerelease": "nightly.2025.4.15",
+      "build": "commit.db53ca57",
+      "longVersion": "0.8.30-nightly.2025.4.15+commit.db53ca57",
+      "keccak256": "0x7aa5e8e43c60985bfb06f64835f348132ccb3daf00edb4d8642a64133138d414",
+      "sha256": "0x226734f33663b94f6107dafbf69ddd4dbbe12b943e6cf47319cee5a1377d82f9",
+      "urls": [
+        "dweb:/ipfs/QmXB57FPeiTwjpghiBm8PcfZW69kRRFkGroP6UzYwGpUA4"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.30-nightly.2025.4.16+commit.0881d627.js",
+      "version": "0.8.30",
+      "prerelease": "nightly.2025.4.16",
+      "build": "commit.0881d627",
+      "longVersion": "0.8.30-nightly.2025.4.16+commit.0881d627",
+      "keccak256": "0x9edb3e0ff764923d4823e5c34b91ea454de18fb833856c3bf602ac2a5e2a4725",
+      "sha256": "0xb41f791e9ea0bcf25fbdf928b6896d4259995c994351f53b9d28e9305eb26dec",
+      "urls": [
+        "dweb:/ipfs/QmYeVUYbvHgQjyHgV6ubPnsJg9AhHKVtczJ3vfEsSypqhj"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.30-nightly.2025.4.17+commit.8cf3305e.js",
+      "version": "0.8.30",
+      "prerelease": "nightly.2025.4.17",
+      "build": "commit.8cf3305e",
+      "longVersion": "0.8.30-nightly.2025.4.17+commit.8cf3305e",
+      "keccak256": "0x1146d927f3e3a3c3f8e1dbd5dd1790fb578af42bd4fdea28c07ed0c0a5b79eb6",
+      "sha256": "0xfe2824308e12377d91006cef16e12a661ef1d0d9f5f7abee45ffb44b74d3f848",
+      "urls": [
+        "dweb:/ipfs/QmQnHfYQ8yCUpJkRjikSE9TqYkg8ziL6rkDx926SDhMPQW"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.30-nightly.2025.4.22+commit.2ab62d75.js",
+      "version": "0.8.30",
+      "prerelease": "nightly.2025.4.22",
+      "build": "commit.2ab62d75",
+      "longVersion": "0.8.30-nightly.2025.4.22+commit.2ab62d75",
+      "keccak256": "0x40da522dd3cf4362883a5ad836532a93275a50564fd1f5831c600b84ee847b78",
+      "sha256": "0x43b7977407ad72512fae8981e4d5c0fd17aee35c1bf0f95d69b9887a5c084f6b",
+      "urls": [
+        "dweb:/ipfs/QmeFuhPYfD33s8JiXh1DVpanJXZnoZcKHwUNLrAeVZ1usU"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.30-nightly.2025.4.23+commit.6d62ea08.js",
+      "version": "0.8.30",
+      "prerelease": "nightly.2025.4.23",
+      "build": "commit.6d62ea08",
+      "longVersion": "0.8.30-nightly.2025.4.23+commit.6d62ea08",
+      "keccak256": "0x5057dfae9c3b126300816ce127fc5730ab23cc0af0c0a5f233b4b1bcddda8e48",
+      "sha256": "0x6533157854d61e4c955d8ea24e7649aa335ce631159c222c1ecaa2d5538b409d",
+      "urls": [
+        "dweb:/ipfs/QmPTp4iE5MevgmpYs3BsiatPPGxjLNHWK9wnyNdGKL1etJ"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.30-nightly.2025.4.24+commit.4c4860be.js",
+      "version": "0.8.30",
+      "prerelease": "nightly.2025.4.24",
+      "build": "commit.4c4860be",
+      "longVersion": "0.8.30-nightly.2025.4.24+commit.4c4860be",
+      "keccak256": "0x35c94844abe8d9730c3fc2a6a89176fac6b217147da18356d019ec6126094ad6",
+      "sha256": "0x795e33e4f13e3821b3ffbec2019471d386501656dfb82319171158ec72201647",
+      "urls": [
+        "dweb:/ipfs/QmeFNZ9strYgLFeSayPnzy6xXLj54yKHgF6nFSJg2cRFij"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.30-nightly.2025.4.28+commit.b136829e.js",
+      "version": "0.8.30",
+      "prerelease": "nightly.2025.4.28",
+      "build": "commit.b136829e",
+      "longVersion": "0.8.30-nightly.2025.4.28+commit.b136829e",
+      "keccak256": "0xc0b3a2d3d5b4a76067bc5ba34b6aa09b0048039506812036b6ffac071b4acb69",
+      "sha256": "0x02d9c79f96e00741c951f54ad9f1cccc0eb6aebe26ced4e5aeb55eb6ad850920",
+      "urls": [
+        "dweb:/ipfs/Qmc21Rd9PYsHwHPnxBteiF23Wjsr5M88SGNZ84UbY3JH1F"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.30-nightly.2025.5.6+commit.d0bae617.js",
+      "version": "0.8.30",
+      "prerelease": "nightly.2025.5.6",
+      "build": "commit.d0bae617",
+      "longVersion": "0.8.30-nightly.2025.5.6+commit.d0bae617",
+      "keccak256": "0x2013696b771d0296f3b9755f6159de6ae9fdfcae28a672ba224389e640525bdc",
+      "sha256": "0x8f697f4c868b0b37b7584290ad8ad698fd6a16c1f76b4a2903ee2f79884d31ca",
+      "urls": [
+        "dweb:/ipfs/QmTGskFSV37BTm8FDv3tzdmaDkRsHFs36RcA452tzRjJ9a"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.30+commit.73712a01.js",
+      "version": "0.8.30",
+      "build": "commit.73712a01",
+      "longVersion": "0.8.30+commit.73712a01",
+      "keccak256": "0xfe19f84c0557978ea925673cb1c0d0c0c36c2aad1b9063e70bc8e584452dba7f",
+      "sha256": "0x81475c98b6d2094a821fd9d7b6278556d8095ccc23e0b8a1029b1c08a89cd4b2",
+      "urls": [
+        "dweb:/ipfs/QmXFsguaaxZj2FZmf2pGLTPDDkDD8nHX4grC4jDVugnMxv"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.31-nightly.2025.5.7+commit.9f2ca6c9.js",
+      "version": "0.8.31",
+      "prerelease": "nightly.2025.5.7",
+      "build": "commit.9f2ca6c9",
+      "longVersion": "0.8.31-nightly.2025.5.7+commit.9f2ca6c9",
+      "keccak256": "0xa642971d6f42dab66421cc1c5544448ce904b3b0becd6899fbc5c6acafdc4037",
+      "sha256": "0x6ed55a7a4122964b489c0c86c96a11ed2440913ed40fd0cd7ed0a42d3c5cdbcc",
+      "urls": [
+        "dweb:/ipfs/QmcUFRAQUia5qGnX3spnEkSoRMcy6mVMBB3PafgEaTBEzb"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.31-nightly.2025.5.12+commit.47f859b9.js",
+      "version": "0.8.31",
+      "prerelease": "nightly.2025.5.12",
+      "build": "commit.47f859b9",
+      "longVersion": "0.8.31-nightly.2025.5.12+commit.47f859b9",
+      "keccak256": "0x69d6851af29196192eecfe213a57297d21fbf6d0bb24ba068dee9df5294cb24a",
+      "sha256": "0xc82793fda5ed24895e73aa0e22e11268bd3a9894f42c483c7752b674ed98237d",
+      "urls": [
+        "dweb:/ipfs/QmbxBi5v77qo1APvkYXHuUTYJ9y9TiRKsVJfHVTFuyZAPy"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.31-nightly.2025.5.13+commit.f5d54888.js",
+      "version": "0.8.31",
+      "prerelease": "nightly.2025.5.13",
+      "build": "commit.f5d54888",
+      "longVersion": "0.8.31-nightly.2025.5.13+commit.f5d54888",
+      "keccak256": "0xde1831b649dde78bd8aac970bef67a53c799ecacb3e4dca055de457cf3456838",
+      "sha256": "0x5ca23f22948c4368a9f47ccff766792ee71e13ee85f76428b32b8863da510bac",
+      "urls": [
+        "dweb:/ipfs/QmVwrSvDokraqP5o7zNcj7ris8BpMNfLqpfwzhLv8N75Wa"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.31-nightly.2025.5.14+commit.19db669e.js",
+      "version": "0.8.31",
+      "prerelease": "nightly.2025.5.14",
+      "build": "commit.19db669e",
+      "longVersion": "0.8.31-nightly.2025.5.14+commit.19db669e",
+      "keccak256": "0x5e80c96cc893e088d536ae155b571e7e4e55a7a80ffeab405e442f1029eea6c2",
+      "sha256": "0xdeb541306e1f0c64969c19c80153ab741242827e8e3557e38446a5dba8ae8164",
+      "urls": [
+        "dweb:/ipfs/QmaW4gDK5ZGLxgMmBT7fmbADGUnQVupHHB8YFNbu2Q9sTr"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.31-nightly.2025.5.15+commit.b8e81b94.js",
+      "version": "0.8.31",
+      "prerelease": "nightly.2025.5.15",
+      "build": "commit.b8e81b94",
+      "longVersion": "0.8.31-nightly.2025.5.15+commit.b8e81b94",
+      "keccak256": "0x758d91db3e7a414a419af3630dfca3efaa19926934dfb8d0578cea6844f080f1",
+      "sha256": "0x2af6a097038ce05473258adcfcbb48fc40387309fc328d7bf63b4f4ac253d0a4",
+      "urls": [
+        "dweb:/ipfs/QmNShMMFkJroaAT1XXM5rh6TEu59oebRPErxB9749W5EwD"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.31-nightly.2025.5.19+commit.660b9185.js",
+      "version": "0.8.31",
+      "prerelease": "nightly.2025.5.19",
+      "build": "commit.660b9185",
+      "longVersion": "0.8.31-nightly.2025.5.19+commit.660b9185",
+      "keccak256": "0xdfa6083b9036c690be4ec36813ac0e2026a2d4241411a5efb483ca05ad375f65",
+      "sha256": "0x1a47a8fadefc6be32d4c70272c429bc18e3d5e518d3ab2a8ae2b6554b9f8843d",
+      "urls": [
+        "dweb:/ipfs/QmQMR83m5d2EYX2gbnxa5f6NRhs79RGw8fDcb7FzoK92Ww"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.31-nightly.2025.5.21+commit.d6a396ee.js",
+      "version": "0.8.31",
+      "prerelease": "nightly.2025.5.21",
+      "build": "commit.d6a396ee",
+      "longVersion": "0.8.31-nightly.2025.5.21+commit.d6a396ee",
+      "keccak256": "0xe36dca06c08f652160548ecb125ebed15e698e9d78a8ad5bb3b059b81278f754",
+      "sha256": "0xa8deca68e6f808cd66c5553bac2db9d1bd43186e6839b54e7b35a25a4b67c5fd",
+      "urls": [
+        "dweb:/ipfs/QmXhZrHVRcFQu5h8dLE9WnX5cQrQnKrn2dQU7aJUdjRChc"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.31-nightly.2025.5.29+commit.aa4ec3e4.js",
+      "version": "0.8.31",
+      "prerelease": "nightly.2025.5.29",
+      "build": "commit.aa4ec3e4",
+      "longVersion": "0.8.31-nightly.2025.5.29+commit.aa4ec3e4",
+      "keccak256": "0x6f209859ea3c7f5b4d0db722507c1e061a2f41c5e8b7b0a958c2195b2357b841",
+      "sha256": "0x81dcaa664d1f8269394d90027bf202ec0c668cad4eb35e159426ab08fc519e05",
+      "urls": [
+        "dweb:/ipfs/QmQXZEoLG8Qxtfi2NwmpddLP2Mkgt7zXJMkRbSN23EG4Ex"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.31-nightly.2025.5.30+commit.a43f5984.js",
+      "version": "0.8.31",
+      "prerelease": "nightly.2025.5.30",
+      "build": "commit.a43f5984",
+      "longVersion": "0.8.31-nightly.2025.5.30+commit.a43f5984",
+      "keccak256": "0xce2f23c6dc5d4773c202f9f9575e010d34baf12aadab6f231c1a45c53d8aeaff",
+      "sha256": "0x6f02fd3e6e0607d0257f021f56944174bf85a0c6807836b8559ffac9a4ed91ba",
+      "urls": [
+        "dweb:/ipfs/QmVopRpxLkkKhs2zgwKHW6ZrFSxMaWmVdLEScJUG8erehC"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.31-nightly.2025.6.2+commit.5c3c9578.js",
+      "version": "0.8.31",
+      "prerelease": "nightly.2025.6.2",
+      "build": "commit.5c3c9578",
+      "longVersion": "0.8.31-nightly.2025.6.2+commit.5c3c9578",
+      "keccak256": "0x00fc3199f9a6fa8209e2fc1a17e410d0367fb7182ab0ca27c39afb66c646db14",
+      "sha256": "0xfb94a011314ff59c73b8b5fb05b35390b59fe93d68e029c86fcec1fbaebc0b7d",
+      "urls": [
+        "dweb:/ipfs/QmYpTBWbRDbzsi7mvkmYG9JenmdB2YU8aTV9H3Z41opbfh"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.31-nightly.2025.6.4+commit.7bbdd9a7.js",
+      "version": "0.8.31",
+      "prerelease": "nightly.2025.6.4",
+      "build": "commit.7bbdd9a7",
+      "longVersion": "0.8.31-nightly.2025.6.4+commit.7bbdd9a7",
+      "keccak256": "0x6bbb9e707d769e3c68e7e212fed7ea5cf07049fcf0eeca3de2c2d7ba8c939c80",
+      "sha256": "0xa78d2244dce430717b07e21493b8df928ceb4c7ee78f5bc19dce6d3615c4d6ab",
+      "urls": [
+        "dweb:/ipfs/Qma4wvF1LSnYgU8zih7HK75WwpgePr5T6PV28Jsxe6pRnD"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.31-nightly.2025.6.6+commit.1cd062a5.js",
+      "version": "0.8.31",
+      "prerelease": "nightly.2025.6.6",
+      "build": "commit.1cd062a5",
+      "longVersion": "0.8.31-nightly.2025.6.6+commit.1cd062a5",
+      "keccak256": "0xb9697174e1b34c394a56d4930f7514117d8fc0c1c838970cecd66454ca96e347",
+      "sha256": "0xae79e5326f7f3a5208caa26c2636b974ecec736d3aea41b8c2a601724dc27089",
+      "urls": [
+        "dweb:/ipfs/QmegU7fRBoa78xgtL9EW581R2KMBx6LRSrQyFDe6brtrm9"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.31-nightly.2025.6.11+commit.b04a46b1.js",
+      "version": "0.8.31",
+      "prerelease": "nightly.2025.6.11",
+      "build": "commit.b04a46b1",
+      "longVersion": "0.8.31-nightly.2025.6.11+commit.b04a46b1",
+      "keccak256": "0x42b14443a62341f4716866f409777b5abc21d6c56e50de4114c1f08817813668",
+      "sha256": "0x0c844cc2f855f75e01f79b07874fda0916b23ddd85178ee0ff76c849b19ac497",
+      "urls": [
+        "dweb:/ipfs/QmfFehRuTkznn4qxwsmfWSad9ar3qJFaWBfqyPtVoHTrBK"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.31-nightly.2025.6.18+commit.584cdcc5.js",
+      "version": "0.8.31",
+      "prerelease": "nightly.2025.6.18",
+      "build": "commit.584cdcc5",
+      "longVersion": "0.8.31-nightly.2025.6.18+commit.584cdcc5",
+      "keccak256": "0x3592fc27e7ad710b82592a3370bbd02ea8ab4076b5e276368a92c857cc226487",
+      "sha256": "0x1dd5b92c87f0c73f379592beaaa4287f05d68b125bce1409bc84246f826018be",
+      "urls": [
+        "dweb:/ipfs/Qma9p9SPabhd4gh7YMaoJ8WBjZGN1MQgEXvjDvDPkuZ8ut"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.31-nightly.2025.7.3+commit.0917604a.js",
+      "version": "0.8.31",
+      "prerelease": "nightly.2025.7.3",
+      "build": "commit.0917604a",
+      "longVersion": "0.8.31-nightly.2025.7.3+commit.0917604a",
+      "keccak256": "0x9439f961f8501c3e1320923677e37957bc83589cded95494921f155e856e5a30",
+      "sha256": "0x2c87e79b60a063892cdf12a4a032e83e1871c150b1ac4cbbaf29c39151205d3c",
+      "urls": [
+        "dweb:/ipfs/QmdhfycXyH6PoQ715N49FACQ9GwZjohR8j8QoDRbB58piY"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.31-nightly.2025.7.10+commit.d0f6e0be.js",
+      "version": "0.8.31",
+      "prerelease": "nightly.2025.7.10",
+      "build": "commit.d0f6e0be",
+      "longVersion": "0.8.31-nightly.2025.7.10+commit.d0f6e0be",
+      "keccak256": "0xa837cc01844ac915dbc2a14165f108e55a4330ca3638f2096ae88e4ab7b64b23",
+      "sha256": "0x327c2eeb55d7b91f1e639df8ea076c1270433a12178b95b2e20a59e7ce428cb9",
+      "urls": [
+        "dweb:/ipfs/QmVqnqmt23ZkjaHcweBQsUYxtckojK6EbMgNHhXppkxzv2"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.31-nightly.2025.7.11+commit.406bdfb3.js",
+      "version": "0.8.31",
+      "prerelease": "nightly.2025.7.11",
+      "build": "commit.406bdfb3",
+      "longVersion": "0.8.31-nightly.2025.7.11+commit.406bdfb3",
+      "keccak256": "0x4ded8f1d21dbefd3056f3b6f801bc1508fdeb8a1103c562cb18bfa51a39824a2",
+      "sha256": "0x9c5edec93d391497538064540c1ca83b9f3d28edf87a0ac14894e689e1aca552",
+      "urls": [
+        "dweb:/ipfs/QmV9f27niAtmXixNAL6EdvkLfhbdzSsXDzH3GANppMNrhx"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.31-nightly.2025.7.20+commit.1d21bb4c.js",
+      "version": "0.8.31",
+      "prerelease": "nightly.2025.7.20",
+      "build": "commit.1d21bb4c",
+      "longVersion": "0.8.31-nightly.2025.7.20+commit.1d21bb4c",
+      "keccak256": "0x6d3dad24724abad801c883a2ee5420ddc1a3c39dd90db9866a8e55907fc1793c",
+      "sha256": "0xbcef40e0ead5a76cae10aa8ba31fbe729a9efda89d2786b0de49cba75ca3fda8",
+      "urls": [
+        "dweb:/ipfs/QmUNsSLE7XkMkhzeG211t1jXWiY2DXhZtYtmFgnDJqhPNJ"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.31-nightly.2025.7.21+commit.240492de.js",
+      "version": "0.8.31",
+      "prerelease": "nightly.2025.7.21",
+      "build": "commit.240492de",
+      "longVersion": "0.8.31-nightly.2025.7.21+commit.240492de",
+      "keccak256": "0x4edf0105bc66f07d9260df7f9c69eb3503155b9ef74c80ac2850e485a803c726",
+      "sha256": "0xd2b78cd167ed686150337f4339c62c449b83c8bc82608442641e7f317ec73479",
+      "urls": [
+        "dweb:/ipfs/QmYnbKXVBZpvWhTvtoizj1sTZug9B43AfibeDbDqtDuQeg"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.31-nightly.2025.7.22+commit.f7058d8f.js",
+      "version": "0.8.31",
+      "prerelease": "nightly.2025.7.22",
+      "build": "commit.f7058d8f",
+      "longVersion": "0.8.31-nightly.2025.7.22+commit.f7058d8f",
+      "keccak256": "0x39a34130e3c62269b55ee2a3e10f84e6265a79f61ff0be8e26b3983bfe5c9b74",
+      "sha256": "0xe3bafa87d0f4f60325402fe1760ce5fbb3a99e9522feccc8eb021e486aa4b369",
+      "urls": [
+        "dweb:/ipfs/QmSpqNNjDBKnuzJrLBXjqbh9AgWcHQBo6yTieuGTAZfTAw"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.31-nightly.2025.7.24+commit.459ad246.js",
+      "version": "0.8.31",
+      "prerelease": "nightly.2025.7.24",
+      "build": "commit.459ad246",
+      "longVersion": "0.8.31-nightly.2025.7.24+commit.459ad246",
+      "keccak256": "0x2d0077cb08aab2b941c0ffcc6652bb1c3a336dc5c5b1beb537d38cd21646e704",
+      "sha256": "0x6c19192b89ce1c2c636d1693c30fdca6bb8c96924f71b51e9b315c8db166fcf6",
+      "urls": [
+        "dweb:/ipfs/QmTz6EDnRQrjNHy1B31yJQdJWkFgrb8bNq6TNXZPWhQbWX"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.31-nightly.2025.7.28+commit.62607127.js",
+      "version": "0.8.31",
+      "prerelease": "nightly.2025.7.28",
+      "build": "commit.62607127",
+      "longVersion": "0.8.31-nightly.2025.7.28+commit.62607127",
+      "keccak256": "0x5820724af22236cd4a00ed022ad87d82575ef12873f2bb30141f6ef1912320c5",
+      "sha256": "0xf6d35e8fe9b065db682259a1e39ef005010fc4b1a0f06c0a2d6d8b844ef5ca71",
+      "urls": [
+        "dweb:/ipfs/QmV3ZGpLuLTWVdDh9mRvyMPMqKtWpc2v3vUHTLoYTnWFGe"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.31-nightly.2025.7.31+commit.aef512f8.js",
+      "version": "0.8.31",
+      "prerelease": "nightly.2025.7.31",
+      "build": "commit.aef512f8",
+      "longVersion": "0.8.31-nightly.2025.7.31+commit.aef512f8",
+      "keccak256": "0x087ccdbd9233a89b818113c440aeea1b7e9a044ffd22e5190982265933d6c120",
+      "sha256": "0x86cde0fdc9459c03816e7358fd80d2c4c10c9f3204cd38916c59e5e9688821a8",
+      "urls": [
+        "dweb:/ipfs/QmWM1BtM8hCVpJwmLzWtwMEe3EZ3tAiiRWHa89LHvgf2uq"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.31-nightly.2025.8.5+commit.2c5a4d53.js",
+      "version": "0.8.31",
+      "prerelease": "nightly.2025.8.5",
+      "build": "commit.2c5a4d53",
+      "longVersion": "0.8.31-nightly.2025.8.5+commit.2c5a4d53",
+      "keccak256": "0xab1a654a25edb18bf3933923bfe174c78826ade34e1acbce1e73bc7c0e028d4d",
+      "sha256": "0x2dec39f86d7df7c72262072510ab64348a1c119dab3558b31cf8959eca43e18b",
+      "urls": [
+        "dweb:/ipfs/QmcVt9wd3KSvrTDoCjDFHMLJhSE7KRbBPQ5N2z391G4c4D"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.31-nightly.2025.8.7+commit.53b9c89f.js",
+      "version": "0.8.31",
+      "prerelease": "nightly.2025.8.7",
+      "build": "commit.53b9c89f",
+      "longVersion": "0.8.31-nightly.2025.8.7+commit.53b9c89f",
+      "keccak256": "0x80066c62cadd999c0f29e53f74de167588b1982167670dfe7672067b6563437e",
+      "sha256": "0x778e9fd0a86a66df1386cfb6960e1ace57f643b7327763f3b84a2f9f599cad77",
+      "urls": [
+        "dweb:/ipfs/QmYkXGZteVtcna1cgb5YWCLgTCop4dHZgn3s37sosXtj3X"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.31-nightly.2025.8.11+commit.635fe8f8.js",
+      "version": "0.8.31",
+      "prerelease": "nightly.2025.8.11",
+      "build": "commit.635fe8f8",
+      "longVersion": "0.8.31-nightly.2025.8.11+commit.635fe8f8",
+      "keccak256": "0x56e75c8041ad400ac418208397cdf5f8c46dc877d385d64c96b5bf18926b71b4",
+      "sha256": "0x2ee6b45e311b5d9e3f4c6ea7ba9800a6e35eafe7276de606d1119f337557884b",
+      "urls": [
+        "dweb:/ipfs/QmVQXDwKYEhBvnGpnSxiZG99cuhwqPo5UvnkYL66psRu1w"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.31-nightly.2025.8.14+commit.c79f2ccd.js",
+      "version": "0.8.31",
+      "prerelease": "nightly.2025.8.14",
+      "build": "commit.c79f2ccd",
+      "longVersion": "0.8.31-nightly.2025.8.14+commit.c79f2ccd",
+      "keccak256": "0x0f53db24ad4db1c2055db4b3b229c104b3310c8278bece6dcf5fe72b09f25909",
+      "sha256": "0x626b8ae416b4d853a15b51629e69d451c2ff4dacf09d8c8506861dda47ebe28b",
+      "urls": [
+        "dweb:/ipfs/QmVso6jpbck5h9sVJTJHB6MWui3u4e1ftwA3az3ASFB8LV"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.31-nightly.2025.8.18+commit.0e8d07d5.js",
+      "version": "0.8.31",
+      "prerelease": "nightly.2025.8.18",
+      "build": "commit.0e8d07d5",
+      "longVersion": "0.8.31-nightly.2025.8.18+commit.0e8d07d5",
+      "keccak256": "0x609f7ef445a13bc42e3b3f435e8dba00e00a37681f870ab36b959e246e39e0d8",
+      "sha256": "0x46c03f304770dba4a7ee211566054f876b4f3838e6fd957b54cddc5a45ecb6c3",
+      "urls": [
+        "dweb:/ipfs/QmWGpSFcCNpZ9R5Vmc6xX3EjFvPWCBsyhxYFjtBT8T4WLh"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.31-nightly.2025.8.19+commit.a7e1bac0.js",
+      "version": "0.8.31",
+      "prerelease": "nightly.2025.8.19",
+      "build": "commit.a7e1bac0",
+      "longVersion": "0.8.31-nightly.2025.8.19+commit.a7e1bac0",
+      "keccak256": "0xc7f4f2a12c6d24332ded7c8370292cd461a672b46c542e04b730721fff9617bd",
+      "sha256": "0xd4846959e983051c957b79febde6e7156006600912e7aa8676c8463b3840e334",
+      "urls": [
+        "dweb:/ipfs/QmdWZ8qsEJcdFupDM6RSQksvHPAKdaDBTR8wnrnRWUNk3F"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.31-nightly.2025.8.25+commit.29bba317.js",
+      "version": "0.8.31",
+      "prerelease": "nightly.2025.8.25",
+      "build": "commit.29bba317",
+      "longVersion": "0.8.31-nightly.2025.8.25+commit.29bba317",
+      "keccak256": "0xdcf5cf3a0c46d69417aa5a7de3aacb1a0adf8519b82271994791654fe97ee1b4",
+      "sha256": "0x6a2947a31104a6341bcd91e71159e3175dff0211e016f31f2d71c8d667daabc2",
+      "urls": [
+        "dweb:/ipfs/QmUr4Zfn7Ej3hVwprYsVUBRdadpUBpcw6uvfoNFR8ErU8J"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.31-nightly.2025.8.26+commit.6d322f11.js",
+      "version": "0.8.31",
+      "prerelease": "nightly.2025.8.26",
+      "build": "commit.6d322f11",
+      "longVersion": "0.8.31-nightly.2025.8.26+commit.6d322f11",
+      "keccak256": "0xa5542741b491e24bce643377c7cddd69dba8b69506f39a5a1cdf2c0a23e2098e",
+      "sha256": "0xa1774d4631e0fdc93d1af6cc4375e6823b77e4cfc90591a316e9899a9f402020",
+      "urls": [
+        "dweb:/ipfs/QmTMYYXNekujbLSeY6WcKxkG2aG5WbSPezUZcshRzr4xZb"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.31-nightly.2025.9.11+commit.96516631.js",
+      "version": "0.8.31",
+      "prerelease": "nightly.2025.9.11",
+      "build": "commit.96516631",
+      "longVersion": "0.8.31-nightly.2025.9.11+commit.96516631",
+      "keccak256": "0x9574c51f5a14c9bf338763a30b06962c9829f4900f1bf689ecd250664f3888cc",
+      "sha256": "0x33d017a47cf2f23c2894a7fb7d36b919ac5900598f5f5a5ea3e9db415568c718",
+      "urls": [
+        "dweb:/ipfs/QmfTjmizSh1escDWzwEJiwxMjrRjJqarBJMKnKiqxvj2iX"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.31-nightly.2025.9.25+commit.5279360c.js",
+      "version": "0.8.31",
+      "prerelease": "nightly.2025.9.25",
+      "build": "commit.5279360c",
+      "longVersion": "0.8.31-nightly.2025.9.25+commit.5279360c",
+      "keccak256": "0xf25f1978272c82bc5b8ae4a9bc3a3abdce7bf31d47810832bd02d0a16532b94c",
+      "sha256": "0x817d5b825bdd3caa160462fa9fb7f51e768f9cc3a2c6a4ecdcb868f99ffec742",
+      "urls": [
+        "dweb:/ipfs/QmZBbsyvhn7o5U9ZeTyoSRQMFoUEpeh7nUybiNGyrkQ9yq"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.31-nightly.2025.9.26+commit.872018f2.js",
+      "version": "0.8.31",
+      "prerelease": "nightly.2025.9.26",
+      "build": "commit.872018f2",
+      "longVersion": "0.8.31-nightly.2025.9.26+commit.872018f2",
+      "keccak256": "0x6b3b98230c28dad973e94b52e1de17122783d313b07f6461cbd1e0a118a448e7",
+      "sha256": "0x2df5fc20046dd68585debc10ea8545c9704a0b4b23f0bdbf357224853631a395",
+      "urls": [
+        "dweb:/ipfs/QmdgojD3jKUi4Vo6UjvQcoBQkeL2vPSnzLXSPP3BicDiHT"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.31-nightly.2025.10.20+commit.34754a5f.js",
+      "version": "0.8.31",
+      "prerelease": "nightly.2025.10.20",
+      "build": "commit.34754a5f",
+      "longVersion": "0.8.31-nightly.2025.10.20+commit.34754a5f",
+      "keccak256": "0x9819951acf695c056d66d019fb3a91167ddbc9092593783596c1cf8e5388d1c1",
+      "sha256": "0xa136a8f12397849194614c5694764aaa3443ece4fb5187eba95718d7adc877d4",
+      "urls": [
+        "dweb:/ipfs/Qmf3Hs96VFyK1kGpDYzWzogVBXkDseAWgH419LN4LJpUhg"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.31-nightly.2025.10.22+commit.03448512.js",
+      "version": "0.8.31",
+      "prerelease": "nightly.2025.10.22",
+      "build": "commit.03448512",
+      "longVersion": "0.8.31-nightly.2025.10.22+commit.03448512",
+      "keccak256": "0xbafb666ca3b95484cbfbd2f5f5bb8890c02bddedc153b8a95b1db3392e1ed180",
+      "sha256": "0x114ab330ae326066c5704d44eff522d3c83ad2e5fb7ad7ef7c692ebb332284b4",
+      "urls": [
+        "dweb:/ipfs/QmWcV7ie3XDsd7kDqpVTgqMa8QmBnkMqMZV6VtmaFnYX1P"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.31-nightly.2025.10.27+commit.8cb16a10.js",
+      "version": "0.8.31",
+      "prerelease": "nightly.2025.10.27",
+      "build": "commit.8cb16a10",
+      "longVersion": "0.8.31-nightly.2025.10.27+commit.8cb16a10",
+      "keccak256": "0x1e3915e2be8b574edab1cc6d66aba89967fc9bb2b9a6103941a8735a88dd09f9",
+      "sha256": "0xfc09603d4bd408b0de2fb2e60b2b9317daef80aa4b1c276d36fd271c02ced667",
+      "urls": [
+        "dweb:/ipfs/QmQeb3MdisDTYxmeuwaxeDNptc1vLguHJvr8ZMJHkCb3eu"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.31-nightly.2025.10.28+commit.5e722e7b.js",
+      "version": "0.8.31",
+      "prerelease": "nightly.2025.10.28",
+      "build": "commit.5e722e7b",
+      "longVersion": "0.8.31-nightly.2025.10.28+commit.5e722e7b",
+      "keccak256": "0x334c3d2aeed75d84f6a48336a9ff0e5e4fd307f5fd0b40aa7428bc09be8452eb",
+      "sha256": "0x6b02656caa93b37a308d8ec2786b247d9720a84d05145e4e77628238460921e8",
+      "urls": [
+        "dweb:/ipfs/QmSzsWnpKmrgdHRf8UNCaYWp4RUs57xgU1ysCesF5ffC2q"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.31-nightly.2025.10.31+commit.a5eb24d6.js",
+      "version": "0.8.31",
+      "prerelease": "nightly.2025.10.31",
+      "build": "commit.a5eb24d6",
+      "longVersion": "0.8.31-nightly.2025.10.31+commit.a5eb24d6",
+      "keccak256": "0xc32b448d7dab059b2142612f70f2b829f26ec716549adc1feee92030ae3ef18a",
+      "sha256": "0x3dcbe2339948ae02f005b3bb92793ca6c963c597ee31f79a7b668a22b94823b6",
+      "urls": [
+        "dweb:/ipfs/QmZxVoSsvUG82ecFcfkiub5pj2XYAhFHw78HR8VF5r7jo3"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.31-nightly.2025.11.2+commit.1dcc8647.js",
+      "version": "0.8.31",
+      "prerelease": "nightly.2025.11.2",
+      "build": "commit.1dcc8647",
+      "longVersion": "0.8.31-nightly.2025.11.2+commit.1dcc8647",
+      "keccak256": "0xd3a84e314dbc88b3904e8f66f618e26dca93267470f5dbb96b2c3d033aca2c16",
+      "sha256": "0x04ba5b107e3f86a694cf4dec84db009718f8375520730a70c699e4b3649a2786",
+      "urls": [
+        "dweb:/ipfs/QmNWo8DobEkUryuTFXKkrZQDcB3u6aWRhGhbZjfXVkz5jM"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.31-nightly.2025.11.3+commit.19ecacfa.js",
+      "version": "0.8.31",
+      "prerelease": "nightly.2025.11.3",
+      "build": "commit.19ecacfa",
+      "longVersion": "0.8.31-nightly.2025.11.3+commit.19ecacfa",
+      "keccak256": "0x632367b4e23c8129ecffbc89f7751618b82dc965cfa99c8dba10ed44164fba21",
+      "sha256": "0xccf20639e6b0fabb752337311928c00cc47adf0176c743a9fc7b0ea23337c186",
+      "urls": [
+        "dweb:/ipfs/Qmb2aWCV1SVrRjFwWhXBH82A8UTktZ7GN7nHkJmw4bQZCc"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.31-nightly.2025.11.4+commit.a048ccfc.js",
+      "version": "0.8.31",
+      "prerelease": "nightly.2025.11.4",
+      "build": "commit.a048ccfc",
+      "longVersion": "0.8.31-nightly.2025.11.4+commit.a048ccfc",
+      "keccak256": "0xb64598545ab20c1668829982e6ab2cfc7eba7629c61d3bb94a3627192b52ba0c",
+      "sha256": "0x81f4a677cdc83a0b871ddaebf486edb3b68acb86a54be30596503dbd01fe6ab5",
+      "urls": [
+        "dweb:/ipfs/QmNZ55qAdaE4BDeDMLpQWVZxfnwo1dpPQaEMafrHTBtXM8"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.31-nightly.2025.11.5+commit.08c4e0c6.js",
+      "version": "0.8.31",
+      "prerelease": "nightly.2025.11.5",
+      "build": "commit.08c4e0c6",
+      "longVersion": "0.8.31-nightly.2025.11.5+commit.08c4e0c6",
+      "keccak256": "0x07e01d643b08b44c5ce41fd998c48ce4836ee845ed4abc8d08c2caad240da55b",
+      "sha256": "0xd96bdb2cd80b427779819b094102d3190939861a5b923c7941204bc14250b6be",
+      "urls": [
+        "dweb:/ipfs/QmQcSMX89kgqEdC8io2mZmnsJqu3YJ6ev6mDTkPPaDms33"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.31-pre.1+commit.b59566f6.js",
+      "version": "0.8.31",
+      "prerelease": "pre.1",
+      "build": "commit.b59566f6",
+      "longVersion": "0.8.31-pre.1+commit.b59566f6",
+      "keccak256": "0x5cbab72123ec1f65e72592375e568788d88c96ffd90a1a3e9107fcd5a3b9cf87",
+      "sha256": "0xaf2b74e3c674c09ce89189edfaa81a0d01f1a0dce9100968e0d442de8a93b926",
+      "urls": [
+        "dweb:/ipfs/QmafWKo2uVeEPMi1GbY2DVPreWtbA6aqXjynnn4wViA6a4"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.31+commit.fd3a2265.js",
+      "version": "0.8.31",
+      "build": "commit.fd3a2265",
+      "longVersion": "0.8.31+commit.fd3a2265",
+      "keccak256": "0x1edae80a11416a6a31fb650a4f7a22b4b43dd229160f7c3ea9e823ccb0fca826",
+      "sha256": "0x3aff685785055588b03e1c0786ee92cada7f4068a65c7aed3a8a868c43253ee0",
+      "urls": [
+        "dweb:/ipfs/QmfLTRkP13TiEUHvB8vQMjTNZrqhQwJKf8wXLZNFfoiRN8"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.32-nightly.2025.12.3+commit.3cd817cf.js",
+      "version": "0.8.32",
+      "prerelease": "nightly.2025.12.3",
+      "build": "commit.3cd817cf",
+      "longVersion": "0.8.32-nightly.2025.12.3+commit.3cd817cf",
+      "keccak256": "0xd12958bdc01a5d0b1fcc8e8a2105cb8e3437dc2fd84f658f34ef32e9ea3c2e0e",
+      "sha256": "0x00cb5744008b74d8de15b872817e353b2f8c8f1bb581c11f2a6218d7e77757de",
+      "urls": [
+        "dweb:/ipfs/QmfZvCbtVKpSrmcUGagWjjLhvQyMY1W9Mj84Hv2Sh1VHvE"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.32-nightly.2025.12.4+commit.11150f6f.js",
+      "version": "0.8.32",
+      "prerelease": "nightly.2025.12.4",
+      "build": "commit.11150f6f",
+      "longVersion": "0.8.32-nightly.2025.12.4+commit.11150f6f",
+      "keccak256": "0xcbc9cd5f53597e6b0b9eaffc2c300eb60531053f0a581e58909278e7db31163b",
+      "sha256": "0x3df856e519f519febf779230bd5aefb7ef44f8dd30860aa1c6485633feab3922",
+      "urls": [
+        "dweb:/ipfs/QmarK8MNZeqvybdY1XdYbvBagKJVYXTFB44s8D934fJRgn"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.32-nightly.2025.12.5+commit.2f5d103b.js",
+      "version": "0.8.32",
+      "prerelease": "nightly.2025.12.5",
+      "build": "commit.2f5d103b",
+      "longVersion": "0.8.32-nightly.2025.12.5+commit.2f5d103b",
+      "keccak256": "0x1ec95403872e633762c07137dd4a6cd8847317034dc099869925c718ed9adbd2",
+      "sha256": "0xab965eafb305f3dde8ab26c2ff31dce77f3f04a19b6e1953ae92a6ad0a981369",
+      "urls": [
+        "dweb:/ipfs/QmT6uKDCpJvisiPY43jJUuJsoNp7AgPbEzpj8qdrsE8ijn"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.32-nightly.2025.12.8+commit.82c8ca1b.js",
+      "version": "0.8.32",
+      "prerelease": "nightly.2025.12.8",
+      "build": "commit.82c8ca1b",
+      "longVersion": "0.8.32-nightly.2025.12.8+commit.82c8ca1b",
+      "keccak256": "0x19b69436c8edaf25ae8a4140e112980b7a065e05d5990f2112ffd8652441c411",
+      "sha256": "0x109cf915878bd59c43f81e241230d021f0ec72ce9d0be02984407a9e59e3b0d3",
+      "urls": [
+        "dweb:/ipfs/QmXy8KnChETHvt9DhjtFb5jTqhTuRZ3JGBiCtnTZnsUKv4"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.32-nightly.2025.12.9+commit.786b7402.js",
+      "version": "0.8.32",
+      "prerelease": "nightly.2025.12.9",
+      "build": "commit.786b7402",
+      "longVersion": "0.8.32-nightly.2025.12.9+commit.786b7402",
+      "keccak256": "0x5fcb838356f023c05920ee41c5121f9d07c799ab796368e300db6ca5edb1e1fb",
+      "sha256": "0x17c4d1249e85c6bab2189ca543e7a7b1afa39422d682060a980abf108ad17851",
+      "urls": [
+        "dweb:/ipfs/QmPYhYvAjHCrWgERh9gHmFqXc6cXmjBiUDKperby9iwaTk"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.32-nightly.2025.12.10+commit.c8ccc6c2.js",
+      "version": "0.8.32",
+      "prerelease": "nightly.2025.12.10",
+      "build": "commit.c8ccc6c2",
+      "longVersion": "0.8.32-nightly.2025.12.10+commit.c8ccc6c2",
+      "keccak256": "0x2da60a55deda1c747dbaaf4510c099fe7df574ab802e27757910fce63cb92f3d",
+      "sha256": "0x5400266defcef6b6fe8a741044e6a45b9552a871b2eb9edd3122763ba08bd00c",
+      "urls": [
+        "dweb:/ipfs/QmaY8XxC9oNyAiwRy5J6hjkneYpL9dgK72aLmyWpoQFuLJ"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.32-nightly.2025.12.11+commit.aca05d4d.js",
+      "version": "0.8.32",
+      "prerelease": "nightly.2025.12.11",
+      "build": "commit.aca05d4d",
+      "longVersion": "0.8.32-nightly.2025.12.11+commit.aca05d4d",
+      "keccak256": "0xc8dbeef35e7977ef18a787989c485802d80437aecb8cf82c1a7470a7b7b301db",
+      "sha256": "0xdaf9f3fdbb5ced768efd4462ca4f6cbfd326c2d471fef8f185d38892a1c4f8d0",
+      "urls": [
+        "dweb:/ipfs/QmRtXQ8zm5WfCBpiMRGf2yGhW7iCzawUzctr8HfvU5ktFb"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.32-nightly.2025.12.16+commit.3cda75a3.js",
+      "version": "0.8.32",
+      "prerelease": "nightly.2025.12.16",
+      "build": "commit.3cda75a3",
+      "longVersion": "0.8.32-nightly.2025.12.16+commit.3cda75a3",
+      "keccak256": "0xca55889aedee83707f9491bf27d6f0e45241e21386ddfa00e2e3f43ed42d94db",
+      "sha256": "0xb94b22f87d7ef59e6234c0f1593e4b2ddd4aaa6f9dae77af3d044f9116f202c4",
+      "urls": [
+        "dweb:/ipfs/QmSJMPU1tZ1Khmpcz1RXd7rhJW3DbnSRpQwp2yH5W9eVTx"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.32-nightly.2025.12.17+commit.7f5d590b.js",
+      "version": "0.8.32",
+      "prerelease": "nightly.2025.12.17",
+      "build": "commit.7f5d590b",
+      "longVersion": "0.8.32-nightly.2025.12.17+commit.7f5d590b",
+      "keccak256": "0x9112a419a6b8b1f8a50ca942146ec2e02e850a41b0a93e2775ffcc59a620620e",
+      "sha256": "0x8192b89cc50498e723abc8b2857da0dcba67f8e57124787927094eecf293d297",
+      "urls": [
+        "dweb:/ipfs/QmerYjnj7urbww6xkFhLptt2SJJRXPtmvjnum8N1r7qVBt"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.32+commit.ebbd65e5.js",
+      "version": "0.8.32",
+      "build": "commit.ebbd65e5",
+      "longVersion": "0.8.32+commit.ebbd65e5",
+      "keccak256": "0xcc67caedc5b0b039a17dc97a9109dde228b2629e5b08f4eada4854157f100455",
+      "sha256": "0xd9216e6d578f67e1afd54ecb931b9db6a053ff2522d2e21eca3b61b337a9199c",
+      "urls": [
+        "dweb:/ipfs/QmQ9fLZixjbdKfozzFCHgZ3YFHg6kBCYLmDjNpSH7VyPLT"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.33+commit.64118f21.js",
+      "version": "0.8.33",
+      "build": "commit.64118f21",
+      "longVersion": "0.8.33+commit.64118f21",
+      "keccak256": "0x5fb66b232b1b74b6bd842ee7ee7310b1cca1904a081518b0e4ed915539df22bd",
+      "sha256": "0x5dd4eecfc699edb05b004b998cb4de7c70c22e94baa0c75881a2192f10ffa7c0",
+      "urls": [
+        "dweb:/ipfs/QmTRxXEh4AvvToEFgAVduJdcRr9QVg6sQsbBpEau9y1YPE"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.34-nightly.2025.12.18+commit.da07f65f.js",
+      "version": "0.8.34",
+      "prerelease": "nightly.2025.12.18",
+      "build": "commit.da07f65f",
+      "longVersion": "0.8.34-nightly.2025.12.18+commit.da07f65f",
+      "keccak256": "0xe91b8a47e557d0e9f1986ead118042b44d88ba6f49d876be00c4fafd94d08264",
+      "sha256": "0xba42d276a36387fa271b1634749129a3f152b8cf0e844606656fe7cf1a96e021",
+      "urls": [
+        "dweb:/ipfs/QmTUh3xFYaw6iPhvv3aPwfywUjAJRSn3YPtAsDdA7uH67J"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.34-nightly.2025.12.19+commit.089b04ba.js",
+      "version": "0.8.34",
+      "prerelease": "nightly.2025.12.19",
+      "build": "commit.089b04ba",
+      "longVersion": "0.8.34-nightly.2025.12.19+commit.089b04ba",
+      "keccak256": "0x6fce93d3fda2de158ab0caa5223c53604732d0534e50d5064e9860b3b90cbca4",
+      "sha256": "0x05bad510aed4253c314a6ea90e2e21a0602714898cd729197fc896714db25047",
+      "urls": [
+        "dweb:/ipfs/QmZa7Dd5aQd1Y8gUcJim3DQ7o9dWMoHEb9WCsiRaixWQ4D"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.34-nightly.2025.12.22+commit.dad5e83a.js",
+      "version": "0.8.34",
+      "prerelease": "nightly.2025.12.22",
+      "build": "commit.dad5e83a",
+      "longVersion": "0.8.34-nightly.2025.12.22+commit.dad5e83a",
+      "keccak256": "0x4fd514d1315fcc15b1b06d95356d70e18d7ccdbb25af2081aaf6543a94a07a30",
+      "sha256": "0x6b020f5951656412348410e7c78129aecae53cae836480221927178992a16382",
+      "urls": [
+        "dweb:/ipfs/QmQRzNUY6oxnic4FWK5vbc2fB8JeZcq7QXKLNjpvYjVsTg"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.34-nightly.2026.1.5+commit.ed1f49b4.js",
+      "version": "0.8.34",
+      "prerelease": "nightly.2026.1.5",
+      "build": "commit.ed1f49b4",
+      "longVersion": "0.8.34-nightly.2026.1.5+commit.ed1f49b4",
+      "keccak256": "0xf3fd55d26f2e44b879218619da82750b114148c2ae9c536973973f3b1d78af13",
+      "sha256": "0x2430c470d5f4af95932eff074b14e4375be5053eb499a6634edb5114edb94b6a",
+      "urls": [
+        "dweb:/ipfs/QmQ5aNSj8brTAn7Xfrs8yBTeEazhWcBKakFEh5FjM2cgc9"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.34-nightly.2026.1.6+commit.7856462f.js",
+      "version": "0.8.34",
+      "prerelease": "nightly.2026.1.6",
+      "build": "commit.7856462f",
+      "longVersion": "0.8.34-nightly.2026.1.6+commit.7856462f",
+      "keccak256": "0x55d762efef14f031e2a6ac159cde5ca1d92f8430a4d67612a8e19277113f648f",
+      "sha256": "0x31533b66467c2bca5410a6d90108ece4c26a6930d84bb178837b40f21c27973e",
+      "urls": [
+        "dweb:/ipfs/QmZrkuNh9g2QdiFymjJq49VckR92vkcvcWR7F1vEdET9jw"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.34-nightly.2026.1.7+commit.9cc88f93.js",
+      "version": "0.8.34",
+      "prerelease": "nightly.2026.1.7",
+      "build": "commit.9cc88f93",
+      "longVersion": "0.8.34-nightly.2026.1.7+commit.9cc88f93",
+      "keccak256": "0x748190f9a3462039c41674e49f8feaef17dd392b525d6592d9c233b0c6900e61",
+      "sha256": "0xc9f909057084d5576131437ab486c732e817363c28b95df32d2a8068a4959bb8",
+      "urls": [
+        "dweb:/ipfs/QmSRqEiKkW3vJrt7fZAUYXTU2QWgen7jueCcjiCmKHS4iU"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.34-nightly.2026.1.12+commit.eab9d3c3.js",
+      "version": "0.8.34",
+      "prerelease": "nightly.2026.1.12",
+      "build": "commit.eab9d3c3",
+      "longVersion": "0.8.34-nightly.2026.1.12+commit.eab9d3c3",
+      "keccak256": "0x80ef31c65ac0e858e8dfbfefe434fdfc117d8b25797f808da16c7feab4def082",
+      "sha256": "0x4c802250764fa3652747ea932199c1952c1f0f81f580687b5eafe1845352199a",
+      "urls": [
+        "dweb:/ipfs/QmeSp9GNdQgmsznnHS9Lqf4xTBd4qKGQryjor3St6c1Vsq"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.34-nightly.2026.1.14+commit.8cd5a371.js",
+      "version": "0.8.34",
+      "prerelease": "nightly.2026.1.14",
+      "build": "commit.8cd5a371",
+      "longVersion": "0.8.34-nightly.2026.1.14+commit.8cd5a371",
+      "keccak256": "0xba2b7fa0e282270dc6dc0d587a0d864df4088368f59cfcd63f6a23efc17b69f5",
+      "sha256": "0x8b721a1a2810fd47322193d4b7fb29bba2e4745e054e8494e886e543904de9f1",
+      "urls": [
+        "dweb:/ipfs/QmbohA8GjZftGvdbjUWFPpDw7LGuLsWZ7Naio5PKfffCLV"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.34-nightly.2026.1.16+commit.2673c4b6.js",
+      "version": "0.8.34",
+      "prerelease": "nightly.2026.1.16",
+      "build": "commit.2673c4b6",
+      "longVersion": "0.8.34-nightly.2026.1.16+commit.2673c4b6",
+      "keccak256": "0x639ad7f2da6302d9a8d597c6fa319d623e2fe8893aa8ecbc3e78215f8ac52ad5",
+      "sha256": "0x9798b026b95fa9b4fac1e3b34ef71d59a05d29c33b28b070456f7ed4ed29a363",
+      "urls": [
+        "dweb:/ipfs/QmYd6wpsSPWcggexFEcWYoT7n5np1HEnqgCFZz7DWJVgXZ"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.34-nightly.2026.1.19+commit.d28d5527.js",
+      "version": "0.8.34",
+      "prerelease": "nightly.2026.1.19",
+      "build": "commit.d28d5527",
+      "longVersion": "0.8.34-nightly.2026.1.19+commit.d28d5527",
+      "keccak256": "0x4a32946b764bb24fef2d508c587d0dbbd8c43b025f8206ab7622005500176785",
+      "sha256": "0xe31fcba14493e419dfba9627d6d9475b7d6132cdc5d8cd4d21488f52b6ce5a19",
+      "urls": [
+        "dweb:/ipfs/QmPKtcfd1MVE7F1cBdpjeBhAKJak63PnFUt9CNNBrPcLYU"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.34-nightly.2026.1.29+commit.81070d39.js",
+      "version": "0.8.34",
+      "prerelease": "nightly.2026.1.29",
+      "build": "commit.81070d39",
+      "longVersion": "0.8.34-nightly.2026.1.29+commit.81070d39",
+      "keccak256": "0x6521fbfc339bee5e3b0d1ca5db82c028df57aedf5c148c6c1789e40ffa964f25",
+      "sha256": "0xa7fb6b7014d98eb3a4b4ccbe48a0ff73e6b9779ffe4f8237a37954a614306a37",
+      "urls": [
+        "dweb:/ipfs/QmNkbwXDjkrDxCompUYH2KqyM38XKTNvSKz7mRXCapzEri"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.34+commit.80d5c536.js",
+      "version": "0.8.34",
+      "build": "commit.80d5c536",
+      "longVersion": "0.8.34+commit.80d5c536",
+      "keccak256": "0xf535c144f0bce3a603161abb62e40008e4482ef8c222a40a92f8752b639b1f89",
+      "sha256": "0xc8649f8d57f81b3244c7d2dd662efc0620d1ae296f623b347a2c616a6cfd11d8",
+      "urls": [
+        "dweb:/ipfs/QmPAVftdMu79ygr6joPuJK5GDV3D9AaH3aiBFkFkHPFbLK"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.35-nightly.2026.2.18+commit.4ecc97e4.js",
+      "version": "0.8.35",
+      "prerelease": "nightly.2026.2.18",
+      "build": "commit.4ecc97e4",
+      "longVersion": "0.8.35-nightly.2026.2.18+commit.4ecc97e4",
+      "keccak256": "0xecf23413e93b197d155264392bf0300daa989facad926e9faed003ca97318dfb",
+      "sha256": "0xc361acabba856272b4d1ab992521d0e1815be9ad4f43d08467356c9c544f4268",
+      "urls": [
+        "dweb:/ipfs/QmaG2NrTFptjYiwZQgLs6Ky81Nb8wrgEJjwPgi3HBww9ht"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.35-nightly.2026.2.19+commit.30f20186.js",
+      "version": "0.8.35",
+      "prerelease": "nightly.2026.2.19",
+      "build": "commit.30f20186",
+      "longVersion": "0.8.35-nightly.2026.2.19+commit.30f20186",
+      "keccak256": "0x4c69935d8d77b143940b3e917ebdc8b2724653452f02e8e4ea4f37744df70c4f",
+      "sha256": "0x2192184e4c5e6d10ec88fdbbdc2afa61b4b95e7ea48fe60434fd15924da4796f",
+      "urls": [
+        "dweb:/ipfs/QmVpX17pNbXi1LdeFzECAS4Su5x5f16nyZ3SvnELwmyK7g"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.35-nightly.2026.2.24+commit.33aac986.js",
+      "version": "0.8.35",
+      "prerelease": "nightly.2026.2.24",
+      "build": "commit.33aac986",
+      "longVersion": "0.8.35-nightly.2026.2.24+commit.33aac986",
+      "keccak256": "0x57b18624d03850f1e4d9574c1ed6ab15264bd21d85fab112a404f85d7edf3ee5",
+      "sha256": "0x48b87d33dd8e71d8ddbe5e8606ff4ecdbbf87d912ddde922d928d6e32061916c",
+      "urls": [
+        "dweb:/ipfs/Qmb9WV6JusWpofkegUkVJFhJ6qNZbMqtUrXSJn7d7ZTxN3"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.35-nightly.2026.3.2+commit.7dc286d7.js",
+      "version": "0.8.35",
+      "prerelease": "nightly.2026.3.2",
+      "build": "commit.7dc286d7",
+      "longVersion": "0.8.35-nightly.2026.3.2+commit.7dc286d7",
+      "keccak256": "0x46a02b03e9c6703fde485e528178cd41de14751e1102b8c5b16de6ccd4df9db8",
+      "sha256": "0xb93e915a0e3a219fde6ecef4cad50d897ede96faa0fbf10ef12029e9ae737543",
+      "urls": [
+        "dweb:/ipfs/QmUWZ17fdeePdiAwBijadZVXic5ExQUcQoy1eWcnWcTcVV"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.35-nightly.2026.3.3+commit.0409c5c6.js",
+      "version": "0.8.35",
+      "prerelease": "nightly.2026.3.3",
+      "build": "commit.0409c5c6",
+      "longVersion": "0.8.35-nightly.2026.3.3+commit.0409c5c6",
+      "keccak256": "0x355c4fc2f2d056c87737d05ac63456c87a1a94dfef2683a4ab08eff1220ca70c",
+      "sha256": "0x12f3a0b675bcf9ff826aefc2fa5e6d756ffec81f6735935186f56e79dcfa96cf",
+      "urls": [
+        "dweb:/ipfs/QmXqubRLoBbuFZZgJxRnWLiyWNcDaL57nPLH7zYyVE5qwX"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.35-nightly.2026.3.5+commit.61baed53.js",
+      "version": "0.8.35",
+      "prerelease": "nightly.2026.3.5",
+      "build": "commit.61baed53",
+      "longVersion": "0.8.35-nightly.2026.3.5+commit.61baed53",
+      "keccak256": "0x5a5db37380534236a5e04e2757911ea02ec639a2bbe7987510971338db544cdd",
+      "sha256": "0xeb6383c30c30bfca4d9b10b1f51cbc5f9f80b41f406c3dae6ced55c9223be3a8",
+      "urls": [
+        "dweb:/ipfs/QmVRvPYHsKkdwYDbZuRBjsidGAyriqXwXF8Jo6As9sv3K3"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.35-nightly.2026.3.9+commit.63131344.js",
+      "version": "0.8.35",
+      "prerelease": "nightly.2026.3.9",
+      "build": "commit.63131344",
+      "longVersion": "0.8.35-nightly.2026.3.9+commit.63131344",
+      "keccak256": "0x10a9627a09aba478febcb08cff875fd8ec59d0a4cc8c74790a5de76ad65dc947",
+      "sha256": "0x9af847f13de76fd2aec95a07a6727dfbb00f662f6ad9d66fc7b93237985c34ae",
+      "urls": [
+        "dweb:/ipfs/QmS4vwEoTKNGbNMbdaiSFEmwM9D4Vv165EYcxQX3RkdHaN"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.35-nightly.2026.3.11+commit.9f4d0b87.js",
+      "version": "0.8.35",
+      "prerelease": "nightly.2026.3.11",
+      "build": "commit.9f4d0b87",
+      "longVersion": "0.8.35-nightly.2026.3.11+commit.9f4d0b87",
+      "keccak256": "0x850a408404e85e7d74444c0b6f91745382bb9903b6b32fb133fbaea7ab23648e",
+      "sha256": "0x040576b93a4c0f9639b2d29a7da6b9677af673d70c4fca17876f0705fe10833f",
+      "urls": [
+        "dweb:/ipfs/QmXmy5gnn6tY8riJhyJv4f3grCf3fbUn9oECgRN7Lzk9w2"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.35-nightly.2026.3.12+commit.c18c5a4c.js",
+      "version": "0.8.35",
+      "prerelease": "nightly.2026.3.12",
+      "build": "commit.c18c5a4c",
+      "longVersion": "0.8.35-nightly.2026.3.12+commit.c18c5a4c",
+      "keccak256": "0x387849764194f053580e27147616753bac7b87a81c482188a19687d3617a0cb9",
+      "sha256": "0x7247aa1bd3b36111f22d5ef342fdf3772b0c46042b350c774e15371c2b3c5d84",
+      "urls": [
+        "dweb:/ipfs/QmPLgSSgFEznrthBkhnHMZftBTohj1Dw4GoG9rbDJK7b5z"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.35-nightly.2026.3.13+commit.7e38b818.js",
+      "version": "0.8.35",
+      "prerelease": "nightly.2026.3.13",
+      "build": "commit.7e38b818",
+      "longVersion": "0.8.35-nightly.2026.3.13+commit.7e38b818",
+      "keccak256": "0x0e1288bd34c6ac8e7fbb5b1bbe7f4259771f139d99b4d3cc00f5439cbd690671",
+      "sha256": "0x140f5a5d82ed3fd886e2aa81df9fbe31fda873fc5c126594e1230e59825be6b5",
+      "urls": [
+        "dweb:/ipfs/QmP6knicfS6d27rxWFhacN37SLky7e4dVr49UPd6fMi2kM"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.35-nightly.2026.3.16+commit.224649b1.js",
+      "version": "0.8.35",
+      "prerelease": "nightly.2026.3.16",
+      "build": "commit.224649b1",
+      "longVersion": "0.8.35-nightly.2026.3.16+commit.224649b1",
+      "keccak256": "0x537635ac709585dd26fdf39a59664f4c926eb501f9803edccfe70f6067527dbd",
+      "sha256": "0x9c81467be30fd8c83030f604ae6d66f7b7af5a5f09c789f122318dedc5a4b13e",
+      "urls": [
+        "dweb:/ipfs/Qmb2YztwvYKriYqsA5cumy6uk1t8SNyDnYpAEBpnzM2CJw"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.35-nightly.2026.3.17+commit.995580c5.js",
+      "version": "0.8.35",
+      "prerelease": "nightly.2026.3.17",
+      "build": "commit.995580c5",
+      "longVersion": "0.8.35-nightly.2026.3.17+commit.995580c5",
+      "keccak256": "0x2f6c03aeeb34b62c60376bddf90287fc0fa4338afb9ce35f0619f216ca75dd00",
+      "sha256": "0x7ac0e4c68221b960dc7ad9645e4f7f6ba4bc95abf7e16bd37c4be64f35ce6bc5",
+      "urls": [
+        "dweb:/ipfs/QmRM5NbXiEMx5t4EridS5cBeciMQQHZKtdA9a2vfNYpSoL"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.35-nightly.2026.3.18+commit.4e281a7f.js",
+      "version": "0.8.35",
+      "prerelease": "nightly.2026.3.18",
+      "build": "commit.4e281a7f",
+      "longVersion": "0.8.35-nightly.2026.3.18+commit.4e281a7f",
+      "keccak256": "0x2a10981f69a07a5965ff1080e84c251cacf1d0ea5066e9621f4a7522961ff809",
+      "sha256": "0xc367603c31833c216627627ee7dd8cad977056567a9ef209016e565422ece556",
+      "urls": [
+        "dweb:/ipfs/QmcjUHnPDXCZD88YvLcDorot6upNkWPJ7Y6RV85DHTKzbb"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.35-nightly.2026.3.19+commit.64bba941.js",
+      "version": "0.8.35",
+      "prerelease": "nightly.2026.3.19",
+      "build": "commit.64bba941",
+      "longVersion": "0.8.35-nightly.2026.3.19+commit.64bba941",
+      "keccak256": "0x6457a2467d52faf3ad8c5230e47caf9cafee90a36d9afbcf477d737153986243",
+      "sha256": "0x1c538def279d57eba7ba41a5685cb05843569118cbfa4ad6d418ac454851ab53",
+      "urls": [
+        "dweb:/ipfs/QmbmHWeiTc7zpGT9KZ1Qf1eReUWFPQzfYCThKEFZG6RKG7"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.35-nightly.2026.3.20+commit.c397b16a.js",
+      "version": "0.8.35",
+      "prerelease": "nightly.2026.3.20",
+      "build": "commit.c397b16a",
+      "longVersion": "0.8.35-nightly.2026.3.20+commit.c397b16a",
+      "keccak256": "0xaacfec8cbaecd5cb67883edd3ee724d74634bc3ac214c5b81ff6c1abc442ec67",
+      "sha256": "0xc5f995a4c27a1befa636657f6270bc6bb2ac639a3feac65b93f5d2db8f21dff8",
+      "urls": [
+        "dweb:/ipfs/QmUQSiQpLyLWW1XQHR4eDGnca6R6WP8mTqTLwH7WjohuQU"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.35-nightly.2026.3.23+commit.b8cb7c34.js",
+      "version": "0.8.35",
+      "prerelease": "nightly.2026.3.23",
+      "build": "commit.b8cb7c34",
+      "longVersion": "0.8.35-nightly.2026.3.23+commit.b8cb7c34",
+      "keccak256": "0xea59c0743db99ac9f3d0281edde4a5cb3cacd49ff93733e502d5fa02cf658565",
+      "sha256": "0xccb757eb73cd12f788120f3884bbbd6bb46aa981a7d36801c693681a7226374a",
+      "urls": [
+        "dweb:/ipfs/Qma1PF1ho1ztJW8BbcM2PoXGvEMdFjeURN74Gd68LbzEY3"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.35-nightly.2026.3.24+commit.514eb373.js",
+      "version": "0.8.35",
+      "prerelease": "nightly.2026.3.24",
+      "build": "commit.514eb373",
+      "longVersion": "0.8.35-nightly.2026.3.24+commit.514eb373",
+      "keccak256": "0x942c31adfaf2b23a382efabe4910149cda518fc900158aed7a1c767186883916",
+      "sha256": "0x03f9b24fafbedd072e40e09638b1eba93a07262b441d572978312a16b87917b6",
+      "urls": [
+        "dweb:/ipfs/QmPVgJgVHF4DJCVsS8ZDZvsHbFE9ZR8oPPFB6V9GY51ggX"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.35-nightly.2026.3.25+commit.d8311035.js",
+      "version": "0.8.35",
+      "prerelease": "nightly.2026.3.25",
+      "build": "commit.d8311035",
+      "longVersion": "0.8.35-nightly.2026.3.25+commit.d8311035",
+      "keccak256": "0x0497210f2f29c714e8aae5d57aff9b793d344a8b25291ea62ca0801d70601c16",
+      "sha256": "0x28198094d9acca2a42c75612b63d07977ca7baf5a7e9166ec1c98888d50bf59f",
+      "urls": [
+        "dweb:/ipfs/Qmb29211nJJ1yeeAPRavuLQNrSdMPGLf8p4E2ey5hgpKSb"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.35-nightly.2026.3.26+commit.055fa14c.js",
+      "version": "0.8.35",
+      "prerelease": "nightly.2026.3.26",
+      "build": "commit.055fa14c",
+      "longVersion": "0.8.35-nightly.2026.3.26+commit.055fa14c",
+      "keccak256": "0x7fba19218c99fccf5ad99161fc4af83a103633757a6fcdee19a3bc3c4cea7061",
+      "sha256": "0xd2489c67b1dd732662cf1efe742f828c77f57f73b0f5e1757b85068bc16c4c75",
+      "urls": [
+        "dweb:/ipfs/QmdaQ4Q9TRfdfd5hEGKpqEBGr6QCx1TS7X2b4curH7NrCj"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.35-nightly.2026.3.27+commit.e4a5b77d.js",
+      "version": "0.8.35",
+      "prerelease": "nightly.2026.3.27",
+      "build": "commit.e4a5b77d",
+      "longVersion": "0.8.35-nightly.2026.3.27+commit.e4a5b77d",
+      "keccak256": "0x79cb901eb147b218f0ddea26613b306da7a6b85b157d6fc8b744567cb62a2d9d",
+      "sha256": "0x205bd8347799b35d48c67aaaa06d16b9bf95285faca6bba3811499f91495da06",
+      "urls": [
+        "dweb:/ipfs/QmNrexygtvDqJDwFYP2KrosFRtn1LBi3VPYXVwdrZu3jR4"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.35-nightly.2026.3.30+commit.6421f0ef.js",
+      "version": "0.8.35",
+      "prerelease": "nightly.2026.3.30",
+      "build": "commit.6421f0ef",
+      "longVersion": "0.8.35-nightly.2026.3.30+commit.6421f0ef",
+      "keccak256": "0x342a58dfe9c225fb63a1b35da96a1053efa41991f167ae66e2e50523b442f4b3",
+      "sha256": "0xb2d86df29d4fbb912b0e7d85c3fca236b55d970a259ddf7d5ae8d83bc9c6c539",
+      "urls": [
+        "dweb:/ipfs/QmZymjFE6zhYA7fBFoScCvzF2YgrA4MCmy3LYAjE7sXRAN"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.35-nightly.2026.3.31+commit.4daa7abd.js",
+      "version": "0.8.35",
+      "prerelease": "nightly.2026.3.31",
+      "build": "commit.4daa7abd",
+      "longVersion": "0.8.35-nightly.2026.3.31+commit.4daa7abd",
+      "keccak256": "0x84a479dfaf99808088e4ea9b7f66bd61d3153742e9a1d0458416f5e04ceb2cf2",
+      "sha256": "0x11b82abb1f6b9847698c65e60675d2195f9cd3f853ba1fbaebd9c14b3d0c7668",
+      "urls": [
+        "dweb:/ipfs/QmYQFArKM5zxsH2Td2XRzFQ9CxvLFM8tXYgonNhh2mT2Ek"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.35-nightly.2026.4.1+commit.01648810.js",
+      "version": "0.8.35",
+      "prerelease": "nightly.2026.4.1",
+      "build": "commit.01648810",
+      "longVersion": "0.8.35-nightly.2026.4.1+commit.01648810",
+      "keccak256": "0xc64e1ddc1216b090270217a52ccc474957a174a67b740e71fc75ebc7f4a2fc6a",
+      "sha256": "0x6ffbad462385c81dfbfe4adb5b64504b801651b1b7f678d42fe1ea99454d268c",
+      "urls": [
+        "dweb:/ipfs/QmUuvVPmYU4owTZiPpuRSuzMZXSHPMZGDU6jRVmEjbeFhf"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.35-nightly.2026.4.2+commit.449363e7.js",
+      "version": "0.8.35",
+      "prerelease": "nightly.2026.4.2",
+      "build": "commit.449363e7",
+      "longVersion": "0.8.35-nightly.2026.4.2+commit.449363e7",
+      "keccak256": "0xd5af851c9f5bbab4027bf2bbf28e226e45ca659e49a26a0c029ee9fc13dc86d7",
+      "sha256": "0xb642c970d80a370aef472b2f1bc50ea11fa89814ec79bb3e04b2f8b58e996dff",
+      "urls": [
+        "dweb:/ipfs/QmaLYQJhkSKDso1Sf4Tmu4DUNhdfUu9JTSfeEVJdUU74pj"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.35-nightly.2026.4.8+commit.1993ed67.js",
+      "version": "0.8.35",
+      "prerelease": "nightly.2026.4.8",
+      "build": "commit.1993ed67",
+      "longVersion": "0.8.35-nightly.2026.4.8+commit.1993ed67",
+      "keccak256": "0xd5a47b4598cf1a83bc9fbbdf8a1bb31ec760c4274b5c83b94289b59ac86a3028",
+      "sha256": "0x3644a4edbc4f395f491de90f1128a4c65e40f4dcfb6ad3bd807f9b326fda0fec",
+      "urls": [
+        "dweb:/ipfs/QmdDSNBi1CnxQ74BnrMqTtt53Ymyre4UZT1TtnJwj8heMk"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.35-nightly.2026.4.13+commit.cc58705d.js",
+      "version": "0.8.35",
+      "prerelease": "nightly.2026.4.13",
+      "build": "commit.cc58705d",
+      "longVersion": "0.8.35-nightly.2026.4.13+commit.cc58705d",
+      "keccak256": "0x38f41b00760c7532b08d6c56b1167ddf55830f790799512198cbad7b54eb1cf4",
+      "sha256": "0xb74d5ecdde655bca0f675af3525d30b57788c9d044cc82e7b5dabead40acc229",
+      "urls": [
+        "dweb:/ipfs/QmRHrFd9KuqgngkXHpxUMqShGHVs8BqXmGeRWeyyaw4RQZ"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.35-nightly.2026.4.15+commit.28d6217c.js",
+      "version": "0.8.35",
+      "prerelease": "nightly.2026.4.15",
+      "build": "commit.28d6217c",
+      "longVersion": "0.8.35-nightly.2026.4.15+commit.28d6217c",
+      "keccak256": "0xee37745e79b01b556a39323cb13067a156c951e860ae36fd21703c31b176b42b",
+      "sha256": "0x9ef3d1eabfeadd40509ba1d72c62328660f8abe64298056d92b1934f8ae87c22",
+      "urls": [
+        "dweb:/ipfs/QmNfcLTaVYRQ29vEVhPBMBrq7SWXJhpTdjYzhaLJMAXWSH"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.35-nightly.2026.4.16+commit.5b79872b.js",
+      "version": "0.8.35",
+      "prerelease": "nightly.2026.4.16",
+      "build": "commit.5b79872b",
+      "longVersion": "0.8.35-nightly.2026.4.16+commit.5b79872b",
+      "keccak256": "0x9c8e464d18b3de544740d4edc4d8b5051223a3a4d6bd4df0670a1900333c3650",
+      "sha256": "0x7d4fee803bc68adfb8c03475e9ffbcf98c700b6e87943f453c0deb5e0538ef57",
+      "urls": [
+        "dweb:/ipfs/QmcyNMQMhC8TknMrgLcWeTJZJo3hh1AmWKgYY3NgJg1MdU"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.35-nightly.2026.4.17+commit.9be66192.js",
+      "version": "0.8.35",
+      "prerelease": "nightly.2026.4.17",
+      "build": "commit.9be66192",
+      "longVersion": "0.8.35-nightly.2026.4.17+commit.9be66192",
+      "keccak256": "0xeae208e652a23512b64ad0795e7f8d328ed9531b592eede5646b68463d48fae3",
+      "sha256": "0xfc9bc5eefa201d7c093ba1bbfc2ebb7d7a390bbbba94221bdf6f46d0b0c92da3",
+      "urls": [
+        "dweb:/ipfs/QmePwaJEPhtm8PygVANYaoiRA24nhmzFY6SwhvVi9Ri7bq"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.35-nightly.2026.4.19+commit.2282b934.js",
+      "version": "0.8.35",
+      "prerelease": "nightly.2026.4.19",
+      "build": "commit.2282b934",
+      "longVersion": "0.8.35-nightly.2026.4.19+commit.2282b934",
+      "keccak256": "0x926ff183d688e364f69a1fc236a01f26c57f27bf0f44a29b1cc1fb1083d405e8",
+      "sha256": "0x2a916d820392de8cea4c825d10a995fc89087e5a4dc453d244253e8ab8185ad8",
+      "urls": [
+        "dweb:/ipfs/QmX22JKifUwXQQLov2KoY4eLPVuQbFhw9vPNhp1kGaRSSW"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.35-nightly.2026.4.20+commit.e10eb963.js",
+      "version": "0.8.35",
+      "prerelease": "nightly.2026.4.20",
+      "build": "commit.e10eb963",
+      "longVersion": "0.8.35-nightly.2026.4.20+commit.e10eb963",
+      "keccak256": "0x83c5664f3294dcfa990f9511ab17b3ccb418e8cde27c305fe958f429bee5d44b",
+      "sha256": "0xbecc748090c8335cfec91aa8994da5643abd53a0a4153387a16f078a2148d887",
+      "urls": [
+        "dweb:/ipfs/QmNvFM6ezRRqGdtB86SM1JVTjz6n3voS3afvkmF1BiHNzF"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.35-nightly.2026.4.21+commit.e6bfd0fa.js",
+      "version": "0.8.35",
+      "prerelease": "nightly.2026.4.21",
+      "build": "commit.e6bfd0fa",
+      "longVersion": "0.8.35-nightly.2026.4.21+commit.e6bfd0fa",
+      "keccak256": "0x026be81804e513787bc371fa1386aa04a10ad40a3045dc320d4493bf231778d7",
+      "sha256": "0xb4e4eeab089ca145da2f140d0f263ba72ab83587a0c97098cdc6b03b433e8be8",
+      "urls": [
+        "dweb:/ipfs/QmaMe5frXsLVjvqM49UTPGZuLtpj9ADXKbQWzRf3GS8dyf"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.35-nightly.2026.4.22+commit.1bfa8dd1.js",
+      "version": "0.8.35",
+      "prerelease": "nightly.2026.4.22",
+      "build": "commit.1bfa8dd1",
+      "longVersion": "0.8.35-nightly.2026.4.22+commit.1bfa8dd1",
+      "keccak256": "0x3693dbfd44ec45ede6f1a1fce5589bdc2c4eafda47bcf6c4c529d07499750eff",
+      "sha256": "0xf54f2686b9f8538ea0e24134c1db99e76f22ed9c68fdf272e03d093fed65235a",
+      "urls": [
+        "dweb:/ipfs/QmdyJofgV1YUVWmkAwb4THvA9n5XiXHEesyYFQdUSL3axY"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.35-nightly.2026.4.24+commit.afd0d2ba.js",
+      "version": "0.8.35",
+      "prerelease": "nightly.2026.4.24",
+      "build": "commit.afd0d2ba",
+      "longVersion": "0.8.35-nightly.2026.4.24+commit.afd0d2ba",
+      "keccak256": "0x084566778dbac2367d6f4442414e95457e9c989fcd882b3c6a39656b98292fb8",
+      "sha256": "0xcecf987ddd2de52e2a3a91790785f1623fe0f79f0250df3b5a6b645b1871a61b",
+      "urls": [
+        "dweb:/ipfs/QmVgt6euh41aE9yAwqbvVRTZ4UY7ymiFTG4fZGTv1VXN5p"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.35-nightly.2026.4.27+commit.62968c9a.js",
+      "version": "0.8.35",
+      "prerelease": "nightly.2026.4.27",
+      "build": "commit.62968c9a",
+      "longVersion": "0.8.35-nightly.2026.4.27+commit.62968c9a",
+      "keccak256": "0x9aceb80f77ff78c0135fd871591e871878093bfcee3b9592a2d72aa9387a8b5b",
+      "sha256": "0x4d032cbb3cf793b454689e218af1238a085b94c00d57c991385e80b9390756c6",
+      "urls": [
+        "dweb:/ipfs/QmNWMvr1nFGKzXzF9VFhTvrTAVbXgKEQwDYJsLCkGPDymt"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.35-nightly.2026.4.29+commit.9b58abff.js",
+      "version": "0.8.35",
+      "prerelease": "nightly.2026.4.29",
+      "build": "commit.9b58abff",
+      "longVersion": "0.8.35-nightly.2026.4.29+commit.9b58abff",
+      "keccak256": "0xeb466b6ef716beacdbe15e05a2f64dee17c093dbe741325f719b29a67fb35348",
+      "sha256": "0x2c4348c3677ebdb8ec970efb16a838066a3c30a2a7e33a5a7d6e1fd1d42ba35c",
+      "urls": [
+        "dweb:/ipfs/QmTwLGZ9ZimvPss7xNPF3cm8yTiZJo2Q365jWjfK4c4DXa"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.35-pre.1+commit.a99b6d8c.js",
+      "version": "0.8.35",
+      "prerelease": "pre.1",
+      "build": "commit.a99b6d8c",
+      "longVersion": "0.8.35-pre.1+commit.a99b6d8c",
+      "keccak256": "0x34b404e0d6f7bb6e556bc440e0b71b37b47bd9cc2a8971409ddad47e150e5ff4",
+      "sha256": "0x82db7dd9eedb57f7ed4ad0c56d55574dfdfb6b9df2e0788ab7aabb2ac3b629a8",
+      "urls": [
+        "dweb:/ipfs/Qmb864UJKFGJU89u5cZBTmQWoTLkZkwakV4TRWCbWTL52B"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.35+commit.47b9dedd.js",
+      "version": "0.8.35",
+      "build": "commit.47b9dedd",
+      "longVersion": "0.8.35+commit.47b9dedd",
+      "keccak256": "0x823ade3f1b55dd7651a4fc9dee58006d0698783621b20b26c12270b19f67fa0e",
+      "sha256": "0xecabf2b0bf0c3ab0c6bb9cebd309900bd3b5e80c833d2bc68a330fa5508398f5",
+      "urls": [
+        "dweb:/ipfs/QmbUVZ8UPFWu3thYm1B654g7jfrAjUKsQhAVvQxNeYbDHh"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.36-nightly.2026.4.29+commit.402ee279.js",
+      "version": "0.8.36",
+      "prerelease": "nightly.2026.4.29",
+      "build": "commit.402ee279",
+      "longVersion": "0.8.36-nightly.2026.4.29+commit.402ee279",
+      "keccak256": "0xbea86c574837edd5209e1050d00bb145d8a8b231ca88e1cf00c48d33c5d2013c",
+      "sha256": "0xa810a4db25ab9a9577190b8787b9ee5e3c979ce16fe1226c9fe0e16b02f7ae0a",
+      "urls": [
+        "dweb:/ipfs/QmddkqXVD1TnjyXczSjJubgZzKEahkkd6hfbTZBLQwqLYh"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.36-nightly.2026.4.30+commit.68d1a77f.js",
+      "version": "0.8.36",
+      "prerelease": "nightly.2026.4.30",
+      "build": "commit.68d1a77f",
+      "longVersion": "0.8.36-nightly.2026.4.30+commit.68d1a77f",
+      "keccak256": "0x9f8b90057a679e266921842c1be5e9e9444551438d257c7a2cd17ecac78c9d0c",
+      "sha256": "0xbd6b2dd8de8daa2de41ace81b27090092ae666d91857c74e07e532afb8782d91",
+      "urls": [
+        "dweb:/ipfs/Qmd9zWmr4iqK28zF38GKn1rzNUc78jLaHjF68hbPqTpToT"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.36-nightly.2026.5.4+commit.9cdc2bc2.js",
+      "version": "0.8.36",
+      "prerelease": "nightly.2026.5.4",
+      "build": "commit.9cdc2bc2",
+      "longVersion": "0.8.36-nightly.2026.5.4+commit.9cdc2bc2",
+      "keccak256": "0x3ed2fed925ec498798b5f384221818d300c5102d229403c88973b08200b8f994",
+      "sha256": "0x4c0e77d7fd4c1b5ea75609471f38b04710e6b810d27a853a2aea9e25c52fb16f",
+      "urls": [
+        "dweb:/ipfs/QmW57GiLGjeMrVruQX3SLdy869H5c9xUT3JbXRQGpQcR8r"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.36-nightly.2026.5.5+commit.1473ed4b.js",
+      "version": "0.8.36",
+      "prerelease": "nightly.2026.5.5",
+      "build": "commit.1473ed4b",
+      "longVersion": "0.8.36-nightly.2026.5.5+commit.1473ed4b",
+      "keccak256": "0x88a014b58d561e7ac1331241fc0090bedc1399594241d2e59e67a36cb0a07e89",
+      "sha256": "0xcb7c4e9fc66256485026fbddf7d639b14287a237c63170c38aeef40570afbb56",
+      "urls": [
+        "dweb:/ipfs/QmPoaXPXGxh5oGejPVEJQ8LFuhXmnSfE7XXNVB2Y9uyjbJ"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.36-nightly.2026.5.6+commit.eccdf47e.js",
+      "version": "0.8.36",
+      "prerelease": "nightly.2026.5.6",
+      "build": "commit.eccdf47e",
+      "longVersion": "0.8.36-nightly.2026.5.6+commit.eccdf47e",
+      "keccak256": "0x2142240566ab85433cbc94bacb00612141e9f22ff7717fe4136409ffc3145d41",
+      "sha256": "0xb872c4b7301259f87276f17ef80c5ac5ee9cfa3e5f000f5c409ad8045202d011",
+      "urls": [
+        "dweb:/ipfs/QmUHW5Nr4PRerZLQZrVm5zyr46RSbfuXbGjqZ2VTqg8agE"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.36-nightly.2026.5.7+commit.6fd1c6ca.js",
+      "version": "0.8.36",
+      "prerelease": "nightly.2026.5.7",
+      "build": "commit.6fd1c6ca",
+      "longVersion": "0.8.36-nightly.2026.5.7+commit.6fd1c6ca",
+      "keccak256": "0x14774b59aeb4290057328714a2dc4195d01b000475ef06fe362a741e9f9833db",
+      "sha256": "0x9ba20a9d2bf916df56633cc3a1220b8dcf18ad6d09c318b8d12c5bbb7f566ee5",
+      "urls": [
+        "dweb:/ipfs/QmNSkv7F1v4L9HYRJSFk7qYpyMfSJixqFpqv25a48R362o"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.36-nightly.2026.5.11+commit.38bd31b9.js",
+      "version": "0.8.36",
+      "prerelease": "nightly.2026.5.11",
+      "build": "commit.38bd31b9",
+      "longVersion": "0.8.36-nightly.2026.5.11+commit.38bd31b9",
+      "keccak256": "0x4eff845d668a0370e74a993c3a3b1f7678b6041d00e0a28664ca79c1542c9891",
+      "sha256": "0x5c407db2b11db9066c33064d804b624c54dbd7d474ba9e6e1c4c2648eb93d00e",
+      "urls": [
+        "dweb:/ipfs/QmXhqqmosA6DgVP5jj3i5AVxUdSBX8nHidaweQ2hmvCwBF"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.36-nightly.2026.5.12+commit.789a0f9d.js",
+      "version": "0.8.36",
+      "prerelease": "nightly.2026.5.12",
+      "build": "commit.789a0f9d",
+      "longVersion": "0.8.36-nightly.2026.5.12+commit.789a0f9d",
+      "keccak256": "0xf1755c2491dc704defbe65fbbb68588611dfa70c76ed33c846a0245b8884e1be",
+      "sha256": "0xc6911c37b29b4ea457a2cea33e97161cfbcc01132b38233fb45b63ef85022d2c",
+      "urls": [
+        "dweb:/ipfs/QmRPmnDZVKxjDsGoU388R1nw8UUc3FK81QV9Wqnc7MkYtE"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.36-nightly.2026.5.13+commit.2d767b18.js",
+      "version": "0.8.36",
+      "prerelease": "nightly.2026.5.13",
+      "build": "commit.2d767b18",
+      "longVersion": "0.8.36-nightly.2026.5.13+commit.2d767b18",
+      "keccak256": "0xde1833465e6a6ff48e0cbd26029004d646844b7079c9b12adb284c93a0fca6a8",
+      "sha256": "0xac34cf8ce648cb351fb1b62a32dc17698e1f200b8de02102babaac8a31c0d0ee",
+      "urls": [
+        "dweb:/ipfs/QmTQMa5wdGAqVsicZKJSEfeYZZv5py5vCSoGM63EBtnU59"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.36-nightly.2026.5.14+commit.27ac3069.js",
+      "version": "0.8.36",
+      "prerelease": "nightly.2026.5.14",
+      "build": "commit.27ac3069",
+      "longVersion": "0.8.36-nightly.2026.5.14+commit.27ac3069",
+      "keccak256": "0xaecbd9541b22cf6f1126611121379917945c6ba11daeef971c37d35aef2fae4d",
+      "sha256": "0xc72b90a7e7b3a46520b14ee15f655162d3161a0342ec38d46adc17150ab74bc5",
+      "urls": [
+        "dweb:/ipfs/QmcYJyZP4QAAU6RoLJNp7DytSrEBqKomh6qW3NbHZbdhDY"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.36-nightly.2026.5.18+commit.090bc8ff.js",
+      "version": "0.8.36",
+      "prerelease": "nightly.2026.5.18",
+      "build": "commit.090bc8ff",
+      "longVersion": "0.8.36-nightly.2026.5.18+commit.090bc8ff",
+      "keccak256": "0xe56ccccb17cb8b92ba3b02d2f6b47f9077c36fe3a5005ace6ca672e9cf81dd14",
+      "sha256": "0x08ea6c2033752502ba8d28858d814ebf19ad7c30af9dc8684d0eae7cbf8af428",
+      "urls": [
+        "dweb:/ipfs/Qmc1CQ4RFCQe8crwF1pLZcgC8SmCZkR19HpWzvwch6ttec"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.36-nightly.2026.5.19+commit.3db2d0ee.js",
+      "version": "0.8.36",
+      "prerelease": "nightly.2026.5.19",
+      "build": "commit.3db2d0ee",
+      "longVersion": "0.8.36-nightly.2026.5.19+commit.3db2d0ee",
+      "keccak256": "0x1e8ffc803e8ff030ec2967fa80661c343ef63befe2c52ba91ca077d7552b1d7d",
+      "sha256": "0x9f31f72a29524696b5919dcca08d0f6ea90d477806139ab014678ccf1b596636",
+      "urls": [
+        "dweb:/ipfs/QmWQpsrGXETwqvBMkQtaP8sTvgkPLvtHLsmb4tPknrNG9W"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.36-nightly.2026.5.20+commit.2ca61634.js",
+      "version": "0.8.36",
+      "prerelease": "nightly.2026.5.20",
+      "build": "commit.2ca61634",
+      "longVersion": "0.8.36-nightly.2026.5.20+commit.2ca61634",
+      "keccak256": "0xf7669ecb3d2379fa10a4213682060da7e03d511205ed4f46b7f33da3e436d6be",
+      "sha256": "0xed6dba94a7899b512f9c7c6fdf5cc5262956a3ccc6176e9ecb99a8e0a789366f",
+      "urls": [
+        "dweb:/ipfs/QmaREuiVUwH2CUwntR5vWsrLpFsp3Ky3WuGPpwsjEtPPvx"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.36-nightly.2026.5.21+commit.8471cf2f.js",
+      "version": "0.8.36",
+      "prerelease": "nightly.2026.5.21",
+      "build": "commit.8471cf2f",
+      "longVersion": "0.8.36-nightly.2026.5.21+commit.8471cf2f",
+      "keccak256": "0x83c36a71555a57379c89cf2e3ee3df5a6529e9c821629813da897f58c810eb06",
+      "sha256": "0xf8cd997410cb31b53c9e251c749b19c6d812b09f00c7012491cd699b6b8f5c0b",
+      "urls": [
+        "dweb:/ipfs/QmSBawpj2zbjkraRxkfzKZhLKLBgrcUCsBqzEpvdbUHJCs"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.36-nightly.2026.5.28+commit.ae9806b6.js",
+      "version": "0.8.36",
+      "prerelease": "nightly.2026.5.28",
+      "build": "commit.ae9806b6",
+      "longVersion": "0.8.36-nightly.2026.5.28+commit.ae9806b6",
+      "keccak256": "0x4689f904cae54cffe8e163fe735fe4cf603103e485c8b39b3a12f38efdac44fd",
+      "sha256": "0x84c1a675c14a80add39477ca673b161ec9a4cae62c79089fda15b7a102489f39",
+      "urls": [
+        "dweb:/ipfs/QmSfgmxYuvMCFWE9avNy6JHN4tB94hrgZRuYLhrUF5Va2D"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.36-nightly.2026.5.29+commit.fb19f714.js",
+      "version": "0.8.36",
+      "prerelease": "nightly.2026.5.29",
+      "build": "commit.fb19f714",
+      "longVersion": "0.8.36-nightly.2026.5.29+commit.fb19f714",
+      "keccak256": "0xcfaeac3f09b5d1d60b3c684bc46a253b9e0b2546dfaf392a16ef92140bad602d",
+      "sha256": "0xa7bb79298de2d25922a5c9f8c1ea1133e34d53a52be1922529a3153b154490b4",
+      "urls": [
+        "dweb:/ipfs/QmW3kEmXpsc1MbKsnPYo9uWqaH9nPPd2puaVkC8o4TYnUz"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.36-nightly.2026.6.4+commit.cd88744c.js",
+      "version": "0.8.36",
+      "prerelease": "nightly.2026.6.4",
+      "build": "commit.cd88744c",
+      "longVersion": "0.8.36-nightly.2026.6.4+commit.cd88744c",
+      "keccak256": "0x20ef5f51cf8e5d4ad8bb438b96a763ce51f92989ec3568a751389ff6598a495c",
+      "sha256": "0xcac026fb4d069f5df8395f09b4a4ef3e31bd5509fcacc7964736b2908e0dd099",
+      "urls": [
+        "dweb:/ipfs/QmWXnUD1jPmQyFDeoUp6uPJe2f6Nxuejw9o3nKQrmefrfy"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.36-nightly.2026.6.8+commit.9a4574b6.js",
+      "version": "0.8.36",
+      "prerelease": "nightly.2026.6.8",
+      "build": "commit.9a4574b6",
+      "longVersion": "0.8.36-nightly.2026.6.8+commit.9a4574b6",
+      "keccak256": "0x8b6ce2a8af21a5757bb5f39cb251bf763c29640a864c0aec781ea41ab6ffaecc",
+      "sha256": "0x734bf3e383e2b10d75cca16e05a031c17e3c1a9fe7b0c73e6a06cfc426ae7ced",
+      "urls": [
+        "dweb:/ipfs/QmUSHRHN4cPTkp8qZ4cPHsiTyTzHQSzkK9EgLnBR5jWp2x"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.36-nightly.2026.6.9+commit.1c4e9a50.js",
+      "version": "0.8.36",
+      "prerelease": "nightly.2026.6.9",
+      "build": "commit.1c4e9a50",
+      "longVersion": "0.8.36-nightly.2026.6.9+commit.1c4e9a50",
+      "keccak256": "0xe8f543ea7d1651b69ce9f3459f73eb850e2c6c46bc22c2bb7a1cc51518d8d1fc",
+      "sha256": "0x102397fb974849beae8ac90f01ce22953f839b92b4d337c3031b250e71fe7161",
+      "urls": [
+        "dweb:/ipfs/QmdTrESCJfXm9KdTxTUZZtPpPVzEYX4pB6HcRYLVhHqrNR"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.36-nightly.2026.6.10+commit.410515c6.js",
+      "version": "0.8.36",
+      "prerelease": "nightly.2026.6.10",
+      "build": "commit.410515c6",
+      "longVersion": "0.8.36-nightly.2026.6.10+commit.410515c6",
+      "keccak256": "0xb1ced0d55bd4476f2c7722d8a8693ad4f2018f72c4a08df6a1d0e5900fbd7e97",
+      "sha256": "0xc4f2211ed29ea01ca502832329d1054538657b616d0fe000f8b2354c5ff80e61",
+      "urls": [
+        "dweb:/ipfs/QmU9RJkBAhPjBxGUfsjoTmPhMz2NPL7rFXCpRrbRvKBr1n"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.36-nightly.2026.6.11+commit.a63480d4.js",
+      "version": "0.8.36",
+      "prerelease": "nightly.2026.6.11",
+      "build": "commit.a63480d4",
+      "longVersion": "0.8.36-nightly.2026.6.11+commit.a63480d4",
+      "keccak256": "0xbf933d666efe3fc0bc1b06caf03c7b7d87b6c102ed5a95499632827f075e1325",
+      "sha256": "0x8272f270c7dcb282d47d8f1332c22d00487488bba4956a2c77452433fd487542",
+      "urls": [
+        "dweb:/ipfs/QmXfv2TRxgGWyWj5TiYxApgdsaimNtDCA9wa82hugX5YE1"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.36-nightly.2026.6.12+commit.2dfc9a43.js",
+      "version": "0.8.36",
+      "prerelease": "nightly.2026.6.12",
+      "build": "commit.2dfc9a43",
+      "longVersion": "0.8.36-nightly.2026.6.12+commit.2dfc9a43",
+      "keccak256": "0x15223be10d1e024689d0dcab0f1e3c965cd0d511c87192bdfd6999cef954a3bd",
+      "sha256": "0xe8a279350b8feaa45e088d04decef8f252c8801619cc8bf81dd29222a22bb9de",
+      "urls": [
+        "dweb:/ipfs/QmWfHfvRutVYAR1Y7YasRidXnLe2nuwymmSnDwk1kB6csP"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.36-nightly.2026.6.15+commit.068740ae.js",
+      "version": "0.8.36",
+      "prerelease": "nightly.2026.6.15",
+      "build": "commit.068740ae",
+      "longVersion": "0.8.36-nightly.2026.6.15+commit.068740ae",
+      "keccak256": "0xd9368e28ad6bb76b49001484056588440b8aec8b45ce79dd76e7cff7da5b615e",
+      "sha256": "0x495abffc6ea49007a4a4ad341de722017657bcb155628891749a7966f44730f7",
+      "urls": [
+        "dweb:/ipfs/Qmeueye7kSTvyL1rF9MJDiRh3TPMp28wj3Dzs9kqTBxsWs"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.36-nightly.2026.6.17+commit.816d9b2a.js",
+      "version": "0.8.36",
+      "prerelease": "nightly.2026.6.17",
+      "build": "commit.816d9b2a",
+      "longVersion": "0.8.36-nightly.2026.6.17+commit.816d9b2a",
+      "keccak256": "0x8f94ca8bfe56c6ff1b1b497e82124cc5368cab8e0ec1aa3dcaf3031ade191e6d",
+      "sha256": "0xa90228c2846a6bf11d3239b4c5da092aa1096891fa28bbea9b215f3f60e41e28",
+      "urls": [
+        "dweb:/ipfs/QmbLPPGZJSAiSa4PttaCi5WuC2wyrYLpf7pCCGMWuy2PyC"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.36-nightly.2026.6.22+commit.8bb8ecae.js",
+      "version": "0.8.36",
+      "prerelease": "nightly.2026.6.22",
+      "build": "commit.8bb8ecae",
+      "longVersion": "0.8.36-nightly.2026.6.22+commit.8bb8ecae",
+      "keccak256": "0xa58325fcd3f84b706cfb4359758dc53e508232c3d137146bfd8b3d2d911aa0f7",
+      "sha256": "0xc60f85b7682cf2553c9d4e564657710313fee9c32aaaf5bbfd9a6998ebb69a8b",
+      "urls": [
+        "dweb:/ipfs/QmVEthtmvLmgMhe4Z8fyfYNq1fHf2njsn2ukicarhCvfJU"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.36-nightly.2026.6.23+commit.7f8546dd.js",
+      "version": "0.8.36",
+      "prerelease": "nightly.2026.6.23",
+      "build": "commit.7f8546dd",
+      "longVersion": "0.8.36-nightly.2026.6.23+commit.7f8546dd",
+      "keccak256": "0x9a6df4e629d0f448819435f57a7b130797cb8b4660bfff800114e7b1f92c38a7",
+      "sha256": "0x1e6b7d781f2f4adae27e9f42642c020073b3cb6c21cdca0ba0551aaaa01d3fac",
+      "urls": [
+        "dweb:/ipfs/QmW4dVwWTKKQy9kWmHWhobkGeGivVD2Wdv2XZ6jY9z6ePE"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.36-nightly.2026.6.24+commit.6deed02c.js",
+      "version": "0.8.36",
+      "prerelease": "nightly.2026.6.24",
+      "build": "commit.6deed02c",
+      "longVersion": "0.8.36-nightly.2026.6.24+commit.6deed02c",
+      "keccak256": "0x16817f2a7e4fbc749b84e6c60e70519c5f7027402e146f46b576c2b7058bcf71",
+      "sha256": "0xfcb808aeb9729b685d5ee157beb754a794aabe0bb5fbe3f675ac8220da01b41e",
+      "urls": [
+        "dweb:/ipfs/QmVEcxh6c4WN9tZAvqUVeZdaujQKfgcfhJggMBp6z1ZF7w"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.36-nightly.2026.6.25+commit.d8fbf367.js",
+      "version": "0.8.36",
+      "prerelease": "nightly.2026.6.25",
+      "build": "commit.d8fbf367",
+      "longVersion": "0.8.36-nightly.2026.6.25+commit.d8fbf367",
+      "keccak256": "0xebdd2be05b25dc3d5db8e108098af3f56dc0b15bdb4a72857a764eb067cd399e",
+      "sha256": "0x3382b8a2b68eab317c70a57cd57b20d5e86978443bed591e9d741438f2571eb2",
+      "urls": [
+        "dweb:/ipfs/QmU3CZcTwZ2tvNr7kDnfSoFxZja2aTE53Vngix2KJctYR4"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.36-nightly.2026.6.29+commit.1bbea211.js",
+      "version": "0.8.36",
+      "prerelease": "nightly.2026.6.29",
+      "build": "commit.1bbea211",
+      "longVersion": "0.8.36-nightly.2026.6.29+commit.1bbea211",
+      "keccak256": "0x82a8afffd2549762fdbe3ec377ddd541d68616c3e28d2166c58d594da675dbc5",
+      "sha256": "0x6817e313c5ab4c470a19374756188f3e4df095443ebe47958f08c3d41225449d",
+      "urls": [
+        "dweb:/ipfs/Qmb28X6wQA7TDdMhXVWzBy9fcB8Ka2cPNEaDpbEx1BSLJp"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.36-nightly.2026.7.1+commit.cf1e5c58.js",
+      "version": "0.8.36",
+      "prerelease": "nightly.2026.7.1",
+      "build": "commit.cf1e5c58",
+      "longVersion": "0.8.36-nightly.2026.7.1+commit.cf1e5c58",
+      "keccak256": "0xc95a058a491a89cebbbe55555bf2d85d9ea52a4edb8dbeccf4bc147903443f7d",
+      "sha256": "0x3a043bf7afc9e1cf7911e5188ffbf9cf96edcbbaf19e323e1a60f97a9a130d6f",
+      "urls": [
+        "dweb:/ipfs/QmRUWTBwHXkdEB4ExDASusnjcmM4gGcpKUjA9XsBrfCon2"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.36-nightly.2026.7.2+commit.c0610892.js",
+      "version": "0.8.36",
+      "prerelease": "nightly.2026.7.2",
+      "build": "commit.c0610892",
+      "longVersion": "0.8.36-nightly.2026.7.2+commit.c0610892",
+      "keccak256": "0xad3894eca3ed3902599f1a8cd0094a7eb228d292da2e0370342667cda3cb4f73",
+      "sha256": "0x69706885f847f783219e395a50f26cdbc8d81cc8f5be0cfaa89bcf94e45556d0",
+      "urls": [
+        "dweb:/ipfs/QmNh2XaCybHFvcy1SBP6wfywsGewMD44AgsTgzkL4wr1r9"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.36-nightly.2026.7.7+commit.6b62fd2e.js",
+      "version": "0.8.36",
+      "prerelease": "nightly.2026.7.7",
+      "build": "commit.6b62fd2e",
+      "longVersion": "0.8.36-nightly.2026.7.7+commit.6b62fd2e",
+      "keccak256": "0x314bc2aa45d6f5c655bc939aea255b489a67227b8c347d18b84047fa168640f9",
+      "sha256": "0xc725e0c1c2b2ea937f2aaad63fc385583279902574d3da9faef806f47bfb11d6",
+      "urls": [
+        "dweb:/ipfs/QmQXLb32mS7ULQb1s4nQwgm5yjUJoLKxE2441obKYM8Wx4"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.36-nightly.2026.7.8+commit.24cbb531.js",
+      "version": "0.8.36",
+      "prerelease": "nightly.2026.7.8",
+      "build": "commit.24cbb531",
+      "longVersion": "0.8.36-nightly.2026.7.8+commit.24cbb531",
+      "keccak256": "0x9a2bf7a94360518f84a430c111a8a434da39a6d7b6bd8aebccb2a3e86e6be164",
+      "sha256": "0x563c6dd845b91d2dbc62ad716d4376ed7faeed1edb6b45062d0fe05183edf5d3",
+      "urls": [
+        "dweb:/ipfs/Qmd3Wiyd9HYQdXiqooiwR6vwYkSSU9hmUxmNhqPVffs6Tw"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.36+commit.8a079791.js",
+      "version": "0.8.36",
+      "build": "commit.8a079791",
+      "longVersion": "0.8.36+commit.8a079791",
+      "keccak256": "0x23e3980bfa19f613dff895e033181245e4e50ba0d79f547d22dec03553a0ee96",
+      "sha256": "0x704877a592467d7de651ec5377ea6e3c676ae71d31f325401957d41bedfaa0d8",
+      "urls": [
+        "dweb:/ipfs/QmSuEA5yofvgjn9PHqUGDrkMG4jjPzxQHVcYBUxcpFKoiF"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.37-nightly.2026.7.9+commit.960c6e96.js",
+      "version": "0.8.37",
+      "prerelease": "nightly.2026.7.9",
+      "build": "commit.960c6e96",
+      "longVersion": "0.8.37-nightly.2026.7.9+commit.960c6e96",
+      "keccak256": "0x7cfc5d91afd097bc4ea56b31bbca204f3a882cc27c575a011249cb577f52c0f9",
+      "sha256": "0x612a66652f3e9210f02530e10d8df63e2637fd42b487d7deec1a4f45d6d34dfa",
+      "urls": [
+        "dweb:/ipfs/QmQCozVSQvQLzzPeh6qg9qjad9mgQMuBLy2HknGDCMfdHR"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.37-nightly.2026.7.14+commit.902f8489.js",
+      "version": "0.8.37",
+      "prerelease": "nightly.2026.7.14",
+      "build": "commit.902f8489",
+      "longVersion": "0.8.37-nightly.2026.7.14+commit.902f8489",
+      "keccak256": "0x185092131d8a197b168e470696960da5b924a9494d01a59c6ac4ff98f3f4cd64",
+      "sha256": "0xfb1a21082291f1af358fab1022917490d9ce26e1b98adb56b60abd968b5241f7",
+      "urls": [
+        "dweb:/ipfs/QmUvPogsv2qBjrgpswnzdB3kboRzNWfEkpNDjH3uDXLaSt"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.37-nightly.2026.7.15+commit.556e8387.js",
+      "version": "0.8.37",
+      "prerelease": "nightly.2026.7.15",
+      "build": "commit.556e8387",
+      "longVersion": "0.8.37-nightly.2026.7.15+commit.556e8387",
+      "keccak256": "0xc9adbef35873c50da34c08c06839612cae4590d8588e226347fb4c96e1be2066",
+      "sha256": "0xebc6bbfa50a7f78f534b773d21bf62cf6a2ec137e50e6de4a2648ae3cc4a9310",
+      "urls": [
+        "dweb:/ipfs/QmR8UMg1hk6JW4WLteUKEm85mHY5dCcXbtnWWKyVbyGhkG"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.37-nightly.2026.7.16+commit.f93169d4.js",
+      "version": "0.8.37",
+      "prerelease": "nightly.2026.7.16",
+      "build": "commit.f93169d4",
+      "longVersion": "0.8.37-nightly.2026.7.16+commit.f93169d4",
+      "keccak256": "0x0d74dd325ff28ad15c4b2b3c72651a6b2a0cb126aadf8997d960cbe7b2c933af",
+      "sha256": "0xac2785a997287a66a1b13ab4ce319959c406a9b665c50972c6aa2d3cd811c2bf",
+      "urls": [
+        "dweb:/ipfs/QmdwMAHZXXZbBVEumwgca7BLjT6VdYVCZBvCUgYA92WUUA"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.37-nightly.2026.7.17+commit.11179a2f.js",
+      "version": "0.8.37",
+      "prerelease": "nightly.2026.7.17",
+      "build": "commit.11179a2f",
+      "longVersion": "0.8.37-nightly.2026.7.17+commit.11179a2f",
+      "keccak256": "0x1aec69779ccf09f3721575338fec24dcffaa1a865f72c917538cc67fa620fc16",
+      "sha256": "0xcf7d23ab567142a14a123e6bb7b8684a9a0021d80780bc60195703a29e77d4de",
+      "urls": [
+        "dweb:/ipfs/QmNuhQSD9XxWT7twnarKkxQUenV23kn1JYkK4cbm2jXQcG"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.37-nightly.2026.7.21+commit.7a60846a.js",
+      "version": "0.8.37",
+      "prerelease": "nightly.2026.7.21",
+      "build": "commit.7a60846a",
+      "longVersion": "0.8.37-nightly.2026.7.21+commit.7a60846a",
+      "keccak256": "0x9ab55696cca63c69fc69b3c1b09487833c74e7fc81f4274b88969de3f6b70a61",
+      "sha256": "0x0b262d2a7d9c7d5c02c4791b2a29dbb4eb4ab19cba91dc33959a3ad506428104",
+      "urls": [
+        "dweb:/ipfs/QmYQskMFytw8Wb52h9tjbLDNufAgt5KfYLD5wUMphq8MWk"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.37-nightly.2026.7.22+commit.03fe7dd4.js",
+      "version": "0.8.37",
+      "prerelease": "nightly.2026.7.22",
+      "build": "commit.03fe7dd4",
+      "longVersion": "0.8.37-nightly.2026.7.22+commit.03fe7dd4",
+      "keccak256": "0xd8056af55d82d3b768d8df2775a2cfa6a1f7d3d6e9e6c4b0d8ab6ff45d17c574",
+      "sha256": "0xc981ab8f1fb105aa09b92bac63134c8ae9257e0c12610a1d963e70258004d40b",
+      "urls": [
+        "dweb:/ipfs/QmeSNwXMsFWDeMh84mCiwa87biwkdThokDyD7uvcAk2X6b"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.37-nightly.2026.7.23+commit.d3ac579f.js",
+      "version": "0.8.37",
+      "prerelease": "nightly.2026.7.23",
+      "build": "commit.d3ac579f",
+      "longVersion": "0.8.37-nightly.2026.7.23+commit.d3ac579f",
+      "keccak256": "0x815dfec6b46cc4350017e57c2968f941aba9181b280412788beaf68fe3ca48ab",
+      "sha256": "0xbae0448ff91d9322175062216f14d77056773f5106ecea9c49779b246e684009",
+      "urls": [
+        "dweb:/ipfs/QmYRAQiNyJZ3R4zeQ49kC8qq1HtUNBWRRKBAfY6hQp56Uj"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.37-nightly.2026.7.24+commit.96bdc548.js",
+      "version": "0.8.37",
+      "prerelease": "nightly.2026.7.24",
+      "build": "commit.96bdc548",
+      "longVersion": "0.8.37-nightly.2026.7.24+commit.96bdc548",
+      "keccak256": "0xecfb0f0fcc976f1b40413e995b6d76e5c5f4a08d3a3a58f754f32adadc3e8782",
+      "sha256": "0xe0bb53eeb289fcf400800e6fbee2a655e1042174a28814162be6b0a12ba121ff",
+      "urls": [
+        "dweb:/ipfs/QmcamHe6ptJuUZdtbM73VwwWioGPZ5Bh7TS4jdJoWwW595"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.37-nightly.2026.7.28+commit.510b2a15.js",
+      "version": "0.8.37",
+      "prerelease": "nightly.2026.7.28",
+      "build": "commit.510b2a15",
+      "longVersion": "0.8.37-nightly.2026.7.28+commit.510b2a15",
+      "keccak256": "0xb53709d948565235854af5821f975f3c00e56cd5c13737125003146d2d4abf1a",
+      "sha256": "0xe8a3899da79f457b287abe095f0d6b8d481bd9b319cafe12f5ec1abd697ab1b2",
+      "urls": [
+        "dweb:/ipfs/QmekxfkDcNzazqhszdKHS2gbedXGuLt6cATvNB5to5wzNt"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.37-nightly.2026.8.3+commit.9ba4b0d7.js",
+      "version": "0.8.37",
+      "prerelease": "nightly.2026.8.3",
+      "build": "commit.9ba4b0d7",
+      "longVersion": "0.8.37-nightly.2026.8.3+commit.9ba4b0d7",
+      "keccak256": "0x060581cb95a56edd77d0e2d9cc2d7892e5b477f20ff7bfea1866b8dcd04a736a",
+      "sha256": "0x2be984f928724a635bcfacb1a635c594026212aaa5eb388d3cbf69dc0d283e08",
+      "urls": [
+        "dweb:/ipfs/QmcPmdXMs5oYzPduYi7Nw9fv1EjGMGKWT42YWth6EpRH2j"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.37-nightly.2026.8.4+commit.bf32788c.js",
+      "version": "0.8.37",
+      "prerelease": "nightly.2026.8.4",
+      "build": "commit.bf32788c",
+      "longVersion": "0.8.37-nightly.2026.8.4+commit.bf32788c",
+      "keccak256": "0x706a02878a49418fd2ade972342565be1c2f295dd73b035f50691022d5864839",
+      "sha256": "0x35ab7e4723898fc7f40512a4ef544288e9e21dbeb7e4bb829e927abefcae0b8d",
+      "urls": [
+        "dweb:/ipfs/QmejtmsdyUCgEtM8iWEhY2F1QF4L9qUV6AVrVh7D8fjE5J"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.37-nightly.2026.8.5+commit.a7f39efb.js",
+      "version": "0.8.37",
+      "prerelease": "nightly.2026.8.5",
+      "build": "commit.a7f39efb",
+      "longVersion": "0.8.37-nightly.2026.8.5+commit.a7f39efb",
+      "keccak256": "0xa5c28ad70674fd4e6897f06519ff9dbe27ebbdddf670bbf0690ad4e645d84d06",
+      "sha256": "0x36cabce6179c6f9fa40e51c48079a6f5d0adfe60857f896a26519cfaa735ebeb",
+      "urls": [
+        "dweb:/ipfs/QmTvRU5g2TbEf97jGyevZkE62hAV5UDYxqPdYFoSy1o7UB"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.37-nightly.2026.8.6+commit.9b2f86be.js",
+      "version": "0.8.37",
+      "prerelease": "nightly.2026.8.6",
+      "build": "commit.9b2f86be",
+      "longVersion": "0.8.37-nightly.2026.8.6+commit.9b2f86be",
+      "keccak256": "0x8a86093cab22b0ec257baf374a6d2340b3bba3e149239fe7a4921659a75ec319",
+      "sha256": "0x9f449aac3d03e86b2819a4a68e4f695dd506e823c7c228ac1085c35371eebe58",
+      "urls": [
+        "dweb:/ipfs/QmVmpP6MpbKx3mV7CKQM2DWJmVNmavwNGK6AfMoMp8DiAh"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.37-nightly.2026.8.11+commit.a730d3c4.js",
+      "version": "0.8.37",
+      "prerelease": "nightly.2026.8.11",
+      "build": "commit.a730d3c4",
+      "longVersion": "0.8.37-nightly.2026.8.11+commit.a730d3c4",
+      "keccak256": "0x69f1d6e902f333fe83db13dad520569558fe3cf5cc39befa427aed5ed4b55f1c",
+      "sha256": "0x728c1de1ce039c74854d5a7f612fa7f8f2cb68c5c39feecc0b037fc117428098",
+      "urls": [
+        "dweb:/ipfs/QmYczQPzkbqLcMDqv4cgSSF3tsiWUgbbwyXhxQFUZYVimk"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.37-nightly.2026.8.12+commit.ff3c7124.js",
+      "version": "0.8.37",
+      "prerelease": "nightly.2026.8.12",
+      "build": "commit.ff3c7124",
+      "longVersion": "0.8.37-nightly.2026.8.12+commit.ff3c7124",
+      "keccak256": "0x0c0002cce84826a25998a012790fdcc4c50e069843c5037f0dc59634fc328889",
+      "sha256": "0x3ac18f0afd8a4d25ab43f94faa6a1a37547e1296ab2d2a2af94b6e61d57e88fc",
+      "urls": [
+        "dweb:/ipfs/QmetPuiZj2rQoADwjsLavx3PKfSTrGikSw6LR3tWJtHASg"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.37-nightly.2026.8.14+commit.14914e04.js",
+      "version": "0.8.37",
+      "prerelease": "nightly.2026.8.14",
+      "build": "commit.14914e04",
+      "longVersion": "0.8.37-nightly.2026.8.14+commit.14914e04",
+      "keccak256": "0xd353714da0aa64ba1e929b2d53b4f186778637d384d78060c84e8de2f90eb0a6",
+      "sha256": "0x4df4aea78412b5f8316c6cb22abd0d12ededd7bb231124dcc575de7a1c2416ab",
+      "urls": [
+        "dweb:/ipfs/QmcaGnzc3sqSVGbyeiEEsXooUAGjTADRWjFcEUabSJSUMf"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.37-nightly.2026.8.18+commit.f5395d3b.js",
+      "version": "0.8.37",
+      "prerelease": "nightly.2026.8.18",
+      "build": "commit.f5395d3b",
+      "longVersion": "0.8.37-nightly.2026.8.18+commit.f5395d3b",
+      "keccak256": "0x305eafc71af77283a11dd20828283d97085b3d61b2672355f5449cf3db5a9b85",
+      "sha256": "0x0d80837db6045f1447d5b1a15e3b7cb02c282edf22b5f38cb04d82aa82c8c68f",
+      "urls": [
+        "dweb:/ipfs/QmadDNtUYKyKv2bsaMG9jP9dKF4UvHAF67RxE1Mww68zXG"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.37-nightly.2026.8.19+commit.497166ed.js",
+      "version": "0.8.37",
+      "prerelease": "nightly.2026.8.19",
+      "build": "commit.497166ed",
+      "longVersion": "0.8.37-nightly.2026.8.19+commit.497166ed",
+      "keccak256": "0x3d90607df3120577799d7f4361f8a142fa70dbeef2a111202257607a5d830d32",
+      "sha256": "0x78999c93480d02500c7dea58be318a4ff1942363fb5e40058a2c5b316be5a8d3",
+      "urls": [
+        "dweb:/ipfs/QmTogfhYSNUUXHArJgMAHD4rek8cVP9k99VtvyN9ba2v5e"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.37-nightly.2026.8.20+commit.f9852083.js",
+      "version": "0.8.37",
+      "prerelease": "nightly.2026.8.20",
+      "build": "commit.f9852083",
+      "longVersion": "0.8.37-nightly.2026.8.20+commit.f9852083",
+      "keccak256": "0xa7c36544b642f506b1b4c1454137df29be4c77bf103247cdd7ce5705bdb1914d",
+      "sha256": "0x5c19be725997e5e45eacf03bffe947713178645ca3594969dc808f89357ae9f0",
+      "urls": [
+        "dweb:/ipfs/QmbYR7pidTixTXoaYsx8s7dbfUGJ7eQ2ehHjk38VQfWS5h"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.37-nightly.2026.8.24+commit.55d435cb.js",
+      "version": "0.8.37",
+      "prerelease": "nightly.2026.8.24",
+      "build": "commit.55d435cb",
+      "longVersion": "0.8.37-nightly.2026.8.24+commit.55d435cb",
+      "keccak256": "0xbf62efd0f408da19d608a3d2f496648e61ec513f362781d14e9e558ac612ca21",
+      "sha256": "0x9682e830a3bf5baa750603046908bf0cf270ecaab198c88137208929f1592b24",
+      "urls": [
+        "dweb:/ipfs/QmbeBF8PTTnryQGDnNbN85srLf2Wh61ajpqmW6CGqRCyhk"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.37-nightly.2026.8.26+commit.c81b6d1d.js",
+      "version": "0.8.37",
+      "prerelease": "nightly.2026.8.26",
+      "build": "commit.c81b6d1d",
+      "longVersion": "0.8.37-nightly.2026.8.26+commit.c81b6d1d",
+      "keccak256": "0x2fd03bc57164fed37367724b9f5ab73b8f3bbfbe3ee186ca0cbbe209d86d7495",
+      "sha256": "0x664ac4a1e2cac5ce8d6a1f380c44364d729d56853098edcf09dbd5c63723fbc4",
+      "urls": [
+        "dweb:/ipfs/QmWLtbkUDPUMdbmwVTkpjiVDyBjJbcCE1GLAk3gTvthHcp"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.37-nightly.2026.8.28+commit.5542d089.js",
+      "version": "0.8.37",
+      "prerelease": "nightly.2026.8.28",
+      "build": "commit.5542d089",
+      "longVersion": "0.8.37-nightly.2026.8.28+commit.5542d089",
+      "keccak256": "0x9f97f42d58c5825570eb899ea0399d50cc03d1c4a9ff63336d6c69c12a87a45d",
+      "sha256": "0x8a93b5b237100649d9266ba113dd87bdc5baa41551748a6d9f0766fc4fb04a6e",
+      "urls": [
+        "dweb:/ipfs/QmbjG9qQofEcRDuteigPpRhTupg9tmMSmaBsayu2V6ZSD1"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.37-nightly.2026.8.31+commit.87f61619.js",
+      "version": "0.8.37",
+      "prerelease": "nightly.2026.8.31",
+      "build": "commit.87f61619",
+      "longVersion": "0.8.37-nightly.2026.8.31+commit.87f61619",
+      "keccak256": "0x6e85b90c5668b47ccde1c9d0f40c8f5018d0f477a290160a25485697354d7f36",
+      "sha256": "0x4bccba087aef033efcc28cfd035b00d2091f36ba8b01640b7f1786dc650a754c",
+      "urls": [
+        "dweb:/ipfs/QmNuFC3WFG8uwrJi4DtC5d6B7GiA75i5vKJ6KaKUGVKrfg"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.37-nightly.2026.9.1+commit.b5d44f3a.js",
+      "version": "0.8.37",
+      "prerelease": "nightly.2026.9.1",
+      "build": "commit.b5d44f3a",
+      "longVersion": "0.8.37-nightly.2026.9.1+commit.b5d44f3a",
+      "keccak256": "0xfff33c53b6247f6ca4ba7fc68b13d94a0a8893756dc990af8214e04bfe5dddcc",
+      "sha256": "0x9e142cbb7480fa113e615b9a02f2d5b1ba7b6004a3c2557014719a0f25e15c62",
+      "urls": [
+        "dweb:/ipfs/QmemuAqAgh38gppcpGJn7aUYJvaQG8SKDeLrGFZ1dzJW5c"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.37-nightly.2026.9.2+commit.2edb74d3.js",
+      "version": "0.8.37",
+      "prerelease": "nightly.2026.9.2",
+      "build": "commit.2edb74d3",
+      "longVersion": "0.8.37-nightly.2026.9.2+commit.2edb74d3",
+      "keccak256": "0xaa917f873a6425110591623d8b685b5a40aa767f6a2da0549ee3d1ee469bfe68",
+      "sha256": "0x8be57a9617c2a24e1d873f4620b26b13b6d001cf89f6cff1598c66c119f5d8f1",
+      "urls": [
+        "dweb:/ipfs/QmcXF1xQVZQQY7a3dY1aZ7YXir3eVuQV3orskHGWwHNcdS"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.37-nightly.2026.9.3+commit.f67cf4f2.js",
+      "version": "0.8.37",
+      "prerelease": "nightly.2026.9.3",
+      "build": "commit.f67cf4f2",
+      "longVersion": "0.8.37-nightly.2026.9.3+commit.f67cf4f2",
+      "keccak256": "0x3b8c6f02b209e406ce7a1d815ec0d392b3d4d5be19f830b3f692dc97ca497413",
+      "sha256": "0x598ddf764460231e865d096010be277649d979c6d9c4d51a7a4b4036420845df",
+      "urls": [
+        "dweb:/ipfs/QmSceCf3EMrWBWgVBmD9WhJjTzwfRAfvy9FuDAvq31DNZ3"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.37-nightly.2026.9.7+commit.57e10890.js",
+      "version": "0.8.37",
+      "prerelease": "nightly.2026.9.7",
+      "build": "commit.57e10890",
+      "longVersion": "0.8.37-nightly.2026.9.7+commit.57e10890",
+      "keccak256": "0x07b25e7ff8d1ee371a6fefa5a0af2daa07326af0ca16a0ad05d35a72c6eeccd1",
+      "sha256": "0x3f8d0a9fcb1f2fbc6eb3955712fc072f2f07efe4bed1965a12e9734434f2049f",
+      "urls": [
+        "dweb:/ipfs/QmTR5RkfHi7swbSVu3RKLLE7QUA2zVFZc6cRuENtCugS9X"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.37-nightly.2026.9.8+commit.deeab5a5.js",
+      "version": "0.8.37",
+      "prerelease": "nightly.2026.9.8",
+      "build": "commit.deeab5a5",
+      "longVersion": "0.8.37-nightly.2026.9.8+commit.deeab5a5",
+      "keccak256": "0x186672f52203c397f3af6f027b63683586e8b94c6fd36cef0ed828006ce35775",
+      "sha256": "0x77c66bea6c83941a18ac7c908a90b79f7e700f42c4908b9e0c1e595373a4ff0d",
+      "urls": [
+        "dweb:/ipfs/QmeBxs3ZvGP8V6LjRDy8ZPRNuAXK8epFDeBvfVrcP8v1zk"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.37-nightly.2026.9.9+commit.fb674eda.js",
+      "version": "0.8.37",
+      "prerelease": "nightly.2026.9.9",
+      "build": "commit.fb674eda",
+      "longVersion": "0.8.37-nightly.2026.9.9+commit.fb674eda",
+      "keccak256": "0x91455e2403c434d79ef70558d1d4545759acc6d6cac9bf37be517934109d1e6c",
+      "sha256": "0x568759bb969fb1b9bf366f700197bb898b3112802e85ac6b6ef4ca4a2c82dcce",
+      "urls": [
+        "dweb:/ipfs/QmRdd8Stgrz3ceE2bTVhViUNTdcSrfy3Jfj6rHf7YnsESx"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.37+commit.f401782d.js",
+      "version": "0.8.37",
+      "build": "commit.f401782d",
+      "longVersion": "0.8.37+commit.f401782d",
+      "keccak256": "0x3873b65439aaf47a2d500adf87c4396dc5fcf354d0744f0ef50dcef7af37076d",
+      "sha256": "0xd73fead3cbc860438f56f4d1723677499cdef212d0f8890241748d2d5afc1c5f",
+      "urls": [
+        "dweb:/ipfs/QmahtB1NT74PNLoDC3nij7hGKsQ5cD55qzCExnSxrdjtqL"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.38-nightly.2026.9.10+commit.8310b69a.js",
+      "version": "0.8.38",
+      "prerelease": "nightly.2026.9.10",
+      "build": "commit.8310b69a",
+      "longVersion": "0.8.38-nightly.2026.9.10+commit.8310b69a",
+      "keccak256": "0xf1e9b48937f11365786ad4d284de52937dc67a66f0a52bebc1f37a51b96f0957",
+      "sha256": "0xd2df886cf3aef79b878cd60b326ae0ed780675bec409978e65ee1644336ad562",
+      "urls": [
+        "dweb:/ipfs/QmSvFAQ4eZkwieJUKpWFngzVmfAj2H6bmAuVwJYzRCgmw8"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.38-nightly.2026.9.11+commit.c9e112d1.js",
+      "version": "0.8.38",
+      "prerelease": "nightly.2026.9.11",
+      "build": "commit.c9e112d1",
+      "longVersion": "0.8.38-nightly.2026.9.11+commit.c9e112d1",
+      "keccak256": "0x474586e05c53009b1e7238a61e7137d0fd3fca78f00599d213bc6346e59efead",
+      "sha256": "0x747734d8270d76635fccef751e920ec42c27d95f234249b1493ac0cd26c36b8a",
+      "urls": [
+        "dweb:/ipfs/QmcudptygerUGBrkay3VEPB6akV239cfVtTihjDGTvxurL"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.38-nightly.2026.9.15+commit.106bd12b.js",
+      "version": "0.8.38",
+      "prerelease": "nightly.2026.9.15",
+      "build": "commit.106bd12b",
+      "longVersion": "0.8.38-nightly.2026.9.15+commit.106bd12b",
+      "keccak256": "0x25655168f34c9f82e745fcb0dfcf946df5307c159d21e7e9398a3ccb861ea800",
+      "sha256": "0x672cdd597007dacb97832df6db18d6e08602d58986b806399911082ab4cfabac",
+      "urls": [
+        "dweb:/ipfs/QmbioWyQHHgxasTRDR7FEtGdxyaJ781r88MSLmSL3YVohZ"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.38-nightly.2026.9.16+commit.0dbd2fe7.js",
+      "version": "0.8.38",
+      "prerelease": "nightly.2026.9.16",
+      "build": "commit.0dbd2fe7",
+      "longVersion": "0.8.38-nightly.2026.9.16+commit.0dbd2fe7",
+      "keccak256": "0x1129650d61545f315e62cdc9728bfcabfde5810f4d2ccfdfab56e1c077bf4f60",
+      "sha256": "0x9f9dace1bef7a11bb5f2fdd5177c53aa79b5057a760ad1cdf956de4bca6a2a3b",
+      "urls": [
+        "dweb:/ipfs/QmVdEbPhkK2iHmQq18Q8Qj6zeEbVWETj7waw6p7oCsNpPV"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.38-nightly.2026.9.19+commit.e56c2b49.js",
+      "version": "0.8.38",
+      "prerelease": "nightly.2026.9.19",
+      "build": "commit.e56c2b49",
+      "longVersion": "0.8.38-nightly.2026.9.19+commit.e56c2b49",
+      "keccak256": "0x18fb87a7ca95bf729dd878a782955af078beccc0927b35fac0c02b399c3747e8",
+      "sha256": "0x14cc88a6ac9a5f4f2a424ac19d0bb074296dd54b2c6e85338ef955f3a128a0f7",
+      "urls": [
+        "dweb:/ipfs/QmcCu6eJhKEL5yxGCN18DTdyZ77WLusYLURJjphkufU4S5"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.38-nightly.2026.9.20+commit.751d8966.js",
+      "version": "0.8.38",
+      "prerelease": "nightly.2026.9.20",
+      "build": "commit.751d8966",
+      "longVersion": "0.8.38-nightly.2026.9.20+commit.751d8966",
+      "keccak256": "0xb01d8aadffeb476251bdfd4d8da4ee37fc7fe24c0ed38c57f9b84d9716502546",
+      "sha256": "0xa2d53230832895fdeb40cee1e8ee45740681af6c9bc4d885b01a5c045276149f",
+      "urls": [
+        "dweb:/ipfs/QmTTLa3q3LfT2CApLvx9WwiTKhEnJBmDt9KZhS3oqkAq6S"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.38-nightly.2026.9.21+commit.2381271a.js",
+      "version": "0.8.38",
+      "prerelease": "nightly.2026.9.21",
+      "build": "commit.2381271a",
+      "longVersion": "0.8.38-nightly.2026.9.21+commit.2381271a",
+      "keccak256": "0xe3849a39003cf566f209b73e8731dcd89e87eec53414f5668088b459122586bc",
+      "sha256": "0xc285c7505d502c3b7b1a33761268725a8c8f63695902f45e9272dba23e42fb52",
+      "urls": [
+        "dweb:/ipfs/QmQkJeC4YAxdb3PKFsudpk9MLY3XqXn6gwMoFxk9cu3kJ7"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.38-nightly.2026.9.22+commit.cd1b0a20.js",
+      "version": "0.8.38",
+      "prerelease": "nightly.2026.9.22",
+      "build": "commit.cd1b0a20",
+      "longVersion": "0.8.38-nightly.2026.9.22+commit.cd1b0a20",
+      "keccak256": "0x7987c2168071386e68c933cc19fc07ab216dc3661b25e5804ba5e4bfc925aa54",
+      "sha256": "0x87094bcc1f40c6e46e845b6090f7c30efc0dcd83031a8fd0743fe2bc14aeba7c",
+      "urls": [
+        "dweb:/ipfs/Qmc1aDmZ3xURHwuyRVtmrG9Afv3YMGAJCsTPdKJCAX6rLK"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.38-nightly.2026.9.23+commit.9833e8bd.js",
+      "version": "0.8.38",
+      "prerelease": "nightly.2026.9.23",
+      "build": "commit.9833e8bd",
+      "longVersion": "0.8.38-nightly.2026.9.23+commit.9833e8bd",
+      "keccak256": "0xab6ee7193d076f34492cb479a190f3e5c1e9593a99dc76b2eb0164d7b3910226",
+      "sha256": "0xab2f11e80861752b7fdcdc2286146eeb82334ba22a929a5bd6cb5310a1b98d4b",
+      "urls": [
+        "dweb:/ipfs/QmfYD72W68Uc2qUovyiXAyTZz611JxZzbWRx8tFu5jjNBg"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.38-nightly.2026.9.24+commit.78d9e2d5.js",
+      "version": "0.8.38",
+      "prerelease": "nightly.2026.9.24",
+      "build": "commit.78d9e2d5",
+      "longVersion": "0.8.38-nightly.2026.9.24+commit.78d9e2d5",
+      "keccak256": "0xceb03a9e5968ba336a163ffc44c9b5536b5f7ded1d800dc0df0ec27afe861e37",
+      "sha256": "0x7b3ae95e5ccccdc8a322278df99dc153e22dc133b2cf256cd0f456ecb812d57d",
+      "urls": [
+        "dweb:/ipfs/QmSChijQVGNerLVetUPst2aiUwtWt6FzAZQrxM2RS76wJQ"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.38-nightly.2026.9.25+commit.a31bd568.js",
+      "version": "0.8.38",
+      "prerelease": "nightly.2026.9.25",
+      "build": "commit.a31bd568",
+      "longVersion": "0.8.38-nightly.2026.9.25+commit.a31bd568",
+      "keccak256": "0xe988a983c9b5a5e0ace6cd3c5190e07b3d8bf98f8bfa03b1d93d42f68ded75a0",
+      "sha256": "0x64bb583f5c60ea4ab8f49851d142dbf137238e17c9a65ae0db1100f22a5ac695",
+      "urls": [
+        "dweb:/ipfs/QmTJvgaGqQzw2sbSw7NtvkRR5c5rztSPjps92HpJtBoFv5"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.38-nightly.2026.9.28+commit.bb8d74bf.js",
+      "version": "0.8.38",
+      "prerelease": "nightly.2026.9.28",
+      "build": "commit.bb8d74bf",
+      "longVersion": "0.8.38-nightly.2026.9.28+commit.bb8d74bf",
+      "keccak256": "0xba16db3feca3e5ef6a7d37069d03e962562dea91bb749efd5dda59ec596573aa",
+      "sha256": "0x4d4f16beb71f9fabdc60762eecde449c28c89e4315210f0224c80400cd14e7d4",
+      "urls": [
+        "dweb:/ipfs/QmavyCVDfFYF2LJg3UTnnirC53h93HnUzCebN92qPVZCdn"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.38-nightly.2026.9.29+commit.46ba3c72.js",
+      "version": "0.8.38",
+      "prerelease": "nightly.2026.9.29",
+      "build": "commit.46ba3c72",
+      "longVersion": "0.8.38-nightly.2026.9.29+commit.46ba3c72",
+      "keccak256": "0xa3ad545b913657560e201149c3b908ef62a452c78828c545b1fe7f6d58a407d9",
+      "sha256": "0x37280587f6ff5ee4d8ec7ca2d3a468408c17f4cad847296936b63d46d3ac3e7c",
+      "urls": [
+        "dweb:/ipfs/Qmc4gLQNygnCqQjg3QKfhf1Sg7H1nik6j5NmWVkFxdB2hC"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.38-nightly.2026.9.30+commit.cd8ef83d.js",
+      "version": "0.8.38",
+      "prerelease": "nightly.2026.9.30",
+      "build": "commit.cd8ef83d",
+      "longVersion": "0.8.38-nightly.2026.9.30+commit.cd8ef83d",
+      "keccak256": "0xd17a198181e290e9f42856b69bb4f417766c94ee620d2beddd0184c37811d8b8",
+      "sha256": "0xda56372a014e1e0f2b63cd15f5d6e54c7675c7ededb767d68cd4a01be52eca1b",
+      "urls": [
+        "dweb:/ipfs/QmfEUc8s3eFPEBoj8fXGdQUSRUCC7s84MDogg7qcDizFwA"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.38-nightly.2026.10.1+commit.2c05c1de.js",
+      "version": "0.8.38",
+      "prerelease": "nightly.2026.10.1",
+      "build": "commit.2c05c1de",
+      "longVersion": "0.8.38-nightly.2026.10.1+commit.2c05c1de",
+      "keccak256": "0xc0aa9a3f57f8c3ae5f702244d6df7cc4f911314173d0257f14552288fa0163ef",
+      "sha256": "0x81f7477b44616df9bf2d806be9ca1f59a4637e9a5dcca185f30c219e2d130c79",
+      "urls": [
+        "dweb:/ipfs/QmdNw4o5yFyY3324XtB9jswceKP9yAJnCiwXn75ieqHunH"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.38-nightly.2026.10.2+commit.1a7bdaa6.js",
+      "version": "0.8.38",
+      "prerelease": "nightly.2026.10.2",
+      "build": "commit.1a7bdaa6",
+      "longVersion": "0.8.38-nightly.2026.10.2+commit.1a7bdaa6",
+      "keccak256": "0x0c1744f728fe042aba2a9ed1b20a7917932f16cca84e7935ffeaaacc08e273c9",
+      "sha256": "0x1f362ec0098f093e5db319ba17dd5f9e5bf7db782f9597d8b62b207677a9d9bb",
+      "urls": [
+        "dweb:/ipfs/QmYLCfLULNhHY88yHmXv2HjABArfcge2F9JWKy4CKkSZn6"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.38-nightly.2026.10.5+commit.108e179d.js",
+      "version": "0.8.38",
+      "prerelease": "nightly.2026.10.5",
+      "build": "commit.108e179d",
+      "longVersion": "0.8.38-nightly.2026.10.5+commit.108e179d",
+      "keccak256": "0x8a1cd17bfa1bd3b8152565e76ddb159fabfe8e3c8da03e039ae404b60786b0af",
+      "sha256": "0x9f0da2126a7b91b30fa869586c900434b2564ddbe7210c4ca7841bbfd0de1091",
+      "urls": [
+        "dweb:/ipfs/QmZB3ZW68uJvEfJ9pMr9e81jE8mfsWN9GzWcaLcR2pXAfT"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.38-nightly.2026.10.6+commit.0944010b.js",
+      "version": "0.8.38",
+      "prerelease": "nightly.2026.10.6",
+      "build": "commit.0944010b",
+      "longVersion": "0.8.38-nightly.2026.10.6+commit.0944010b",
+      "keccak256": "0x09558f39e16b23d93cf5e31453c3353b015ccc735ca0d4f23ffc5c115b4d7e66",
+      "sha256": "0x2701064d3031d7bdee91d216d7dd1fefac52fe722a0db4fd8fce65559b7ad7af",
+      "urls": [
+        "dweb:/ipfs/QmXiQp4QBU55FRywinNKXJoqoyYnvakMmvcNyRprDgVatD"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.38-nightly.2026.10.7+commit.ddb9ecd1.js",
+      "version": "0.8.38",
+      "prerelease": "nightly.2026.10.7",
+      "build": "commit.ddb9ecd1",
+      "longVersion": "0.8.38-nightly.2026.10.7+commit.ddb9ecd1",
+      "keccak256": "0x0f45f053d290f9de74f4a63b3491100a365afd9e15807578c260c47557106f84",
+      "sha256": "0x5696e22586414676cbd510d4984d9d37722b289eae3887918232c84b6ebeaba7",
+      "urls": [
+        "dweb:/ipfs/QmR6kNdqimErwsL7uXyW6XSM5AZ693s92Krk2kdE4t6FKM"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.38-nightly.2026.10.8+commit.37e27efd.js",
+      "version": "0.8.38",
+      "prerelease": "nightly.2026.10.8",
+      "build": "commit.37e27efd",
+      "longVersion": "0.8.38-nightly.2026.10.8+commit.37e27efd",
+      "keccak256": "0xf447057a5d2cdb400889469107ec3dddadde9bdd65f8ba76123a2cde0a8cb441",
+      "sha256": "0x8282d0a5104ab040faf74f8e15d63f2c288d96fee7c6c4e95cc51282a4054af5",
+      "urls": [
+        "dweb:/ipfs/QmUbegngij4PjM74Gm9K8AYEWCRiyFc7QH48THp7tL4381"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.38-nightly.2026.10.9+commit.4a392a06.js",
+      "version": "0.8.38",
+      "prerelease": "nightly.2026.10.9",
+      "build": "commit.4a392a06",
+      "longVersion": "0.8.38-nightly.2026.10.9+commit.4a392a06",
+      "keccak256": "0xc1c84074390dd1e96a5bd3372a7cc32f2f2b8a23c80e30bd6b07401adc0f5fc1",
+      "sha256": "0xa4ee339586e94d6977f4791c9ef9d35d7efd50bd9eb12bed1eaea721d9416577",
+      "urls": [
+        "dweb:/ipfs/QmP9LtZiAn6PKJwhvYiCefoEUFRTpBu49cRz3p1yVAe7KC"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.38-nightly.2026.10.12+commit.9647b150.js",
+      "version": "0.8.38",
+      "prerelease": "nightly.2026.10.12",
+      "build": "commit.9647b150",
+      "longVersion": "0.8.38-nightly.2026.10.12+commit.9647b150",
+      "keccak256": "0x05432c16943d49970114e0476d73511eaff566704660163c39edb677425712b3",
+      "sha256": "0x541124b2a9521db57f6b593bb54c2ffd6ef4e6199c24a4f0f474c0ece586e123",
+      "urls": [
+        "dweb:/ipfs/QmP8eaHQMMsHBmZrU8XiK7FcGvsaUGNiQ4o1gWUVxyT8tf"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.38-nightly.2026.10.13+commit.ce5702db.js",
+      "version": "0.8.38",
+      "prerelease": "nightly.2026.10.13",
+      "build": "commit.ce5702db",
+      "longVersion": "0.8.38-nightly.2026.10.13+commit.ce5702db",
+      "keccak256": "0xbe2ec9596f5fd8d669ef6d4a822d83863c5ffaf12b4457cf84ffcaef2eeee289",
+      "sha256": "0xb8efc9c4d5bf22dfa5b6afd4d00dfd6212f3138189b682282ea926e9bc9607ff",
+      "urls": [
+        "dweb:/ipfs/QmWfEtBbshCSMXRpfrzfqRK3AYbu3DkocQmCEJSPZzSej9"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.38-nightly.2026.10.14+commit.8bff1c3a.js",
+      "version": "0.8.38",
+      "prerelease": "nightly.2026.10.14",
+      "build": "commit.8bff1c3a",
+      "longVersion": "0.8.38-nightly.2026.10.14+commit.8bff1c3a",
+      "keccak256": "0x5d5e85827b618c0fbb9300e0587888d1dce14c2703b74b39195963af48307b78",
+      "sha256": "0x82dae65139392eb52c4e5be9c94beca0676a52f2fe7f75f836b5f9f808230f1e",
+      "urls": [
+        "dweb:/ipfs/QmZhkVqzNuTLdnJWGih3LNmV4qvb3HZdU1Vvte1ontJBYU"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.38-nightly.2026.10.15+commit.bbfadd4d.js",
+      "version": "0.8.38",
+      "prerelease": "nightly.2026.10.15",
+      "build": "commit.bbfadd4d",
+      "longVersion": "0.8.38-nightly.2026.10.15+commit.bbfadd4d",
+      "keccak256": "0x845423c818f5f2fc603053610ba3e1a93f6f33e04a85b2dcbf4f5fb1e64f6d60",
+      "sha256": "0x6a683202e2dc7f39bbd27384288b2f136a900cb6b82fd9b57d9643739e676e78",
+      "urls": [
+        "dweb:/ipfs/QmWiLzhSERFE3tkVobrCjYjtRJc6PnqAYwRT8fNfdmZHUC"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.38-nightly.2026.10.19+commit.4c8a81af.js",
+      "version": "0.8.38",
+      "prerelease": "nightly.2026.10.19",
+      "build": "commit.4c8a81af",
+      "longVersion": "0.8.38-nightly.2026.10.19+commit.4c8a81af",
+      "keccak256": "0x4d5b6de4f0bf1f320f3223c80f09b66ed973169c95f492d63abb67633996b07e",
+      "sha256": "0x2d227660162abbdfdbc04749fc62310a407cfe0b213549083e8fdce25eece443",
+      "urls": [
+        "dweb:/ipfs/QmRyBMbuRK7BEtgYAW74s9DdUjZxYiT5BRGoXG6piEqBgo"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.38-nightly.2026.10.20+commit.3eb0c3ac.js",
+      "version": "0.8.38",
+      "prerelease": "nightly.2026.10.20",
+      "build": "commit.3eb0c3ac",
+      "longVersion": "0.8.38-nightly.2026.10.20+commit.3eb0c3ac",
+      "keccak256": "0xc72cd1d436bf3e66c0502327352431018422dc83d948d5afddfdf85bf4b29af9",
+      "sha256": "0xba75850678c411884025e6d46282c7229b2d73e5057134940700d703d504489b",
+      "urls": [
+        "dweb:/ipfs/QmY2RCr3y4vspFhoDDc8PXFFoi2cHhtYg2jJSjLBwjryTG"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.38-nightly.2026.10.21+commit.f8140416.js",
+      "version": "0.8.38",
+      "prerelease": "nightly.2026.10.21",
+      "build": "commit.f8140416",
+      "longVersion": "0.8.38-nightly.2026.10.21+commit.f8140416",
+      "keccak256": "0x515666672e0db51d57111350037c82f0155e620b0cfb43ca3e7403c9d2e62303",
+      "sha256": "0xecef002e609fff8dfac2cd4a5f1ee33aca737f227fa5434feedca4acb02cec9a",
+      "urls": [
+        "dweb:/ipfs/QmehsFydHwJsLTnDHirEAs6gRvbUPCJFWZVSPzPT1rbgjM"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.38+commit.1835d247.js",
+      "version": "0.8.38",
+      "build": "commit.1835d247",
+      "longVersion": "0.8.38+commit.1835d247",
+      "keccak256": "0x2388a994707d147a855f59313fe16115750249bd0fe3baf681b7848f9df66160",
+      "sha256": "0x6c74ffba0ea4cf9521e78b16052a98208770bb7677616de08ced239f4312d390",
+      "urls": [
+        "dweb:/ipfs/QmZiSefrkigmMzJEztMH7kKdxcfJW1JwiYgNFHhQoGnuro"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.39-nightly.2026.10.22+commit.3bd40f0a.js",
+      "version": "0.8.39",
+      "prerelease": "nightly.2026.10.22",
+      "build": "commit.3bd40f0a",
+      "longVersion": "0.8.39-nightly.2026.10.22+commit.3bd40f0a",
+      "keccak256": "0xd177c5836da747f26e3fa2be2207defedf97dff9e2895ccb703071bb600f03db",
+      "sha256": "0x5271a13886daf4989b0e5cdcebb8df6b55866eb139ed28840bac7aadc75f57e7",
+      "urls": [
+        "dweb:/ipfs/QmSJHbdsEZEb78VBAzCfD2okyAobguvix2PsY3UbsbwkgP"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.39-nightly.2026.10.26+commit.672576f3.js",
+      "version": "0.8.39",
+      "prerelease": "nightly.2026.10.26",
+      "build": "commit.672576f3",
+      "longVersion": "0.8.39-nightly.2026.10.26+commit.672576f3",
+      "keccak256": "0x3787b36a63aba204380d3fbfc0f42b900c1131c3219d64ac77ecfcd2311ec53a",
+      "sha256": "0x44bff7764c5ef52a511ed6629f1fc935cd124f00fc8910e10469b7febfafac6a",
+      "urls": [
+        "dweb:/ipfs/Qmcfebvf7bsrKMw5T293LR9xocaQb8LbS4bfTC63ZuRSMt"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.39-nightly.2026.10.27+commit.35b1cb80.js",
+      "version": "0.8.39",
+      "prerelease": "nightly.2026.10.27",
+      "build": "commit.35b1cb80",
+      "longVersion": "0.8.39-nightly.2026.10.27+commit.35b1cb80",
+      "keccak256": "0x14a6497a5d3c26eb40a808cba29f02f57b777818505f14a401c42d007a56e6f2",
+      "sha256": "0x52bc083cf90d4a8a4e454461214e94d0b49b024f26e923e9bfc63e787f122f6b",
+      "urls": [
+        "dweb:/ipfs/QmTR8wu55JSaWeJ76oQ4N2J3J1JHJQdF6PqAvBCnS3PCCq"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.39-nightly.2026.10.28+commit.f5d294c6.js",
+      "version": "0.8.39",
+      "prerelease": "nightly.2026.10.28",
+      "build": "commit.f5d294c6",
+      "longVersion": "0.8.39-nightly.2026.10.28+commit.f5d294c6",
+      "keccak256": "0xaf125fc47777ee116a95fd59a7da72a93d470ec3f7574ec2cfd430be758f74ef",
+      "sha256": "0x25e4a2055caae9bd912e89eb1c8f23b30c5ee615473591ee3555f3f0e95dc3a6",
+      "urls": [
+        "dweb:/ipfs/QmbiShrrticNamNGgZSt5gbcdmScxqJEVKKA6TDtxw8ctZ"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.39-nightly.2026.10.29+commit.765afa06.js",
+      "version": "0.8.39",
+      "prerelease": "nightly.2026.10.29",
+      "build": "commit.765afa06",
+      "longVersion": "0.8.39-nightly.2026.10.29+commit.765afa06",
+      "keccak256": "0x0af1eb4ed7e9d70f6dd64c45223baefbdd24358379c69ec279391a6ec97fb76d",
+      "sha256": "0x7850e380f6be5e4736d9b39ecc57ce199d0c0c039417b88c691713e6610d9568",
+      "urls": [
+        "dweb:/ipfs/QmRh2S7Z2EXtX6FYXj4CGcTJG8SigT1T1unYbeP3DwUSdX"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.39-nightly.2026.11.4+commit.d2acac1a.js",
+      "version": "0.8.39",
+      "prerelease": "nightly.2026.11.4",
+      "build": "commit.d2acac1a",
+      "longVersion": "0.8.39-nightly.2026.11.4+commit.d2acac1a",
+      "keccak256": "0x487c29476fa69e03152ef8b7af38dae5e72d7a2dc0d10a5e1ad0beab0b735931",
+      "sha256": "0x07b003e0eb6867381c08559613796461a032b08bda0c14bb18016db2212ea98a",
+      "urls": [
+        "dweb:/ipfs/QmRpqtbTGE4pKVYH7qAJXixrBp46LY4YA2MqgeHHFmsKkp"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.39-nightly.2026.11.6+commit.2ec5173f.js",
+      "version": "0.8.39",
+      "prerelease": "nightly.2026.11.6",
+      "build": "commit.2ec5173f",
+      "longVersion": "0.8.39-nightly.2026.11.6+commit.2ec5173f",
+      "keccak256": "0xa1e0332bbffae96606dde1a11ecf5d8145d5b46d338b348a659fb305200a805f",
+      "sha256": "0xe58d48b9ad8fc81d2fe13481a582aabbaee98a86e57859feaa96d24cf2b05cfe",
+      "urls": [
+        "dweb:/ipfs/QmerrR4TGP8R4MkTrq3td2X3QeCBJBRqrYi7mFpR1F91eu"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.39-nightly.2026.11.8+commit.403c39f8.js",
+      "version": "0.8.39",
+      "prerelease": "nightly.2026.11.8",
+      "build": "commit.403c39f8",
+      "longVersion": "0.8.39-nightly.2026.11.8+commit.403c39f8",
+      "keccak256": "0xd0ce686f9f1ad4afd8d9ad0accb372d810fd1370c820c6af5ad634a59593fc79",
+      "sha256": "0xe8b03df524d59860ede646469d11f80c07b8653ca05773c35d275b9f1ce80018",
+      "urls": [
+        "dweb:/ipfs/QmdSiTVHzEQ9dxn4cpYbhKirSbe3HwZVKCCF4DbKw76Emj"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.39-nightly.2026.11.9+commit.f08f4195.js",
+      "version": "0.8.39",
+      "prerelease": "nightly.2026.11.9",
+      "build": "commit.f08f4195",
+      "longVersion": "0.8.39-nightly.2026.11.9+commit.f08f4195",
+      "keccak256": "0x9e8894d9cd53e1a51416b03d899b40da3b7f2f246c7c5b958ce8017fa62d3086",
+      "sha256": "0xb174027b78fa96b73e1fe538ff85e16253a6d13b0c5ae9a5811ea23c19e1de62",
+      "urls": [
+        "dweb:/ipfs/QmXBNaGTCR6tEBpfLCoashxCfLfvMgcjDsqj66PVaypVDn"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.39-nightly.2026.11.10+commit.bc8337dd.js",
+      "version": "0.8.39",
+      "prerelease": "nightly.2026.11.10",
+      "build": "commit.bc8337dd",
+      "longVersion": "0.8.39-nightly.2026.11.10+commit.bc8337dd",
+      "keccak256": "0x5e31c3b06b54cd29f8082b1b37f763c435dbe2dbb0f7c0cd4d3055cca50f6e98",
+      "sha256": "0x2003655c74810a663ad9523cb766be2a39f5acf42f0697bf178cbfdd04373b64",
+      "urls": [
+        "dweb:/ipfs/QmQsr2YLJz6KdKBGF9EV5pTGDoXS454qE32579FHq69cvc"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.39-nightly.2026.11.11+commit.2574c613.js",
+      "version": "0.8.39",
+      "prerelease": "nightly.2026.11.11",
+      "build": "commit.2574c613",
+      "longVersion": "0.8.39-nightly.2026.11.11+commit.2574c613",
+      "keccak256": "0x34a7fcb39dc86d2399b1595f80fde590a3291d7b0d867e03c5ce1ed6ebf422e9",
+      "sha256": "0x3d9b918c415257524832efe601d82e489bd292b501304f672822a0b60e90b500",
+      "urls": [
+        "dweb:/ipfs/QmPji6tDuhVAJJ5TKbQP121mMT1smerdDJ3riTa86pMnKy"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.39-nightly.2026.11.12+commit.adcd1fdf.js",
+      "version": "0.8.39",
+      "prerelease": "nightly.2026.11.12",
+      "build": "commit.adcd1fdf",
+      "longVersion": "0.8.39-nightly.2026.11.12+commit.adcd1fdf",
+      "keccak256": "0x9896badb1d71cabc077c9812e2d3f2085ca6603ce1f21a91dc1591c75acd24fc",
+      "sha256": "0xa3ff836578282d9528a70a1c90821b5ebcdeb6284cfbbdc45cf9fb966eb4e372",
+      "urls": [
+        "dweb:/ipfs/QmeU6c5seSyz22z1Y5XCbFbrCZfuAWmak4fUqdTqWeG1Xv"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.39-nightly.2026.11.13+commit.6b98a66f.js",
+      "version": "0.8.39",
+      "prerelease": "nightly.2026.11.13",
+      "build": "commit.6b98a66f",
+      "longVersion": "0.8.39-nightly.2026.11.13+commit.6b98a66f",
+      "keccak256": "0x2ddbd47145aa7f120512e3933d4719bbd08897980deb1672aef2c5863a496065",
+      "sha256": "0xdfe7292cf66927bbd8e74b912e46350bca91f518f01a144df4f16a46528cf7ff",
+      "urls": [
+        "dweb:/ipfs/QmSbRRzPg9522gnhjW4Xh6EKrDbHVH4nm7ehUBV5eKfoGb"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.39-nightly.2026.11.14+commit.9fb16c6a.js",
+      "version": "0.8.39",
+      "prerelease": "nightly.2026.11.14",
+      "build": "commit.9fb16c6a",
+      "longVersion": "0.8.39-nightly.2026.11.14+commit.9fb16c6a",
+      "keccak256": "0x9d562c9add8acd6fa0a5fa9ac5a107fdf3bb08ab4b7f63d8fc248a829124cf1c",
+      "sha256": "0xb2ef514d4652f96a379668d6817689fd759364f4ea086c04582ffb01dd52069b",
+      "urls": [
+        "dweb:/ipfs/QmQBxy5TUdpUanBBgUnPyVyAMuqiSMUwCXiAjdoQd3VqYE"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.39-nightly.2026.11.16+commit.41d9e65b.js",
+      "version": "0.8.39",
+      "prerelease": "nightly.2026.11.16",
+      "build": "commit.41d9e65b",
+      "longVersion": "0.8.39-nightly.2026.11.16+commit.41d9e65b",
+      "keccak256": "0xa7e42cc63fd58853ef582142ff45ec6c5dbe9269d0259f7a1ed3e237b2b18c6d",
+      "sha256": "0xe586b2742d5691b3bba7762c78a70b7c9c148e52736aed128a4baf36958ef2c4",
+      "urls": [
+        "dweb:/ipfs/QmUe4aPagmx7t1QH1USKKqETvo4M9nYCj4C9q3ipV29CVU"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.39-nightly.2026.11.18+commit.ec34ff4b.js",
+      "version": "0.8.39",
+      "prerelease": "nightly.2026.11.18",
+      "build": "commit.ec34ff4b",
+      "longVersion": "0.8.39-nightly.2026.11.18+commit.ec34ff4b",
+      "keccak256": "0x476959434ef09606da8578223cac7f40da5af5117462147212b1265f4f279108",
+      "sha256": "0x164b175a369a9844ad2d8df241e6218e5ecd13d8d8b2a280c1bb078fa090f31b",
+      "urls": [
+        "dweb:/ipfs/QmTT991V8NH5BJmDTsKJ84BNXocAKS4aGFmAAP3UL2YEuG"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.39+commit.ce47f2c8.js",
+      "version": "0.8.39",
+      "build": "commit.ce47f2c8",
+      "longVersion": "0.8.39+commit.ce47f2c8",
+      "keccak256": "0xc757b420fbce1bf29823dda6ea3e39db6dadd74614a1973955e8941044b57c3b",
+      "sha256": "0xf0458011dbcd48eb1e8e3311ed92d2c34906e5e55bf516c626b1efaf5d44fa58",
+      "urls": [
+        "dweb:/ipfs/QmUbp8STNJF1dAQN8REg2VQnmFFbBTQ8REk1AgzD2Ds3zg"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.40-nightly.2026.11.19+commit.3d93e32d.js",
+      "version": "0.8.40",
+      "prerelease": "nightly.2026.11.19",
+      "build": "commit.3d93e32d",
+      "longVersion": "0.8.40-nightly.2026.11.19+commit.3d93e32d",
+      "keccak256": "0xbe5fe435d241de0112bfdb38ccafa5079ab9c183fd21beeac2a42dae40573104",
+      "sha256": "0x405353f3362126411d30599b0dbde6ee542d72f3dd078906d3e217b999516196",
+      "urls": [
+        "dweb:/ipfs/QmYYKFo5EeqprmSbPnRNrWMaYE2YauJutUzVMLcrLZ3a1j"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.40-nightly.2026.11.20+commit.bc24c77f.js",
+      "version": "0.8.40",
+      "prerelease": "nightly.2026.11.20",
+      "build": "commit.bc24c77f",
+      "longVersion": "0.8.40-nightly.2026.11.20+commit.bc24c77f",
+      "keccak256": "0x5240e4a0fe991f79d3a165d95bb8369f3efd280782e201175d42c8505783e99a",
+      "sha256": "0xd40502817e9a8ed803e204b39ac2b775e1e265e00dedb9dbb50f9c31aca407dc",
+      "urls": [
+        "dweb:/ipfs/QmX328WyXxwbYNcAkqpKK512xkpKrYc52LQEWSB8vM5yNy"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.40-nightly.2026.11.23+commit.56e349d8.js",
+      "version": "0.8.40",
+      "prerelease": "nightly.2026.11.23",
+      "build": "commit.56e349d8",
+      "longVersion": "0.8.40-nightly.2026.11.23+commit.56e349d8",
+      "keccak256": "0xbc52801570584ced85528bbed2463031c8a45d90368062087c318420f360684b",
+      "sha256": "0x9af3a95c4e3afb777b4a9881e4b4b1561e85359383bc88fd21ce5299708d614e",
+      "urls": [
+        "dweb:/ipfs/QmVmbzhTG2nLBXWt8RaEqa4ADPqVhcD1xxWagbUbkoMQoY"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.40-nightly.2026.11.24+commit.096eb79b.js",
+      "version": "0.8.40",
+      "prerelease": "nightly.2026.11.24",
+      "build": "commit.096eb79b",
+      "longVersion": "0.8.40-nightly.2026.11.24+commit.096eb79b",
+      "keccak256": "0x449600669dab51ead241da1add8dcdabf999b0cc811f696a86ee2192fda404df",
+      "sha256": "0x63897bf2d96a91d4b482a34aa45644670ea3e8ae9903f3f8249f81aa9aa36de2",
+      "urls": [
+        "dweb:/ipfs/QmQX9m1nFCC1tktZ8nD8VvQNsMBkT7ueU9hKSR7fzURrhw"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.40-nightly.2026.11.25+commit.2e7900c4.js",
+      "version": "0.8.40",
+      "prerelease": "nightly.2026.11.25",
+      "build": "commit.2e7900c4",
+      "longVersion": "0.8.40-nightly.2026.11.25+commit.2e7900c4",
+      "keccak256": "0x3379673d8d77bb87e081939f5bd21c24cea3e4a34f24c3d26200517a82e9303d",
+      "sha256": "0x7a745b41ab3f3121cae347043177ba8a876805ea200f20d98386794a67fe9fb0",
+      "urls": [
+        "dweb:/ipfs/QmYwzd6Jk3MvvXLo3vQhFQRbbNiCNWeNDPm4VsFwxoFxno"
+      ]
+    },
+    {
+      "path": "soljson-v0.8.40-nightly.2026.11.26+commit.1a85c6b9.js",
+      "version": "0.8.40",
+      "prerelease": "nightly.2026.11.26",
+      "build": "commit.1a85c6b9",
+      "longVersion": "0.8.40-nightly.2026.11.26+commit.1a85c6b9",
+      "keccak256": "0x6a3f316af4a529497056a53fa99901bc29a58953df28b27f059507c31e0966e3",
+      "sha256": "0xc123d1b6159edf69d60fb448a45b39910bb511bee63d5e8bda00c1ae4261b64a",
+      "urls": [
+        "dweb:/ipfs/QmRxhicGRwZwGFAC8iPW1TSqmrjuxBnbKgaHCf6K7haPSx"
+      ]
+    },
+    {
+      "path": "soljson-v0.9.0-nightly.2026.11.27+commit.08ec22bd.js",
+      "version": "0.9.0",
+      "prerelease": "nightly.2026.11.27",
+      "build": "commit.08ec22bd",
+      "longVersion": "0.9.0-nightly.2026.11.27+commit.08ec22bd",
+      "keccak256": "0xc2ae5e28c7cdd47a28e5209cf8d30c8ea464cd8e0fb75e7f8d0173bda14980fb",
+      "sha256": "0x93ee8435d6f4d94194dcf7a9c543eaa4bc301687c7b95eb5b10b370300079f4c",
+      "urls": [
+        "dweb:/ipfs/QmSMH4oTAhVKFgB2Xkmo3HXgKMdqG6a8PMqqADyyYoKu9u"
+      ]
+    },
+    {
+      "path": "soljson-v0.9.0-nightly.2026.11.30+commit.6aaca585.js",
+      "version": "0.9.0",
+      "prerelease": "nightly.2026.11.30",
+      "build": "commit.6aaca585",
+      "longVersion": "0.9.0-nightly.2026.11.30+commit.6aaca585",
+      "keccak256": "0x10e5b20f1ce4dfb0d50a050da7003da37c3f9a41d9d0e84754e5115a82959d03",
+      "sha256": "0x03bb182adb7e671c4f1e0127c16dedfcafac9eb532cfe0f2e9abd8891eb8f5ad",
+      "urls": [
+        "dweb:/ipfs/QmQMP3ZQVEwZDMHz3G43BkvRxDz7q4ADbsYmSNn41z7YwK"
+      ]
+    },
+    {
+      "path": "soljson-v0.9.0-nightly.2026.12.2+commit.ad96b4e2.js",
+      "version": "0.9.0",
+      "prerelease": "nightly.2026.12.2",
+      "build": "commit.ad96b4e2",
+      "longVersion": "0.9.0-nightly.2026.12.2+commit.ad96b4e2",
+      "keccak256": "0x3fd6a6f327788525d480253c4e8b0e5314243b448a8301ee87c9a2cf186e9713",
+      "sha256": "0x37beb1c688d2ee5dcf450c0f99f1d407a8b2499a6f8693ebcd7b2e9ebd491052",
+      "urls": [
+        "dweb:/ipfs/QmZz4xm96xw6TbZXHiVgPxwPXqPaNs9C57Ya6bAktXDy1S"
+      ]
+    },
+    {
+      "path": "soljson-v0.9.0-nightly.2026.12.3+commit.f0e78708.js",
+      "version": "0.9.0",
+      "prerelease": "nightly.2026.12.3",
+      "build": "commit.f0e78708",
+      "longVersion": "0.9.0-nightly.2026.12.3+commit.f0e78708",
+      "keccak256": "0x536e5adb230a61376d64681b3628aa74db22b95cc6387d7392ab5a668b473acd",
+      "sha256": "0x73c6310cdf4c524f8c28a6f437efea276b7db7d4022e0b06625c204823b02cb1",
+      "urls": [
+        "dweb:/ipfs/QmacbZhURuLHnxuk1LvEZW3kkGoykp4C6BW3FD3P1DghjX"
+      ]
+    },
+    {
+      "path": "soljson-v0.9.0-nightly.2026.12.4+commit.d3e9fb9e.js",
+      "version": "0.9.0",
+      "prerelease": "nightly.2026.12.4",
+      "build": "commit.d3e9fb9e",
+      "longVersion": "0.9.0-nightly.2026.12.4+commit.d3e9fb9e",
+      "keccak256": "0xaae3548d708930d0eb9594cacee2075a68cf893686c3615335ef38a354a4d7b4",
+      "sha256": "0x829d4184ba2f4563146f865fa07e0aa397a8997ff3236ba7be0395bcc3873d85",
+      "urls": [
+        "dweb:/ipfs/QmdRneVZXdsRdDSBXypxYj3XdkFSiDVG3SiwTPSXbG6Ut2"
+      ]
+    },
+    {
+      "path": "soljson-v0.9.0-nightly.2026.12.5+commit.bd3995f1.js",
+      "version": "0.9.0",
+      "prerelease": "nightly.2026.12.5",
+      "build": "commit.bd3995f1",
+      "longVersion": "0.9.0-nightly.2026.12.5+commit.bd3995f1",
+      "keccak256": "0x9e912a28cf0b651182bfc39edc4a42a717e3bacf6a96c74f778afe9ff644d901",
+      "sha256": "0x77cef4f1cfb947f859af4b5d56793c1c690e64fa3efd4c70b51d22478b4f5969",
+      "urls": [
+        "dweb:/ipfs/QmbkfN1TkJUbokSVqk9bMCvHeKq1a7UqHzZK9g49GEKse4"
+      ]
+    },
+    {
+      "path": "soljson-v0.9.0-nightly.2026.12.7+commit.389bc56e.js",
+      "version": "0.9.0",
+      "prerelease": "nightly.2026.12.7",
+      "build": "commit.389bc56e",
+      "longVersion": "0.9.0-nightly.2026.12.7+commit.389bc56e",
+      "keccak256": "0xd2dc9bfd13e81239973e53c89ed8acc9ab2713917dc2d8869beac680b24daeb8",
+      "sha256": "0x69823f3817855e40a671be6d1580a97b5f9cbdfcdf6416cbd5431605fffc1a28",
+      "urls": [
+        "dweb:/ipfs/QmUkBviYVM6PNQtQG2Yx3fnRnQV8DLnseKmNib5pyktu2T"
+      ]
+    },
+    {
+      "path": "soljson-v0.9.0-pre.1+commit.91c99213.js",
+      "version": "0.9.0",
+      "prerelease": "pre.1",
+      "build": "commit.91c99213",
+      "longVersion": "0.9.0-pre.1+commit.91c99213",
+      "keccak256": "0x447f7f6b940bf51e6d82c6b9c22250ca7620b04feeff4c0bcba82b36c6b9ecd1",
+      "sha256": "0x9e9bf2af5ce746f09b788f3cfc70a0546e2bebabbb0cb1c0260619b3332294c7",
+      "urls": [
+        "dweb:/ipfs/QmZE7xVitBNd6uXj412MysvCTyRWU7tSqtG6vksFvwriEp"
+      ]
     }
   ],
   "releases": {
+    "0.8.39": "soljson-v0.8.39+commit.ce47f2c8.js",
+    "0.8.38": "soljson-v0.8.38+commit.1835d247.js",
+    "0.8.37": "soljson-v0.8.37+commit.f401782d.js",
+    "0.8.36": "soljson-v0.8.36+commit.8a079791.js",
+    "0.8.35": "soljson-v0.8.35+commit.47b9dedd.js",
+    "0.8.34": "soljson-v0.8.34+commit.80d5c536.js",
+    "0.8.33": "soljson-v0.8.33+commit.64118f21.js",
+    "0.8.32": "soljson-v0.8.32+commit.ebbd65e5.js",
+    "0.8.31": "soljson-v0.8.31+commit.fd3a2265.js",
+    "0.8.30": "soljson-v0.8.30+commit.73712a01.js",
+    "0.8.29": "soljson-v0.8.29+commit.ab55807c.js",
+    "0.8.28": "soljson-v0.8.28+commit.7893614a.js",
     "0.8.27": "soljson-v0.8.27+commit.40a35a09.js",
     "0.8.26": "soljson-v0.8.26+commit.8a97fa7a.js",
     "0.8.25": "soljson-v0.8.25+commit.b61c2a91.js",
@@ -21240,5 +25512,5 @@
     "0.1.2": "soljson-v0.1.2+commit.d0d36e3.js",
     "0.1.1": "soljson-v0.1.1+commit.6ff4cd6.js"
   },
-  "latestRelease": "0.8.27"
+  "latestRelease": "0.8.39"
 }
