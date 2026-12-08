@@ -15,12 +15,18 @@ describe('version2url', () => {
   })
 
   it('resolves the stable, nightly and latest aliases', async () => {
-    assert.equal(await v.version2url('stable', listJSON), `${BASE}/soljson-v0.8.39+commit.ce47f2c8.js`)
+    assert.equal(
+      await v.version2url('stable', listJSON),
+      `${BASE}/soljson-v0.8.39+commit.ce47f2c8.js`
+    )
     assert.equal(
       await v.version2url('nightly', listJSON),
       `${BASE}/soljson-v0.9.0-nightly.2026.12.7+commit.389bc56e.js`
     )
-    assert.equal(await v.version2url('latest', listJSON), `${BASE}/soljson-v0.9.0-pre.1+commit.91c99213.js`)
+    assert.equal(
+      await v.version2url('latest', listJSON),
+      `${BASE}/soljson-v0.9.0-pre.1+commit.91c99213.js`
+    )
   })
 
   it('throws for an unknown version', async () => {
@@ -49,7 +55,10 @@ describe('version2url', () => {
   })
 
   it('rejects on HTTP errors and does not cache the failure', async () => {
-    await assert.rejects(v.versions(undefined, { fetch: mockFetch({ ok: false, status: 503 }) }), /503/)
+    await assert.rejects(
+      v.versions(undefined, { fetch: mockFetch({ ok: false, status: 503 }) }),
+      /503/
+    )
     const fetch = mockFetch()
     await v.versions(undefined, { fetch })
     assert.equal(fetch.calls.length, 1)

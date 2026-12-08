@@ -7,6 +7,8 @@
     "test": "node --test \"test/*.test.js\"",
     "test:online": "SOLC_VERSION_ONLINE=1 node --test \"test/*.test.js\"",
     "coverage": "c8 --reporter=lcov --reporter=text node --test \"test/*.test.js\"",
+    "lint": "eslint . && prettier --check .",
+    "format": "prettier --write .",
     "release": "rm -rf package-lock.json && npm version minor && npm publish",
     "patch": "rm -rf package-lock.json && npm version patch && npm publish"
   },
@@ -28,6 +30,11 @@
     "node": ">=20"
   },
   "devDependencies": {
-    "c8": "^12.0.0"
+    "@eslint/js": "^10.0.1",
+    "c8": "^12.0.0",
+    "eslint": "^10.16.0",
+    "eslint-config-prettier": "^10.1.9",
+    "globals": "^17.15.0",
+    "prettier": "^3.10.2"
   }
 }

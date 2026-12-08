@@ -35,7 +35,10 @@ describe('versionsSkipVersion5', () => {
 
     assert.equal(select.releases[0], 'v0.4.26-stable-2018.09.25')
     for (const key of ['releases', 'nightly', 'prereleases', 'all']) {
-      assert.ok(select[key].every((name) => /^v0\.[0-4]\./.test(name)), key)
+      assert.ok(
+        select[key].every((name) => /^v0\.[0-4]\./.test(name)),
+        key
+      )
     }
   })
 })
