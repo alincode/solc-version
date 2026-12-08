@@ -4,12 +4,7 @@ const groupByVersion = require('./groupByVersion')
 
 module.exports = versionsSkipVersion5
 
-async function versionsSkipVersion5() {
-  try {
-    let data = await getlist()
-    let select = groupByVersion(processList(data), true)
-    return select
-  } catch (error) {
-    throw error
-  }
+async function versionsSkipVersion5(list, options) {
+  const data = list || (await getlist(options))
+  return groupByVersion(processList(data), true)
 }

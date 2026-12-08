@@ -31,8 +31,8 @@ const processEntry = (entry, prevDate) => {
   return { entry: createEntry(version, type, date, path), type, date };
 };
 
-const processList = (json) => {
-  const data = JSON.parse(json);
+const processList = (list) => {
+  const data = typeof list === 'string' ? JSON.parse(list) : list;
   const builds = Object.values(data.builds);
 
   const lists = builds.reduce((acc, build, index, array) => {

@@ -1,5 +1,3 @@
-require('./utils/mock')()
-
 const chai = require('chai')
 chai.should()
 
