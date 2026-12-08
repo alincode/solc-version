@@ -10,7 +10,7 @@ describe('version2url', () => {
     let version = 'v0.4.25-stable-2018.09.13'
     let url = await v.version2url(version)
     url.should.be.a('string')
-    url.should.match(/solc-bin.ethereum.org/)
+    url.should.match(/binaries.soliditylang.org/)
   })
 
   it('0.4.25 passed list', async () => {
@@ -18,27 +18,27 @@ describe('version2url', () => {
     const list = JSON.stringify(require('./utils/list.json'))
     let url = await v.version2url(version, list)
     url.should.be.a('string')
-    url.should.match(/solc-bin.ethereum.org/)
+    url.should.match(/binaries.soliditylang.org/)
   })
 
   it('stable', async () => {
     let version = 'stable'
     let url = await v.version2url(version)
     url.should.be.a('string')
-    url.should.match(/solc-bin.ethereum.org/)
+    url.should.match(/binaries.soliditylang.org/)
   })
 
   it('nightly', async () => {
     let version = 'nightly'
     let url = await v.version2url(version)
     url.should.be.a('string')
-    url.should.match(/solc-bin.ethereum.org/)
+    url.should.match(/binaries.soliditylang.org/)
   })
 
   it('latest', async () => {
     let version = 'latest'
     let url = await v.version2url(version)
     url.should.be.a('string')
-    url.should.match(/solc-bin.ethereum.org/)
+    url.should.match(/binaries.soliditylang.org/)
   })
 })

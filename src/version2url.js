@@ -1,4 +1,4 @@
-const baseURL = 'https://solc-bin.ethereum.org/bin'
+const { DEFAULT_BASE_URL: baseURL } = require('./config')
 const getlist = require('./getlist')
 const processList = require('./processList')
 
