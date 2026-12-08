@@ -1,26 +1,26 @@
-const baseURL = 'https://solc-bin.ethereum.org/bin'
+const { DEFAULT_BASE_URL } = require('./config')
 const getlist = require('./getlist')
 const processList = require('./processList')
 
 module.exports = version2url
 
-async function version2url(version, list) {
-  try {
-    const data = list || await getlist()
-    const { all, releases } = processList(data)
+async function version2url(version, list, options = {}) {
+  const { baseURL = DEFAULT_BASE_URL } = options
+  const data = list || (await getlist(options))
+  const { all, releases, nightly } = processList(data)
 
-    if (version === 'stable' || version === 'latest' || version === 'nightly') {
-      version = Object.keys(version === 'stable' ? releases : all).reverse()[0]
-    }
-
-    const path = all[version]
-
-    if (!path) {
-      throw new Error(`unknown version: ${version}`)
-    }
-
-    return `${baseURL}/${path}`
-  } catch (error) {
-    throw error
+  // Aliases: 'stable' = latest release, 'nightly' = latest nightly build,
+  // 'latest' = most recent build of any kind.
+  const aliases = { stable: releases, nightly, latest: all }
+  if (Object.hasOwn(aliases, version)) {
+    version = Object.keys(aliases[version]).pop()
   }
+
+  const path = all[version]
+
+  if (!path) {
+    throw new Error(`unknown version: ${version}`)
+  }
+
+  return `${baseURL}/${path}`
 }

@@ -1,25 +1,15 @@
 module.exports = groupByVersion
 
-function filterCondition(x) {
-  return !/v0\.[5-8]\./.test(x)
-}
-
-function filterVersions(select) {
-  ['nightly', 'all', 'releases'].forEach((key) => {
-    select[key] = select[key].filter(filterCondition)
-  })
+// Keep only 0.4.x and older, i.e. skip 0.5.0 and every later version.
+function isBeforeVersion5(name) {
+  return /^v0\.[0-4]\./.test(name)
 }
 
 function groupByVersion(data, skip5 = true) {
-  const { releases, nightly, all } = data
-
-  let select = {
-    nightly: Object.keys(nightly).reverse(),
-    all: Object.keys(all).reverse(),
-    releases: Object.keys(releases).reverse(),
+  const select = {}
+  for (const key of ['nightly', 'all', 'releases', 'prereleases']) {
+    select[key] = Object.keys(data[key] || {}).reverse()
+    if (skip5) select[key] = select[key].filter(isBeforeVersion5)
   }
-
-  if (skip5) filterVersions(select)
-
   return select
 }
