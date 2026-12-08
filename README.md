@@ -130,6 +130,15 @@ npm run coverage
 
 To refresh the test fixture, download https://binaries.soliditylang.org/bin/list.json to `test/fixtures/list.json` and update the expected versions in the tests.
 
+## Releasing
+
+Releases are published to npm by `.github/workflows/publish.yml` using [npm Trusted Publishing](https://docs.npmjs.com/trusted-publishers), so no npm token is stored in the repository.
+
+1. Bump `version` in `package.json` (for example with `npm version patch`) and push the commit and tag.
+2. Create a GitHub release for that tag. Publishing the release runs the workflow, which tests the package and runs `npm publish`.
+
+The trusted publisher is configured once on npmjs.com under the package's settings: GitHub Actions, user `alincode`, repository `solc-version`, workflow `publish.yml`.
+
 ## License
 
 MIT © [alincode](https://github.com/alincode/solc-version)
