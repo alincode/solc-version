@@ -1,66 +1,48 @@
+// Turns solc-bin's list.json into maps of "version name" -> file path, e.g.
+//   'v0.4.25-stable-2018.09.13'  -> 'soljson-v0.4.25+commit.59dbf8f1.js'
+//   'v0.4.26-nightly-2018.09.25' -> 'soljson-v0.4.26-nightly.2018.9.25+commit.xxxxxxx.js'
+//   'v0.9.0-pre.1'               -> 'soljson-v0.9.0-pre.1+commit.91c99213.js'
+//
+// list.json does not record release dates, so a stable build is labelled with
+// the date of the latest nightly built before it.
+
 const formatDate = (dateString) => {
-  if (!dateString) return '';
-  const [year, month, day] = dateString.split('.').map(Number);
-  const date = new Date(Date.UTC(year, month - 1, day));
-  return `${date.getUTCFullYear()}.${String(date.getUTCMonth() + 1).padStart(2, '0')}.${String(date.getUTCDate()).padStart(2, '0')}`;
-};
+  if (!dateString) return ''
+  const [year, month, day] = dateString.split('.')
+  return `${year}.${month.padStart(2, '0')}.${day.padStart(2, '0')}`
+}
 
-const createEntry = (version, type, date, path) => [`v${version}-${type}-${date}`, path];
-
-const processEntry = (entry, prevDate) => {
-  const { path, prerelease, version } = entry;
-  let date, type;
-
-  if (prerelease) {
-    date = prerelease.split('nightly.')[1];
-    type = 'nightly';
-  } else {
-    const nextDate = prevDate || date;
-    if (date && nextDate && nextDate !== date) {
-      const d1 = new Date(date.replace(/\./g, '-'));
-      const d2 = new Date(nextDate.replace(/\./g, '-'));
-      const middleDate = new Date((d1.getTime() + d2.getTime()) / 2);
-      date = formatDate(middleDate.toISOString().split('T')[0].replace(/-/g, '.'));
-    } else {
-      date = nextDate || date;
-    }
-    type = 'stable';
-  }
-
-  date = date ? formatDate(date) : '';
-  return { entry: createEntry(version, type, date, path), type, date };
-};
+const NIGHTLY_PREFIX = 'nightly.'
 
 const processList = (list) => {
-  const data = typeof list === 'string' ? JSON.parse(list) : list;
-  const builds = Object.values(data.builds);
+  const data = typeof list === 'string' ? JSON.parse(list) : list
+  const builds = Array.isArray(data.builds) ? data.builds : Object.values(data.builds)
 
-  const lists = builds.reduce((acc, build, index, array) => {
-    // 修改這裡來正確處理 prevDate
-    let prevDate = null;
-    if (index > 0) {
-      for (let i = index - 1; i >= 0; i--) {
-        if (array[i].prerelease) {
-          prevDate = array[i].prerelease.split('nightly.')[1];
-          break;
-        }
-      }
+  const lists = { releases: {}, nightly: {}, prereleases: {}, all: {} }
+  let lastNightlyDate = ''
+
+  for (const { path, version, prerelease } of builds) {
+    if (!path || !version) continue
+
+    let name, group
+    if (!prerelease) {
+      name = `v${version}-stable-${lastNightlyDate}`
+      group = 'releases'
+    } else if (prerelease.startsWith(NIGHTLY_PREFIX)) {
+      lastNightlyDate = formatDate(prerelease.slice(NIGHTLY_PREFIX.length))
+      name = `v${version}-nightly-${lastNightlyDate}`
+      group = 'nightly'
+    } else {
+      // Other pre-releases, e.g. "pre.1"
+      name = `v${version}-${prerelease}`
+      group = 'prereleases'
     }
-    
-    const { entry, type, date } = processEntry(build, prevDate);
 
-    if (entry[0] && entry[1]) {  // Only add valid entries
-      if (!acc[type]) acc[type] = [];
-      type === 'stable' ? acc['releases'].push(entry) : acc[type].push(entry);
-      if (!acc.all) acc.all = [];
-      acc.all.push(entry);
-    }
-    return acc;
-  }, { releases: [], nightly: [], all: [] });
+    lists[group][name] = path
+    lists.all[name] = path
+  }
 
-  return Object.fromEntries(
-    Object.entries(lists).map(([key, value]) => [key, Object.fromEntries(value)])
-  );
-};
+  return lists
+}
 
-module.exports = processList;
+module.exports = processList

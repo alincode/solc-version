@@ -7,10 +7,13 @@ module.exports = version2url
 async function version2url(version, list, options = {}) {
   const { baseURL = DEFAULT_BASE_URL } = options
   const data = list || (await getlist(options))
-  const { all, releases } = processList(data)
+  const { all, releases, nightly } = processList(data)
 
-  if (version === 'stable' || version === 'latest' || version === 'nightly') {
-    version = Object.keys(version === 'stable' ? releases : all).reverse()[0]
+  // Aliases: 'stable' = latest release, 'nightly' = latest nightly build,
+  // 'latest' = most recent build of any kind.
+  const aliases = { stable: releases, nightly, latest: all }
+  if (Object.hasOwn(aliases, version)) {
+    version = Object.keys(aliases[version]).pop()
   }
 
   const path = all[version]
