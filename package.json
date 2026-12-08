@@ -1,8 +1,11 @@
 {
   "name": "solc-version",
-  "version": "1.0.0",
-  "description": "solc version",
+  "version": "2.0.0",
+  "description": "List Solidity compiler (solc) versions and resolve them to soljson download URLs",
   "main": "src/index.js",
+  "files": [
+    "src"
+  ],
   "scripts": {
     "test": "node --test \"test/*.test.js\"",
     "test:online": "SOLC_VERSION_ONLINE=1 node --test \"test/*.test.js\"",
@@ -14,7 +17,10 @@
   },
   "keywords": [
     "solc",
-    "version"
+    "solidity",
+    "compiler",
+    "version",
+    "soljson"
   ],
   "author": "alincode <alincode@gmail.com>",
   "license": "MIT",
