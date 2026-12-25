@@ -1,4 +1,4 @@
-const { DEFAULT_BASE_URL } = require('./config')
+const { resolveBaseURL } = require('./config')
 
 module.exports = getlist
 getlist.clearCache = clearCache
@@ -12,7 +12,8 @@ function clearCache() {
 }
 
 async function getlist(options = {}) {
-  const { baseURL = DEFAULT_BASE_URL, fetch = globalThis.fetch } = options
+  const { fetch = globalThis.fetch } = options
+  const baseURL = resolveBaseURL(options)
   if (typeof fetch !== 'function') {
     throw new Error('No fetch implementation found. Use Node.js 20+ or pass `options.fetch`.')
   }
