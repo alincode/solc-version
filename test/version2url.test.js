@@ -33,6 +33,12 @@ describe('version2url', () => {
     await assert.rejects(v.version2url('v9.9.9-stable-2099.01.01', listJSON), /unknown version/)
   })
 
+  it('throws for names inherited from Object.prototype', async () => {
+    for (const name of ['toString', 'constructor', '__proto__']) {
+      await assert.rejects(v.version2url(name, listJSON), /unknown version/, name)
+    }
+  })
+
   it('uses a custom base URL', async () => {
     const baseURL = 'https://solc-bin.ethereum.org/bin'
     const url = await v.version2url('stable', listJSON, { baseURL })

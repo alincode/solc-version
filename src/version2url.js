@@ -16,7 +16,7 @@ async function version2url(version, list, options = {}) {
     version = Object.keys(aliases[version]).pop()
   }
 
-  const path = all[version]
+  const path = Object.hasOwn(all, version) ? all[version] : undefined
 
   if (!path) {
     throw new Error(`unknown version: ${version}`)
