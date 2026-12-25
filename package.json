@@ -11,9 +11,7 @@
     "test:online": "SOLC_VERSION_ONLINE=1 node --test \"test/*.test.js\"",
     "coverage": "c8 --reporter=lcov --reporter=text node --test \"test/*.test.js\"",
     "lint": "eslint . && prettier --check .",
-    "format": "prettier --write .",
-    "release": "rm -rf package-lock.json && npm version minor && npm publish",
-    "patch": "rm -rf package-lock.json && npm version patch && npm publish"
+    "format": "prettier --write ."
   },
   "keywords": [
     "solc",
