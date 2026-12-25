@@ -3,4 +3,8 @@
 // https://github.com/argotorg/solc-bin
 const DEFAULT_BASE_URL = 'https://binaries.soliditylang.org/bin'
 
-module.exports = { DEFAULT_BASE_URL }
+function resolveBaseURL({ baseURL = DEFAULT_BASE_URL }) {
+  return baseURL.replace(/\/+$/, '')
+}
+
+module.exports = { DEFAULT_BASE_URL, resolveBaseURL }

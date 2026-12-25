@@ -54,6 +54,16 @@ describe('version2url', () => {
     assert.ok(url.startsWith(`${baseURL}/`))
   })
 
+  it('accepts a base URL with a trailing slash', async () => {
+    const fetch = mockFetch()
+    const url = await v.version2url('stable', undefined, {
+      fetch,
+      baseURL: 'https://example.org/bin/',
+    })
+    assert.deepEqual(fetch.calls, ['https://example.org/bin/list.json'])
+    assert.equal(url, 'https://example.org/bin/soljson-v0.8.39+commit.ce47f2c8.js')
+  })
+
   it('rejects on HTTP errors and does not cache the failure', async () => {
     await assert.rejects(
       v.versions(undefined, { fetch: mockFetch({ ok: false, status: 503 }) }),

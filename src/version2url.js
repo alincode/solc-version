@@ -1,11 +1,11 @@
-const { DEFAULT_BASE_URL } = require('./config')
+const { resolveBaseURL } = require('./config')
 const getlist = require('./getlist')
 const processList = require('./processList')
 
 module.exports = version2url
 
 async function version2url(version, list, options = {}) {
-  const { baseURL = DEFAULT_BASE_URL } = options
+  const baseURL = resolveBaseURL(options)
   const data = list || (await getlist(options))
   const { all, releases, nightly } = processList(data)
 
